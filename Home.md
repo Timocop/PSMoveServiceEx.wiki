@@ -44,7 +44,7 @@ You will only get positional information of tracking colored bulbs, however, for
 ***
 
 ### ▶️ Why Playstation Move / PSVR
-Playstation VR is the only Virtual Reality system that makes use of the visible light spectrum for 3D pose. It was and still is a very affordable Virtual Reality system for the Playstation. It is also one of the most sold Virtual Reality devices sold on the market. A perfect candidate to port and make it available for PC. Especially back in 2016 when PCVR Virtual Reality Headsets were still very expensive and sold out a lot.
+Playstation VR is the only Virtual Reality system that makes use of the visible light spectrum for 3D pose. It was and still is a very affordable Virtual Reality system for the Playstation. It is/was also one of the most sold Virtual Reality devices on the market. A perfect candidate to port and make it available for PC. Especially back in 2016 when PCVR Virtual Reality Headsets were still very expensive and sold out a lot.
 
 However, nowadays it's hard to recommend Playstation VR especially with PhoneVR getting more popular, easier to use, and more user-friendly than setting up PSVR. 
 
