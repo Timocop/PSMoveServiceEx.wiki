@@ -22,13 +22,13 @@ It's recommended to connect Playstation Move hardware to only supported devices 
 
 ***
 
-**Bluetooth minimum requirements:**
+**Bluetooth Minimum Requirements:**
 * 🎮 **[PS3 Gen1 & Gen2]** Bluetooth 2.1
 * 🎮 **[PS4]** Bluetooth 4.0 *(Needs confirmation)*
 
 ***
 
-**Bluetooth Devices Tested:**
+**Bluetooth Receivers Tested:**
  * ✔️ **[USB]** ASUS USB-BT400 - Bluetooth 4.0 - *(Confirmed to work)*
  * ✔️ **[USB]** Mpow BH456A - Bluetooth 5.0 - *(Confirmed to work)*
  * ✔️ **[USB]** Trust 17772 - Bluetooth 3.0 - *(Confirmed to work)*
