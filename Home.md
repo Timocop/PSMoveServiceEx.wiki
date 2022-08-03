@@ -1,7 +1,7 @@
 ### ▶️ What is PSMoveService
 PSMoveService **(PSMoveService Legacy)** is a background service that communicates with Playstation Move devices such as PSMove Controllers and PSVR Headsets *(Morpheus)*. It creates an interface for other third-party apps to use device pose and button information.
 
-ℹ️  The original repo is archived and outdated and should not be used.
+> ℹ️  The original repo is archived and outdated and should not be used.
 
 ***
 
@@ -26,7 +26,7 @@ Here is a list that has been changed since PSMoveService Legacy:
 
 **and way more... (see history of releases)**
 
-ℹ️ PSMoveServiceEx will be replaced in the future. Please take a look at page [Future of PSMoveServiceEx](https://github.com/Timocop/PSMoveServiceEx/wiki/K.-Future-of-PSMoveServiceEx).
+> ℹ️ PSMoveServiceEx will be replaced in the future. Please take a look at page [Future of PSMoveServiceEx](https://github.com/Timocop/PSMoveServiceEx/wiki/K.-Future-of-PSMoveServiceEx).
 
 ***
 
@@ -56,4 +56,4 @@ Also, everyone already owns a Phone?
 ***
 
 
-**⚠️ This page is still work in progress!**
+> **⚠️ This page is still work in progress!**
