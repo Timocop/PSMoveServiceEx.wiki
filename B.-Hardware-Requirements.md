@@ -38,24 +38,18 @@ There have been major performance improvements during the development of PSMoveS
 
 **Result:**
  * Legacy PSMoveService:
-   * Visible: ~18% CPU usage
-   * Hidden: ~50% CPU usage
+   * ⏯️ Visible: ~18% CPU usage
+   * ⏹️ Hidden: ~50% CPU usage
  * PSMoveServiceEx:
-   * Visible: ~12% CPU usage
-   * Hidden: ~15% CPU usage
+   * ⏯️ Visible: ~12% CPU usage
+   * ⏹️ Hidden: ~15% CPU usage
 
 ℹ️ This test has been made with an older version of PSMoveServiceEx!
 
-**Legacy PSMoveService**
+[Legacy PSMoveService Video](https://user-images.githubusercontent.com/22834512/182516860-06982b18-4818-4df5-aa18-85c993fb3732.mp4)
 
-[UntimelyFlawedGiantschnauzer.mp4](https://giant.gfycat.com/UntimelyFlawedGiantschnauzer.mp4)
+[PSMoveServiceEx Video](https://user-images.githubusercontent.com/22834512/182515121-e6ec6b0c-4894-4636-9df4-7fa1729de338.mp4)
 
-[2021-10-18_15-50-01.webm](https://user-images.githubusercontent.com/22834512/182516715-8038024b-36df-4c61-91d9-fc29c6ea16e2.webm)
-
-**PSMoveServiceEx**
-
-[182515121-e6ec6b0c-4894-4636-9df4-7fa1729de338.mp4](https://user-images.githubusercontent.com/22834512/182515121-e6ec6b0c-4894-4636-9df4-7fa1729de338.mp4)
-
-
+***
 
 **⚠️ This page is still work in progress!**
