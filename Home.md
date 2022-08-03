@@ -39,7 +39,7 @@ PSVR is slowly showing its age and it's hard to recommend people buying used PSV
 
 ### ▶️ Why Color Tracking
 Color tracking is one of the cheapest and reliable - if you set everything up correctly that is - tracking methods out in the wild that doesn't require special hardware to work with.
-You will only get positional information of tracking colored bulbs however. For full 6-DoF tracking you still require additional IMU's *([Inertial Measurement Unit](https://en.wikipedia.org/wiki/Inertial_measurement_unit))* to get orientation data.
+You will only get positional information of tracking colored bulbs, however, for full 6-DoF tracking you still require additional IMU's *([Inertial Measurement Unit](https://en.wikipedia.org/wiki/Inertial_measurement_unit))* to get orientation data.
 
 
 ***
