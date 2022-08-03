@@ -15,8 +15,25 @@ However, if you run other heavy applications - such as SteamVR or Virtual Realit
 ***
 
 ### ▶️ Bluetooth requirements
+ℹ️ This only applies to PSmove controllers!
 
-todo
+PSmove controllers are mainly connected via Bluetooth. Normally there should be no problem connecting devices over Bluetooth, however, users still report that PSmove controllers - especially PS4 PSmove controllers - still have trouble connecting.
+It's recommended to connect Playstation Move hardware to only supported devices which are listed and tested below.
+
+***
+
+**Bluetooth Devices Tested:**
+ * ✔️ **[USB]** ASUS USB-BT400 - 🟦 Bluetooth 4.0 - *(Confirmed to work)*
+ * ✔️ **[USB]** Mpow BH456A - 🟦 Bluetooth 5.0 - *(Confirmed to work)*
+ * ⚠️ **[USB]** ASUS USB-BT500 - 🟦 Bluetooth 5.0 - *(Untested but should work the same as ASUS USB-BT400)*
+ * ⚠️ **[USB]** Generic Adapter - *(Any generic adapter should work as long they do not need special drivers)*
+ * ❌ **[On-Board]** Generic - **(Not recommended)**
+
+***
+
+**Bluetooth Bandwidth:**
+ * 🟦 Bluetooth 4.0 - **Up to 3 PSmove controllers.**
+ * 🟦 Bluetooth 5.0 - **Up to 6 PSmove controllers.**
 
 ***
 
