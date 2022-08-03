@@ -1,4 +1,5 @@
 ## ▶️ CPU and GPU requirements
+
 PSMoveServiceEx is not multi-threaded nor does it do any GPU processing. 
 The processing thread that takes care of math, filters, and image processing happens in a single thread.
 This means if you want responsive tracking you will need a CPU with fast single cores speeds.
@@ -20,9 +21,13 @@ However, if you run other heavy applications - such as SteamVR or Virtual Realit
 PSmove controllers are mainly connected via Bluetooth. Normally there should be no problem connecting devices over Bluetooth, however, users still report that PSmove controllers - especially PS4 PSmove controllers - still have trouble connecting.
 It's recommended to connect Playstation Move hardware to only supported devices which are listed and tested below.
 
+#
+
 🔵 **Bluetooth Minimum Requirements:**
 * 🎮 **[PS3 Gen1 & Gen2]** Bluetooth 2.1
 * 🎮 **[PS4]** Bluetooth 4.0 *(Needs confirmation)*
+
+#
 
 🔵 **Bluetooth Receivers Tested:**
  * ✔️ **[USB]** ASUS USB-BT400 - Bluetooth 4.0 - *(Confirmed to work)*
@@ -32,6 +37,8 @@ It's recommended to connect Playstation Move hardware to only supported devices 
  * ⚠️ **[USB]** ASUS USB-BT500 - Bluetooth 5.0 - *(Untested but should work the same as ASUS USB-BT400)*
  * ⚠️ **[USB]** Generic Adapter - *(Any generic adapter should work as long they do not need special drivers)*
  * ❌ **[On-Board]** Generic - ***(Not recommended)***
+
+#
 
 🔵 **Bluetooth Bandwidth:**
  * 🟦 Bluetooth 3.0
@@ -56,6 +63,8 @@ The only way to increase USB bandwidth is to change your Mainboard or by adding 
 >⚠️ **If you want to expand your USB bandwidth with a PCI-Express USB card make sure you read carefully what controller chips they use!**
 **Only get a PCI-Express USB card with already tested chip vendors listed below!**
 
+#
+
 🔵 **Tested USB Vendors:**
  * ✔️ **[On-Board]** AMD - USB 3.1 (10Gbit)
  * ✔️ **[On-Board]** Intel - USB 3.1 (10Gbit)
@@ -68,6 +77,8 @@ The only way to increase USB bandwidth is to change your Mainboard or by adding 
 
 ## ▶️ Legacy PSMS and PSMS-EX Performance Differences
 There have been major performance improvements during the development of PSMoveServiceEx. Compared to Legacy PSMoveService, PSMoveServiceEx has a performance increase of approx +200%.
+
+#
 
 🔵 **Detailed Testing**
 
