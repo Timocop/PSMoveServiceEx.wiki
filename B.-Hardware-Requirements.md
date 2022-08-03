@@ -15,7 +15,7 @@ However, if you run other heavy applications - such as SteamVR or Virtual Realit
 ***
 
 ### ▶️ Bluetooth requirements
-ℹ️ This section only applies to PSmove controllers!
+> ℹ️ This section only applies to PSmove controllers!
 
 PSmove controllers are mainly connected via Bluetooth. Normally there should be no problem connecting devices over Bluetooth, however, users still report that PSmove controllers - especially PS4 PSmove controllers - still have trouble connecting.
 It's recommended to connect Playstation Move hardware to only supported devices which are listed and tested below.
@@ -53,8 +53,28 @@ It's recommended to connect Playstation Move hardware to only supported devices 
 ***
 
 ### ▶️ USB requirements
+ > ℹ️ This section only applies to Cameras (Playstation Eyes and generic Webcams)!
 
-todo
+Running multiple cameras at once requires huge amount of bandwidth. Make sure your PC at least has one or more USB 3.0 (5 Gbit) Controllers either On-Board or using PCI-Express USB cards.
+There is also a very big misconception that people think that more USB ports means more bandwidth, **which is false**!
+The bandwidth is limited by the USB controller chip to which the ports are connected to. 
+**So adding more ports - like with USB Hubs - on the same USB controller does not increase the bandwidth!** 
+The only way to increase USB bandwidth is to change your Mainboard or by adding a PCI-Express USB card.
+
+>⚠️ **If you want to expand your USB bandwidth with a PCI-Express USB card make sure you read carefully what controller chips they use!**
+**Only get a PCI-Express USB card with already tested chip vendors listed below!**
+
+***
+
+**Tested USB Vendors:**
+ * ✔️ **[On-Board]** AMD - USB 3.1 (10Gbit)
+ * ✔️ **[On-Board]** Intel - USB 3.1 (10Gbit)
+ * ✔️ **[PCI]** VLI - USB 3.0 (5Gbit)
+ * ✔️ **[PCI]** Renesas / NIC - USB 3.0 (5Gbit)
+ * ⚠️ **[PCI]** Fresco - USB 3.0 (5Gbit) - *(Some people reported issues with Fresco controllers)*
+ * ❌ **[On-Board & PCI]** ASmedia - USB 3.2 (20Gbit) - *(Known for being incompatible with devices such as Playstation Eyes!)*
+   * ⚠️ **ASRock mainboards usually ship with On-Board ASmedia USB 3.2 (20Gbit) controllers.**
+   * ⚠️ **Most modern Gaming mainboards usually ship with On-Board ASmedia USB 3.2 (20Gbit) controllers.**
 
 ***
 
@@ -83,10 +103,10 @@ There have been major performance improvements during the development of PSMoveS
 [PSMoveServiceEx Video](https://user-images.githubusercontent.com/22834512/182515121-e6ec6b0c-4894-4636-9df4-7fa1729de338.mp4)
 
 
-ℹ️ This test has been made with an older version of PSMoveServiceEx!
+ > ℹ️ This test has been made with an older version of PSMoveServiceEx!
 
 
 
 ***
 
-**⚠️ This page is still work in progress!**
+ > **⚠️ This page is still work in progress!**
