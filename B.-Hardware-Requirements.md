@@ -7,10 +7,10 @@ However, if you run other heavy applications - such as SteamVR or Virtual Realit
 
 **Tested CPUs:**
  * 🟥 **AMD**
-   * ✔️ Ryzen 5 3600  6-Core
-   * ✔️ Ryzen 7 5700X 8-Core
+   * ✔️ Ryzen 5 3600 6-Core Processor
+   * ✔️ Ryzen 7 5700X 8-Core Processor
  * 🟦 **Intel**
-   * ✔️ i7 8700K 6-Core
+   * ✔️ i7 8700K 6-Core Processor
 
 ***
 
@@ -65,6 +65,7 @@ There have been major performance improvements during the development of PSMoveS
 **Detailed Testing**
 
 **Tested:**
+ * 🟥 Ryzen 5 3600 6-Core Processor
  * 🎮 3 PSmove Gen1 controllers
  * 🎥 6 Playstation Eyes *(480p@60Hz)*
 
