@@ -48,10 +48,14 @@ There have been major performance improvements during the development of PSMoveS
 
 **Legacy PSMoveService**
 
-![](https://user-images.githubusercontent.com/22834512/182515083-10d85664-a82e-4325-815e-0a6397a65ff9.mp4)
+[UntimelyFlawedGiantschnauzer.mp4](https://giant.gfycat.com/UntimelyFlawedGiantschnauzer.mp4)
+
+[2021-10-18_15-50-01.webm](https://user-images.githubusercontent.com/22834512/182516715-8038024b-36df-4c61-91d9-fc29c6ea16e2.webm)
 
 **PSMoveServiceEx**
 
-![](https://user-images.githubusercontent.com/22834512/182515121-e6ec6b0c-4894-4636-9df4-7fa1729de338.mp4)
+[182515121-e6ec6b0c-4894-4636-9df4-7fa1729de338.mp4](https://user-images.githubusercontent.com/22834512/182515121-e6ec6b0c-4894-4636-9df4-7fa1729de338.mp4)
 
 
+
+**⚠️ This page is still work in progress!**
