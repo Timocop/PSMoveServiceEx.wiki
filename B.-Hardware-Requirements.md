@@ -10,7 +10,7 @@ However, if you run other heavy applications - such as SteamVR or Virtual Realit
    * ✔️ Ryzen 5 3600  6-Core
    * ✔️ Ryzen 7 5700X 8-Core
  * 🟦 **Intel**
-   * ❌ No Data (should work on any +6 Core CPU)
+   * ✔️ i7 8700K 6-Core
 
 ***
 
