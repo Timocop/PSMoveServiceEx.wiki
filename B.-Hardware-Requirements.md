@@ -100,9 +100,8 @@ There have been major performance improvements during the development of PSMoveS
 
 [PSMoveServiceEx Video](https://user-images.githubusercontent.com/22834512/182515121-e6ec6b0c-4894-4636-9df4-7fa1729de338.mp4)
 
-
  > ℹ️ This test has been made with an older version of PSMoveServiceEx!
 
-***
+#
 
  > **⚠️ This page is still work in progress!**
