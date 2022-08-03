@@ -47,7 +47,7 @@ It's recommended to connect Playstation Move hardware to only supported devices 
    * 🎮 **[PS3 Gen1 & Gen2]** Up to 3 controllers.
    * 🎮 **[PS4]** *Unknown.*
  * 🟦 Bluetooth 5.0
-   * 🎮**[PS3 Gen1 & Gen2]** Up to 6 controllers.
+   * 🎮 **[PS3 Gen1 & Gen2]** Up to 6 controllers.
    * 🎮 **[PS4]** *Unknown.*
 
 ***
