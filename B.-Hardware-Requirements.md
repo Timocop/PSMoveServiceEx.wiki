@@ -15,25 +15,40 @@ However, if you run other heavy applications - such as SteamVR or Virtual Realit
 ***
 
 ### ▶️ Bluetooth requirements
-ℹ️ This only applies to PSmove controllers!
+ℹ️ This section only applies to PSmove controllers!
 
 PSmove controllers are mainly connected via Bluetooth. Normally there should be no problem connecting devices over Bluetooth, however, users still report that PSmove controllers - especially PS4 PSmove controllers - still have trouble connecting.
 It's recommended to connect Playstation Move hardware to only supported devices which are listed and tested below.
 
 ***
 
+**Bluetooth minimum requirements:**
+* 🎮 **[PS3 Gen1 & Gen2]** Bluetooth 2.1
+* 🎮 **[PS4]** Bluetooth 4.0 *(Needs confirmation)*
+
+***
+
 **Bluetooth Devices Tested:**
- * ✔️ **[USB]** ASUS USB-BT400 - 🟦 Bluetooth 4.0 - *(Confirmed to work)*
- * ✔️ **[USB]** Mpow BH456A - 🟦 Bluetooth 5.0 - *(Confirmed to work)*
- * ⚠️ **[USB]** ASUS USB-BT500 - 🟦 Bluetooth 5.0 - *(Untested but should work the same as ASUS USB-BT400)*
+ * ✔️ **[USB]** ASUS USB-BT400 - Bluetooth 4.0 - *(Confirmed to work)*
+ * ✔️ **[USB]** Mpow BH456A - Bluetooth 5.0 - *(Confirmed to work)*
+ * ✔️ **[USB]** Trust 17772 - Bluetooth 3.0 - *(Confirmed to work)*
+ * ⚠️ **[USB]** Trust 18187 - Bluetooth 4.0 - *(Untested but should work the same as Trust 17772)*
+ * ⚠️ **[USB]** ASUS USB-BT500 - Bluetooth 5.0 - *(Untested but should work the same as ASUS USB-BT400)*
  * ⚠️ **[USB]** Generic Adapter - *(Any generic adapter should work as long they do not need special drivers)*
- * ❌ **[On-Board]** Generic - **(Not recommended)**
+ * ❌ **[On-Board]** Generic - ***(Not recommended)***
 
 ***
 
 **Bluetooth Bandwidth:**
- * 🟦 Bluetooth 4.0 - **Up to 3 PSmove controllers.**
- * 🟦 Bluetooth 5.0 - **Up to 6 PSmove controllers.**
+ * 🟦 Bluetooth 3.0
+   * 🎮 **[PS3 Gen1 & Gen2]** Up to 2 controllers.
+   * 🎮 **[PS4]** *Unknown.*
+ * 🟦 Bluetooth 4.0
+   * 🎮 **[PS3 Gen1 & Gen2]** Up to 3 controllers.
+   * 🎮 **[PS4]** *Unknown.*
+ * 🟦 Bluetooth 5.0
+   * 🎮**[PS3 Gen1 & Gen2]** Up to 6 controllers.
+   * 🎮 **[PS4]** *Unknown.*
 
 ***
 
@@ -50,19 +65,19 @@ There have been major performance improvements during the development of PSMoveS
 **Detailed Testing**
 
 **Tested:**
- * 🎮 3 PSmove controllers
+ * 🎮 3 PSmove Gen1 controllers
  * 🎥 6 Playstation Eyes *(480p@60Hz)*
 
 **Result:**
- * Legacy PSMoveService:
-   * ⏯️ Visible: ~18% CPU usage
-   * ⏹️ Hidden: ~50% CPU usage
+ * 🖥️ Legacy PSMoveService:
+   * ⏯️ All Visible: ~18% CPU usage
+   * ⏹️ All Hidden: ~50% CPU usage
 
 [Legacy PSMoveService Video](https://user-images.githubusercontent.com/22834512/182516860-06982b18-4818-4df5-aa18-85c993fb3732.mp4)
 
- * PSMoveServiceEx:
-   * ⏯️ Visible: ~12% CPU usage
-   * ⏹️ Hidden: ~15% CPU usage
+ * 🖥️ PSMoveServiceEx:
+   * ⏯️ All Visible: ~12% CPU usage
+   * ⏹️ All Hidden: ~15% CPU usage
 
 [PSMoveServiceEx Video](https://user-images.githubusercontent.com/22834512/182515121-e6ec6b0c-4894-4636-9df4-7fa1729de338.mp4)
 
