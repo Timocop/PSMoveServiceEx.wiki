@@ -5,7 +5,7 @@ This means if you want responsive tracking you will need a CPU with fast single 
 
 However, if you run other heavy applications - such as SteamVR or Virtual Reality Games - you probably want more CPU Cores otherwise those will bottleneck the PSMS-EX processing thread and worsen the tracking quality.
 
-**Tested CPUs:**
+🔵 **Tested CPUs:**
  * 🟥 **AMD**
    * ✔️ Ryzen 5 3600 6-Core Processor
    * ✔️ Ryzen 7 5700X 8-Core Processor
