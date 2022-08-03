@@ -22,13 +22,13 @@ It's recommended to connect Playstation Move hardware to only supported devices 
 
 ***
 
-**Bluetooth Minimum Requirements:**
+🔵 **Bluetooth Minimum Requirements:**
 * 🎮 **[PS3 Gen1 & Gen2]** Bluetooth 2.1
 * 🎮 **[PS4]** Bluetooth 4.0 *(Needs confirmation)*
 
 ***
 
-**Bluetooth Receivers Tested:**
+🔵 **Bluetooth Receivers Tested:**
  * ✔️ **[USB]** ASUS USB-BT400 - Bluetooth 4.0 - *(Confirmed to work)*
  * ✔️ **[USB]** Mpow BH456A - Bluetooth 5.0 - *(Confirmed to work)*
  * ✔️ **[USB]** Trust 17772 - Bluetooth 3.0 - *(Confirmed to work)*
@@ -39,7 +39,7 @@ It's recommended to connect Playstation Move hardware to only supported devices 
 
 ***
 
-**Bluetooth Bandwidth:**
+🔵 **Bluetooth Bandwidth:**
  * 🟦 Bluetooth 3.0
    * 🎮 **[PS3 Gen1 & Gen2]** Up to 2 controllers.
    * 🎮 **[PS4]** *Unknown.*
@@ -66,7 +66,7 @@ The only way to increase USB bandwidth is to change your Mainboard or by adding 
 
 ***
 
-**Tested USB Vendors:**
+🔵 **Tested USB Vendors:**
  * ✔️ **[On-Board]** AMD - USB 3.1 (10Gbit)
  * ✔️ **[On-Board]** Intel - USB 3.1 (10Gbit)
  * ✔️ **[PCI]** VLI - USB 3.0 (5Gbit)
@@ -82,7 +82,8 @@ The only way to increase USB bandwidth is to change your Mainboard or by adding 
 There have been major performance improvements during the development of PSMoveServiceEx. Compared to Legacy PSMoveService, PSMoveServiceEx has a performance increase of approx +200%.
 
 ***
-**Detailed Testing**
+
+🔵 **Detailed Testing**
 
 **Tested:**
  * 🟥 Ryzen 5 3600 6-Core Processor
