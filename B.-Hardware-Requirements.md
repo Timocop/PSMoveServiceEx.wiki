@@ -24,8 +24,8 @@ It's recommended to connect Playstation Move hardware to only supported devices 
 #
 
 🔵 **Bluetooth Minimum Requirements:**
-* 🎮 **`PS3 Gen1 & Gen2`** Bluetooth 2.1
-* 🎮 **`PS4`** Bluetooth 4.0 *(Needs confirmation)*
+* 🎮 **`PSmove (PS3 Gen1 & Gen2)`** Bluetooth 2.1
+* 🎮 **`PSmove (PS4)`** Bluetooth 4.0 *(Needs confirmation)*
 
 #
 
@@ -42,20 +42,20 @@ It's recommended to connect Playstation Move hardware to only supported devices 
 
 🔵 **Bluetooth Bandwidth:**
  * 🟦 Bluetooth 3.0
-   * 🎮 **`PS3 Gen1 & Gen2`** Up to 2 controllers.
-   * 🎮 **`PS4`** *Unknown.*
+   * 🎮 **`PSmove (PS3 Gen1 & Gen2)`** Up to 2 controllers.
+   * 🎮 **`PSmove (PS4)`** *Unknown. Probably does not work.*
  * 🟦 Bluetooth 4.0
-   * 🎮 **`PS3 Gen1 & Gen2`** Up to 3 controllers.
-   * 🎮 **`PS4`** *Unknown.*
+   * 🎮 **`PSmove (PS3 Gen1 & Gen2)`** Up to 3 controllers.
+   * 🎮 **`PSmove (PS4)`** Up to 2 controllers.
  * 🟦 Bluetooth 5.0
-   * 🎮 **`PS3 Gen1 & Gen2`** Up to 6 controllers.
-   * 🎮 **`PS4`** *Unknown.*
+   * 🎮 **`PSmove (PS3 Gen1 & Gen2)`** Up to 6 controllers.
+   * 🎮 **`PSmove (PS4)`** Up to 4 controllers.
 
 ## ▶️ USB requirements
  > ℹ️ This section only applies to Cameras (Playstation Eyes and generic Webcams)!
 
 Running multiple cameras at once requires huge amount of bandwidth. Make sure your PC at least has one or more USB 3.0 (5 Gbit) Controllers either On-Board or using PCI-Express USB cards.
-There is also a very big misconception that people think that more USB ports means more bandwidth, **which is false**!
+There is also a very big misconception that people think that more USB ports means more bandwidth!
 The bandwidth is limited by the USB controller chip to which the ports are connected to. 
 **So adding more ports - like with USB Hubs - on the same USB controller does not increase the bandwidth!** 
 The only way to increase USB bandwidth is to change your Mainboard or by adding a PCI-Express USB card.
