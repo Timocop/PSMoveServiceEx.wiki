@@ -70,7 +70,7 @@ The only way to increase USB bandwidth is to change your Mainboard or by adding 
  * ✔️ **`On-Board`** Intel - USB 3.1 (10Gbit)
  * ✔️ **`PCI`** VLI - USB 3.0 (5Gbit)
  * ✔️ **`PCI`** Renesas / NIC - USB 3.0 (5Gbit)
- * ⚠️ **`PCI`** Fresco - USB 3.0 (5Gbit) - *(Some people reported issues with Fresco controllers)*
+ * ✔️ **`PCI`** Fresco - USB 3.0 (5Gbit)
  * ❌ **`On-Board & PCI`** ASmedia - USB 3.2 (20Gbit) - *(Known for being incompatible with devices such as Playstation Eyes!)*
    * ⚠️ **ASRock mainboards usually ship with On-Board ASmedia USB 3.2 (20Gbit) controllers.**
    * ⚠️ **Most modern Gaming mainboards usually ship with On-Board ASmedia USB 3.2 (20Gbit) controllers.**
