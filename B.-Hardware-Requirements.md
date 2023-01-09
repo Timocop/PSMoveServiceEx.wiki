@@ -68,12 +68,12 @@ The only way to increase USB bandwidth is to change your Mainboard or by adding 
 #
 
 🔵 **Tested USB Vendors:**
- * ✔️ **`On-Board`** AMD - USB 3.1 (10Gbit)
- * ✔️ **`On-Board`** Intel - USB 3.1 (10Gbit)
- * ✔️ **`PCI`** VLI - USB 3.0 (5Gbit)
- * ✔️ **`PCI`** Renesas / NIC - USB 3.0 (5Gbit)
- * ✔️ **`PCI`** Fresco - USB 3.0 (5Gbit)
- * ✔️ **`On-Board & PCI`** ASmedia - USB 3.2 (20Gbit)
+ * ✔️ **`On-Board`** AMD - USB 3.1 (10 Gbit)
+ * ✔️ **`On-Board`** Intel - USB 3.1 (10 Gbit)
+ * ✔️ **`PCI`** VLI - USB 3.0 (5 Gbit)
+ * ✔️ **`PCI`** Renesas / NIC - USB 3.0 (5 Gbit)
+ * ✔️ **`PCI`** Fresco - USB 3.0 (5 Gbit)
+ * ✔️ **`On-Board & PCI`** ASmedia - USB 3.2 (20 Gbit)
 
 # 
 
@@ -82,7 +82,7 @@ The only way to increase USB bandwidth is to change your Mainboard or by adding 
 Unlike Webcams that use MJPG to compress their streams to reduce USB load, Playstation Eyes have uncompressed raw streams that require huge amount of USB bandwidth to run.
 There have been attempts to try to reduce the USB load for Playstation Eyes. For example, going from RGB to Bayer filter which reduced the USB load by half.
 However, even with that filter, without MJPG, you will most likely run into bandwidth issues connecting more than 3 Playstation Eyes on one USB controller.
-You can decrease the Camera Hz to reduce USB load in cost of higher tracking latency. It is advised to not go below 30 Hz.
+You can decrease the Camera Hz to reduce USB load at the cost of higher tracking latency. It is advised to not go below 30 Hz.
 
 #
 
@@ -90,29 +90,35 @@ You can decrease the Camera Hz to reduce USB load in cost of higher tracking lat
 
 The amount of Playstation Eyes you can run on tested USB controllers on different resolutions and framerates:
 
- * 🖥️ USB 3.1 (10Gbit) - **AMD / Intel**
-   * ✔️ `3x` 480p @ 30Hz
-   * ✔️ `3x` 480p @ 40Hz
-   * ✔️ `2x` 480p @ 50Hz
-   * ✔️ `2x` 480p @ 60Hz
-   * ⚠️ `1x` 480p @ 75Hz *(Mildly corrupted stream)*
-   * ✔️ `8x` 240p @ 75Hz
+ * 🖥️ USB 3.1 (10 Gbit) - **AMD / Intel**
+   * ``480p`` (640x480)
+      * ✔️ `3x` 30Hz
+      * ✔️ `3x` 40Hz
+      * ✔️ `2x` 50Hz
+      * ✔️ `2x` 60Hz
+      * ✔️ `1x` 75Hz *(Mildly corrupted stream)*
+   * ``240p`` (320x240)
+      * ✔️ `8x` 75Hz
  * 🖥️ USB 3.0 (5 Gbit) - **VLI**
-   * ✔️ `3x` 480p @ 30Hz
-   * ✔️ `2x` 480p @ 40Hz
-   * ✔️ `2x` 480p @ 50Hz
-   * ✔️ `1x` 480p @ 60Hz
-   * ❌ `0x` 480p @ 75Hz
-   * ✔️ `8x` 240p @ 75Hz
+   * ``480p`` (640x480)
+     * ✔️ `3x` 30Hz
+     * ✔️ `2x` 40Hz
+     * ✔️ `2x` 50Hz
+     * ✔️ `1x` 60Hz
+     * ❌ `0x` 75Hz
+   * ``240p`` (320x240)
+     * ✔️ `8x` 75Hz
  * 🖥️ USB 3.0 (5 Gbit) - **Renesas / NIC**
-   * ✔️ `3x` 480p @ 30Hz
-   * ✔️ `3x` 480p @ 40Hz
-   * ✔️ `2x` 480p @ 50Hz
-   * ✔️ `2x` 480p @ 60Hz
-   * ⚠️ `1x` 480p @ 75Hz *(Mildly corrupted stream)*
-   * ✔️ `8x` 240p @ 75Hz
+   * ``480p`` (640x480)
+      * ✔️ `3x` 30Hz
+      * ✔️ `3x` 40Hz
+      * ✔️ `2x` 50Hz
+      * ✔️ `2x` 60Hz
+      * ✔️ `1x` 75Hz *(Mildly corrupted stream)*
+   * ``240p`` (320x240)
+      * ✔️ `8x` 75Hz
  * 🖥️ USB 3.0 (5 Gbit) - **Fresco**
-   * ⚠️ *Untested but should be the same as VLI*
+   * ⚠️ *Untested but should be the same as any other USB 3.0 (5 Gbit) controller*
  * 🖥️ USB 3.2 (20 Gbit) - **ASmedia**
    * ⚠️ *Untested but should outperform any of the above.*
 
