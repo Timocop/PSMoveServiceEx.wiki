@@ -7,28 +7,28 @@ PSMoveService **(PSMoveService Legacy)** is a background service that communicat
 PSMoveServiceEx **(PSMoveService Extended)** is a fork to expand PSMoveService's lifespan with new updates such as new features and bug fixes.
 Here is a list that has been changed since PSMoveService Legacy:
 
-* **Major bug fixes.**
-* **Major tracking improvements.**
-* **Major performance improvements.**
-* **Bluetooth pairing fix.**
-* **Added additional settings.**
-* **Updated User Interface.**
-* **Support for generic Webcams.**
-* **Support for 3rd party IMUs such as SlimeVR and owoTrack.**
-* **Added additional filters.**
-    * **`OrientationExternal` Allows usage of 3rd party IMUs for controllers.**
-    * **`PositionExternalAttachment` Allows parenting controllers to controllers. Creating Joint-Based trackers simulating 6-DoF with 3-DoF.**
-* **PSMove Emulation for Virtual Controllers (enables orientation for virtual controllers).**
-* **Improved pose calibration.**
-* **Automatic color calibration.**
+* Major bug fixes.
+* Major tracking improvements.
+* Major performance improvements.
+* Bluetooth pairing fix.
+* Added additional settings.
+* Updated User Interface.
+* Support for generic Webcams.
+* Support for 3rd party IMUs such as SlimeVR and owoTrack.
+* Added additional filters.
+    * `OrientationExternal` Allows usage of 3rd party IMUs for controllers.
+    * `PositionExternalAttachment` Allows parenting controllers to controllers. Creating Joint-Based trackers simulating 6-DoF with 3-DoF.
+* PSMove Emulation for Virtual Controllers (enables orientation for virtual controllers).
+* Improved pose calibration.
+* Automatic color calibration.
 
-**and way more... (see history of releases)**
+and way more... (see history of releases)
 
 > ℹ️ PSMoveServiceEx will be replaced in the future. Please take a look at page [Future of PSMoveServiceEx](https://github.com/Timocop/PSMoveServiceEx/wiki/K.-Future-of-PSMoveServiceEx).
 
 ## ▶️ Goal of PSMoveServiceEx
 The goal of PSMoveServiceEx is to move away from Playstation Move devices and add support for more commonly used devices such as Webcams and Phones that will always be available and make PSMoveServiceEx more future-proof.
-PSVR is slowly showing its age and it's hard to recommend people buy used PSVR devices - mostly the PSVR Headset Morpheus with its External Processor - because even simple PhoneVR streaming apps are getting more common, easier, and more user-friendly these days.
+PSVR is slowly showing its age and it's hard to recommend people buy used PSVR devices - mostly the PSVR Headset Morpheus with its External Processor - because even simple PhoneVR streaming apps are getting more popular, easier to use, and more user-friendly these days.
 
 ## ▶️ Why Color Tracking
 Color tracking is one of the cheapest, primitive and reliable - if you set everything up correctly that is - tracking methods out in the wild that doesn't require special hardware to work with.
