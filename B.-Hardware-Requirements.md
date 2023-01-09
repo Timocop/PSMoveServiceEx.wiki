@@ -71,9 +71,7 @@ The only way to increase USB bandwidth is to change your Mainboard or by adding 
  * ✔️ **`PCI`** VLI - USB 3.0 (5Gbit)
  * ✔️ **`PCI`** Renesas / NIC - USB 3.0 (5Gbit)
  * ✔️ **`PCI`** Fresco - USB 3.0 (5Gbit)
- * ❌ **`On-Board & PCI`** ASmedia - USB 3.2 (20Gbit) - *(Known for being incompatible with devices such as Playstation Eyes!)*
-   * ⚠️ **ASRock mainboards usually ship with On-Board ASmedia USB 3.2 (20Gbit) controllers.**
-   * ⚠️ **Most modern Gaming mainboards usually ship with On-Board ASmedia USB 3.2 (20Gbit) controllers.**
+ * ✔️ **`On-Board & PCI`** ASmedia - USB 3.2 (20Gbit)
 
 # 
 
@@ -114,7 +112,7 @@ The amount of Playstation Eyes you can run on tested USB controllers on differen
  * 🖥️ USB 3.0 (5 Gbit) - **Fresco**
    * ⚠️ *Untested but should be the same as VLI*
  * 🖥️ USB 3.2 (20 Gbit) - **ASmedia**
-   * ❌ **Not compatible!**
+   * ⚠️ *Untested but should outperform any of the above.*
 
 
 ## ▶️ Legacy PSMS and PSMS-EX Performance Differences
