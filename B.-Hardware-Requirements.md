@@ -4,7 +4,9 @@ PSMoveServiceEx is not multi-threaded nor does it do any GPU processing.
 The processing thread that takes care of math, filters, and image processing happens in a single thread.
 This means if you want responsive tracking you will need a CPU with fast single cores speeds.
 
-However, if you run other heavy applications - such as SteamVR or Virtual Reality Games - you probably want more CPU Cores otherwise those will bottleneck the PSMS-EX processing thread and worsen the tracking quality.
+However, if you run other heavy applications - such as SteamVR or Virtual Reality Games - you probably want more CPU Cores otherwise those will bottleneck the PSMS-EX processing thread and worsen the tracking quality or the other way around.
+
+**More Cameras and a higher Camera refresh rate will increase CPU usage greatly.**
 
 #
 
@@ -25,16 +27,16 @@ It's recommended to connect Playstation Move hardware to only supported devices 
 
 🔵 **Bluetooth Minimum Requirements:**
 * 🎮 **`PSmove (PS3 Gen1 & Gen2)`** Bluetooth 2.1
-* 🎮 **`PSmove (PS4)`** Bluetooth 4.0 *(Needs confirmation)*
+* 🎮 **`PSmove (PS4)`** Bluetooth 4.0
 
 #
 
-🔵 **Bluetooth Receivers Tested:**
- * ✔️ **`USB`** ASUS USB-BT400 - Bluetooth 4.0 - *(Confirmed to work)*
- * ✔️ **`USB`** Mpow BH456A - Bluetooth 5.0 - *(Confirmed to work)*
- * ✔️ **`USB`** Trust 17772 - Bluetooth 3.0 - *(Confirmed to work)*
- * ⚠️ **`USB`** Trust 18187 - Bluetooth 4.0 - *(Untested but should work the same as Trust 17772)*
- * ⚠️ **`USB`** ASUS USB-BT500 - Bluetooth 5.0 - *(Untested but should work the same as ASUS USB-BT400)*
+🔵 **Bluetooth Radios Tested:**
+ * ✔️ **`USB`** ASUS USB-BT400 - Bluetooth 4.0
+ * ✔️ **`USB`** Mpow BH456A - Bluetooth 5.0
+ * ✔️ **`USB`** Trust 17772 - Bluetooth 3.0
+ * ⚠️ **`USB`** Trust 18187 - Bluetooth 4.0 - *(Untested but should work the same as ``Trust 17772``)*
+ * ⚠️ **`USB`** ASUS USB-BT500 - Bluetooth 5.0 - *(Untested but should work the same as ``ASUS USB-BT400``)*
  * ⚠️ **`USB`** Generic Adapter - *(Any generic adapter should work as long they do not need special drivers)*
  * ❌ **`On-Board`** Generic - ***(Not recommended)***
 
