@@ -114,10 +114,6 @@ The amount of Playstation Eyes you can run on tested USB controllers on differen
  * 🖥️ USB 3.2 (20 Gbit) - **ASmedia**
    * ⚠️ *Untested but should outperform any of the above.*
 
-
-## ▶️ Legacy PSMS and PSMS-EX Performance Differences
-There have been major performance improvements during the development of PSMoveServiceEx. Compared to Legacy PSMoveService, PSMoveServiceEx has a performance increase of approx +200%.
-
 #
 
  > **⚠️ This page is still work in progress!**
