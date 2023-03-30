@@ -10,12 +10,13 @@ However, if you run other heavy applications - such as SteamVR or Virtual Realit
 
 #
 
-🔵 **Tested CPUs:**
+🔵 **Tested Processors:**
  * 🟥 **AMD**
    * ✔️ Ryzen 5 3600 6-Core Processor
    * ✔️ Ryzen 7 5700X 8-Core Processor
  * 🟦 **Intel**
    * ✔️ i7 8700K 6-Core Processor
+   * ✔️ i5 9400F 6-Core Processor
 
 ## ▶️ Bluetooth requirements
 > ℹ️ This section only applies to PSmove controllers!
