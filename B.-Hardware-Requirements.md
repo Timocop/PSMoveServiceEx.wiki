@@ -122,6 +122,10 @@ The amount of Playstation Eyes you can run on tested USB controllers on differen
    * ⚠️ *Untested but should be the same as any other USB 3.0 (5 Gbit) controller*
  * 🖥️ USB 3.2 (20 Gbit) - **ASmedia**
    * ⚠️ *Untested but should outperform any of the above.*
+   *  ℹ️  *USB 3.0 Type-A cables will only handle 10 Gbit.*
+
+> ℹ️ *You can see trackers that share same USB controller in `Config Tool` > `Tracker Settings`.*
+![PSMoveConfigTool_NwV9ChmO69](https://user-images.githubusercontent.com/22834512/228864408-cc76f58a-3c91-49e4-bb4f-e2e399facb2a.png)
 
 #
 
