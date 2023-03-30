@@ -1,9 +1,15 @@
 # 🎥 Playstation 3 Eye
 ![ps3eye](https://user-images.githubusercontent.com/22834512/228905529-e6d25bad-ba73-467e-8325-769117a4f43b.png)
 
- * ℹ️ **Notes**
-   * This camera is recommended.
-   * Playstation 3 Eyes work natively with PSMoveServiceEx.
+Playstation 3 Eye (aka PSEyes) are the most common and recommended cameras to use with PSMoveServiceEx.
+Since they work natively with PSMoveServiceEx, most automation tools such as automatic exposure or automatic color detection will work just fine.
+They also allow higher framerates compared to generic webcams (see below) which can reduce the tracking latency greatly.
+But because their very high bandwidth requirements, most people run into issues using more then 2 cameras with high framerates.
+
+If you have a low-end computer with limited USB ports or controllers, you might want to switch to generic webcams.
+However, if you got multiple USB controllers in a more mid-range or high-end gaming computer, this is the best option.
+
+> ℹ️  For more information about USB bandwidth and USB controllers, check out [USB requirements](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements).
 
  * 🟢 **Pros**
    * Up to ``640x480@75Hz`` / ``320x240@187Hz``.
@@ -42,6 +48,15 @@
    * High latency.
    * Hue, saturation and value sensitivity might differ from camera to camera.
 
-#
+# 🎮 Playstation Motion/Move
+![psmove](https://user-images.githubusercontent.com/22834512/228964771-b91a9c8d-1988-4b28-b27e-6a694ac73b77.png)
+
+# 📱 Phone
+![phone](https://user-images.githubusercontent.com/22834512/228965950-e8063970-c7ce-4f84-aa4d-2566e5178435.png)
+
+
+# 📱 SlimeVR
+![slimevr](https://user-images.githubusercontent.com/22834512/228965961-f910cad4-c681-41fd-899b-f15b9bcac714.png)
+
 
 > **⚠️ This page is still work in progress!**
