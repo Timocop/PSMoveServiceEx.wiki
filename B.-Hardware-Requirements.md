@@ -26,8 +26,8 @@ It's recommended to connect Playstation Move hardware to only supported devices 
 #
 
 🔵 **Bluetooth Minimum Requirements:**
-* 🎮 **`PSmove (PS3 Gen1 & Gen2)`** Bluetooth 2.1
-* 🎮 **`PSmove (PS4)`** Bluetooth 4.0
+* 🎮 **`PSmove (PS3 Gen1 & Gen2)`**0 - Bluetooth 2.1
+* 🎮 **`PSmove (PS4)`** - Bluetooth 4.0
 
 #
 
