@@ -49,12 +49,16 @@ Since every webcam is built differently some additional steps are needed - such 
 # 🎮 Playstation Motion/Move
 ![psmove](https://user-images.githubusercontent.com/22834512/228964771-b91a9c8d-1988-4b28-b27e-6a694ac73b77.png)
 
+todo
+
 # 📱 Phone
 ![phone](https://user-images.githubusercontent.com/22834512/228965950-e8063970-c7ce-4f84-aa4d-2566e5178435.png)
+
 todo
 
 # 📱 SlimeVR
 ![slimevr](https://user-images.githubusercontent.com/22834512/228965961-f910cad4-c681-41fd-899b-f15b9bcac714.png)
+
 todo
 
 #
