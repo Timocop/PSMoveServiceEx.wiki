@@ -1,5 +1,10 @@
-### [Home](https://github.com/Timocop/PSMoveServiceEx/wiki)
+### [ℹ️ Home](https://github.com/Timocop/PSMoveServiceEx/wiki)
+ * [➡️ What is PSMoveService](https://github.com/Timocop/PSMoveServiceEx/wiki#%EF%B8%8F-what-is-psmoveservice)
+ * [➡️ What is PSMoveServiceEx](https://github.com/Timocop/PSMoveServiceEx/wiki#%EF%B8%8F-what-is-psmoveserviceex)
+ * [➡️ Goal of PSMoveServiceEx](https://github.com/Timocop/PSMoveServiceEx/wiki#%EF%B8%8F-goal-of-psmoveserviceex)
+ * [➡️ Why Color Tracking](https://github.com/Timocop/PSMoveServiceEx/wiki#%EF%B8%8F-why-color-tracking)
+ * [➡️ Why Playstation Move / PSVR](https://github.com/Timocop/PSMoveServiceEx/wiki#%EF%B8%8F-why-playstation-move--psvr)
 
-### [Hardware Requirements](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements)
+### [ℹ️ Hardware Requirements](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements)
 
-### [Compatible Devices](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices)
+### [ℹ️ Compatible Devices](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices)
