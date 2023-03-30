@@ -36,7 +36,7 @@
    * Very low USB bandwidth requirements due to MJPG compression.
 * 🔴 **Cons**
    * Some cameras have exposure and gain settings unavailable.
-   * Most cameras are limited to 30 fps.
+   * Most cameras are limited to 30Hz.
    * Most cameras have automatic adjustments that can not be turned off which makes color tracking near impossible.
    * Requires additional lens distortion calibration because the camera lens differs from camera to camera.
    * High latency.
