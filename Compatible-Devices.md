@@ -51,6 +51,16 @@ Since every webcam is built differently some additional steps are needed - such 
 
 todo
 
+# 🎥 Playstation 4 Stereo Camera
+![PS4Cams](https://user-images.githubusercontent.com/22834512/228997882-6ff4c8d2-aeb4-4cde-96ab-aaf39479c672.png)
+
+todo
+
+# 🎥 Kinect 360 & Kinect One
+![Kinects](https://user-images.githubusercontent.com/22834512/228997932-e958a0b8-ffd8-4d2c-b8b3-ed2be209f3be.png)
+
+todo
+
 # 📱 Phone
 ![phone](https://user-images.githubusercontent.com/22834512/228965950-e8063970-c7ce-4f84-aa4d-2566e5178435.png)
 
