@@ -12,3 +12,10 @@
  * [USB requirements](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements)
 
 ### [ℹ️ Compatible Devices](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices)
+* [Playstation 3 Eye](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-3-eye)
+* [Generic Webcam](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-generic-webcam)
+* [Playstation Motion/Move](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-motionmove)
+* [Playstation 4 Stereo Camera](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-4-stereo-camera)
+* [Kinect 360 & Kinect One](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-kinect-360--kinect-one)
+* [Phone](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-phone)
+* [SlimeVR](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-slimevr)
