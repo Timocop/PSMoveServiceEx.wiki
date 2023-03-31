@@ -22,6 +22,6 @@
 * Controllers
   * [Playstation Motion/Move](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-motionmove)
 
-* Trackers
+* Misc
   * [Phone](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-phone)
   * [SlimeVR](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-slimevr)
