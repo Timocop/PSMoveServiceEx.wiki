@@ -46,11 +46,6 @@ Since every webcam is built differently some additional steps are needed - such 
    * High latency.
    * Hue, saturation, and value sensitivity might differ from camera to camera.
 
-# 🎮 Playstation Motion/Move
-![psmove](https://user-images.githubusercontent.com/22834512/228964771-b91a9c8d-1988-4b28-b27e-6a694ac73b77.png)
-
-todo
-
 # 🎥 Playstation 4 Stereo Camera
 ![PS4Cams](https://user-images.githubusercontent.com/22834512/228997882-6ff4c8d2-aeb4-4cde-96ab-aaf39479c672.png)
 
@@ -58,6 +53,11 @@ todo
 
 # 🎥 Kinect 360 & Kinect One
 ![Kinects](https://user-images.githubusercontent.com/22834512/228997932-e958a0b8-ffd8-4d2c-b8b3-ed2be209f3be.png)
+
+todo
+
+# 🎮 Playstation Motion/Move
+![psmove](https://user-images.githubusercontent.com/22834512/228964771-b91a9c8d-1988-4b28-b27e-6a694ac73b77.png)
 
 todo
 
