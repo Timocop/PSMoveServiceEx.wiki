@@ -51,10 +51,16 @@ Since every webcam is built differently some additional steps are needed - such 
 # 🎥 Playstation 4 Stereo Camera
 ![PS4Cams](https://user-images.githubusercontent.com/22834512/228997882-6ff4c8d2-aeb4-4cde-96ab-aaf39479c672.png)
 
+> ⚠️ **This device is not yet supported by PSMoveServiceEx!**
+
 todo
 
 # 🎥 Kinect 360 & Kinect One
 ![Kinects](https://user-images.githubusercontent.com/22834512/228997932-e958a0b8-ffd8-4d2c-b8b3-ed2be209f3be.png)
+
+> ℹ️ This device only works in combination with third-party software.
+
+> ⚠️ **This device is not yet supported by PSMoveServiceEx!**
 
 todo
 
