@@ -84,6 +84,8 @@ It is not a reliable way to check it that way!**
 > ⚠️ **PSMoveServiceEx does not yet have optical drift correction available!
 Magnetometer-less controller will experience yaw drift over time!**
 
+![](https://user-images.githubusercontent.com/22834512/231182515-3d722cd4-d165-41e6-8cb8-cdb84a0f1b2c.png)
+
 ## Playstation 3 Motion Controller (Generation 1)
 
 The Playstation 3 Motion Controller Generation 1 *(aka PS3 Move Gen1)* is the only controller that has a [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) available.
