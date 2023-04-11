@@ -68,13 +68,13 @@ todo
 ![psmove](https://user-images.githubusercontent.com/22834512/228964771-b91a9c8d-1988-4b28-b27e-6a694ac73b77.png)
 
 Playstation Move Motion controllers are the recommended controllers to use and are made for 3D pose tracking using the visible light spectrum. 
-Those controllers are natively supported in PSMoveServiceEx and it's possible to read IMU data such as gyroscope, accelerometer, - Magnetometer when available - and even control the LED bulb and rumble. 
+Those controllers are natively supported in PSMoveServiceEx and it's possible to read IMU data such as gyroscope, accelerometer, - magnetometer when available - and even control the LED bulb and rumble. 
 
 Playstation Move Motion controllers do not need any special drivers. Once connected, it will appear as a DirectInput legacy game controller.
-To use the Playstation Move Motion Controller on your Computer a Bluetooth connection is required so you need a Bluetooth adapter. More information about Bluetooth, check [**Bluetooth requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-bluetooth-requirements).
+A Bluetooth connection is required to use the Playstation Move Motion controller on your Computer. So you need a Bluetooth adapter as well. For more information about Bluetooth, check [**Bluetooth requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-bluetooth-requirements).
 
-Currently, there are 2 versions of Playstation Motion controllers, Playstation 3 and Playstation 4. The version of Playstation Motion controllers can be identified by the sticker on the back of the controller (see below). The Playstation 3 version of the controller has two generations. 
-Earlier generations have an additional [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) available while generation 2 have them disabled. Playstation 4 Motion controllers have the Magnetometer completely stripped. Magnetometer-less Playstation Motion controllers experience yaw drift due to missing yaw drift correction using the Magnetometer.
+Currently, there are 2 versions of Playstation Motion controllers, Playstation 3 and Playstation 4. The version of these controllers can be identified by the sticker on the back of the controller (see below). The Playstation 3 version of the controller has two Generations. 
+Earlier generations have an additional [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) available while Generation 2 have them disabled. Playstation 4 Motion controllers have the Magnetometer completely stripped. Magnetometer-less controllers experience yaw drift due to missing yaw drift correction using the Magnetometer.
 
 > ✅ **It is recommended to get the Playstation 3 Generation 1 Motion controller with Magnetometer.**
 
@@ -87,10 +87,12 @@ Magnetometer-less controller will experience yaw drift over time!**
 ## Playstation 3 Motion Controller (Generation 1)
 
 The Playstation 3 Motion Controller Generation 1 *(aka PS3 Move Gen1)* is the only controller that has a [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) available.
-To identify the controller look at the sticker on the back of the controller and check the model and serial number.
 
-To check if it is a Playstation 3 version, the model should be ``CECH-ZCM1#`` *(whereas # is a random letter)*.
-As for the generation, check the beginning of the long serial number. Generation 1 Motion Controllers should start with ``G``, ``0``, ``1`` or ``2``.
+To identify the controller, look at the sticker on the back of the controller and check the model and serial number.
+
+To check if the controller is a Playstation 3 version, the model should be ``CECH-ZCM1#`` *(whereas # is a random letter)*.
+
+Check the beginning of the long serial number to identify the Generation of the controller. Generation 1 Motion Controllers should start with ``G``, ``0``, ``1`` or ``2``.
 
  ℹ️ Details
  - Frequency: ``120Hz`` *(60Hz real)*
@@ -107,16 +109,16 @@ The Playstation 3 Motion Controller Generation 2 *(aka PS3 Move Gen2)* is the sa
 
  > ℹ️ Using this controller may cause yaw to drift over time due to missing Magnetometer yaw drift correction.
  
-To identify the controller look at the sticker on the back of the controller and check the model and serial number.
+To identify the controller, look at the sticker on the back of the controller and check the model and serial number.
 
-To check if it is a Playstation 3 version, the model should be ``CECH-ZCM1#`` *(whereas # is a random letter)*.
+To check if the controller is a Playstation 3 version, the model should be ``CECH-ZCM1#`` *(whereas # is a random letter)*.
 
-As for the generation, check the beginning of the long serial number. Generation 2 Motion controllers should start with ``3`` or higher.
+Check the beginning of the long serial number to identify the Generation of the controller. Generation 2 Motion controllers should start with ``3`` or higher.
 
  ℹ️ Details
  - Frequency: ``120Hz`` *(60Hz real)*
  - Model: ``CECH-ZCM1``
- - Serial: ``4******`` and higher.
+ - Serial: ``3******`` and higher.
  - Bluetooth: 2.1
  - Battery life: 10 hours
  - USB Type: Mini-USB
