@@ -68,18 +68,21 @@ todo
 ![psmove](https://user-images.githubusercontent.com/22834512/228964771-b91a9c8d-1988-4b28-b27e-6a694ac73b77.png)
 
 Playstation Move Motion controllers are the recommended controllers to use and are made for 3D pose tracking using the visible light spectrum. 
-Those controllers are natively supported in PSMoveServiceEx and it's possible to read IMU data such as gyroscope, accelerometer, - Magnetometer when available - and even control the LED bulb and rumble. Playstation Move Motion controllers do not need any special drivers. Once connected, it will appear as a DirectInput legacy game controller.
+Those controllers are natively supported in PSMoveServiceEx and it's possible to read IMU data such as gyroscope, accelerometer, - Magnetometer when available - and even control the LED bulb and rumble. 
+
+Playstation Move Motion controllers do not need any special drivers. Once connected, it will appear as a DirectInput legacy game controller.
 To use the Playstation Move Motion Controller on your Computer a Bluetooth connection is required so you need a Bluetooth adapter. More information about Bluetooth, check [**Bluetooth requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-bluetooth-requirements).
 
 Currently, there are 2 versions of Playstation Motion controllers, Playstation 3 and Playstation 4. The version of Playstation Motion controllers can be identified by the sticker on the back of the controller (see below). The Playstation 3 version of the controller has two generations. 
-Earlier generations have an additional [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) available while generation 2 have them disabled. Playstation 4 Motion controllers have the Magnetometer completely stripped. Magnetometer-less Playstation Motion controllers experience yaw drift due to missing yaw drift correction using the Magnetometer. PSMoveServiceEx does not yet have optical drift correction available!
+Earlier generations have an additional [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) available while generation 2 have them disabled. Playstation 4 Motion controllers have the Magnetometer completely stripped. Magnetometer-less Playstation Motion controllers experience yaw drift due to missing yaw drift correction using the Magnetometer.
 
-> ℹ️ It is recommended to get the Playstation 3 Generation 1 Motion controller with Magnetometer.
+> ✅ **It is recommended to get the Playstation 3 Generation 1 Motion controller with Magnetometer.**
 
-> ⚠️ **Do not use the model number to identify if the controller is Generation 1 or 2! It is not a reliable way to check it that way!**
+> ⚠️ **Do not use the model number to identify if the controller is Generation 1 or 2!
+It is not a reliable way to check it that way!**
 
 > ⚠️ **PSMoveServiceEx does not yet have optical drift correction available!
-Magnetometer-less controller will experience yaw drift over time**
+Magnetometer-less controller will experience yaw drift over time!**
 
 ## Playstation 3 Motion Controller (Generation 1)
 
@@ -104,7 +107,7 @@ The Playstation 3 Motion Controller Generation 2 *(aka PS3 Move Gen2)* is the sa
 
  > ℹ️ Using this controller may cause yaw to drift over time due to missing Magnetometer yaw drift correction.
  
- > ℹ️ To identify the controller look at the sticker on the back of the controller and check the model and serial number.
+To identify the controller look at the sticker on the back of the controller and check the model and serial number.
 
 To check if it is a Playstation 3 version, the model should be ``CECH-ZCM1#`` *(whereas # is a random letter)*.
 
@@ -127,7 +130,7 @@ The controller itself is bigger than the earlier versions and instead of connect
 
  > ℹ️ Using this controller may cause yaw to drift over time due to missing Magnetometer yaw drift correction.
  
- > ℹ️ To identify the controller look at the sticker on the back of the controller and check the model and serial number.
+To identify the controller look at the sticker on the back of the controller and check the model and serial number.
 
 To check if it is a Playstation 4 version, the model should be ``CECH-ZCM2#`` *(whereas # is a random letter)*.
 
