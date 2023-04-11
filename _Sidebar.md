@@ -13,7 +13,7 @@
 
 ### [ℹ️ Compatible Devices](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices)
 
-  * [Playstation 3 Eye Camera](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-3-eye)
+  * [Playstation 3 Eye Camera](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-3-eye-camera)
   * [Generic Webcam](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-generic-webcam)
   * [Playstation 4 Stereo Camera](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-4-stereo-camera)
   * [Kinect 360 & Kinect One](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-kinect-360--kinect-one)
