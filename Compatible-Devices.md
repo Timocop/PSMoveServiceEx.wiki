@@ -109,7 +109,7 @@ Check the beginning of the long serial number to identify the Generation of the 
 
 The Playstation 3 Motion Controller Generation 2 *(aka PS3 Move Gen2)* is the same as Generation 1 except it has its [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) disabled.
 
- > ℹ️ Using this controller may cause yaw to drift over time due to missing Magnetometer yaw drift correction.
+ > ⚠️ Using this controller may cause yaw to drift over time due to missing Magnetometer yaw drift correction.
  
 To identify the controller, look at the sticker on the back of the controller and check the model and serial number.
 
@@ -132,7 +132,7 @@ Check the beginning of the long serial number to identify the Generation of the 
 The Playstation 4 Motion Controller *(aka PS4 Move)* is a new revision compared to the Playstation 3 Motion Controller.
 The controller itself is bigger than the earlier versions and instead of connecting it with Mini-USB, it requires Micro-USB just like most devices nowadays.
 
- > ℹ️ Using this controller may cause yaw to drift over time due to missing Magnetometer yaw drift correction.
+ > ⚠️ Using this controller may cause yaw to drift over time due to missing Magnetometer yaw drift correction.
  
 To identify the controller look at the sticker on the back of the controller and check the model and serial number.
 
