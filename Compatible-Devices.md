@@ -67,7 +67,7 @@ todo
 # 🎮 Playstation Move Motion Controller
 ![psmove](https://user-images.githubusercontent.com/22834512/228964771-b91a9c8d-1988-4b28-b27e-6a694ac73b77.png)
 
-Playstation Move Motion controllers are the recommended controllers to use and are made for 3D pose tracking using the visible light spectrum. 
+Playstation Move Motion controllers *(aka PSMoves)* are the recommended controllers to use and are made for 3D pose tracking using the visible light spectrum. 
 Those controllers are natively supported in PSMoveServiceEx and it's possible to read IMU data such as gyroscope, accelerometer, - magnetometer when available - and even control the LED bulb and rumble. 
 
 Playstation Move Motion controllers do not need any special drivers. Once connected, it will appear as a DirectInput legacy game controller.
