@@ -1,4 +1,4 @@
-# 🎥 Playstation 3 Eye
+# 🎥 Playstation 3 Eye Camera
 ![ps3eye](https://user-images.githubusercontent.com/22834512/228905529-e6d25bad-ba73-467e-8325-769117a4f43b.png)
 
 Playstation 3 Eyes (aka PSEyes) are the most common and recommended cameras to use with PSMoveServiceEx.
@@ -9,7 +9,7 @@ But because of their very high bandwidth requirements, most people run into issu
 If you have a low-end computer with limited USB ports or controllers, you might want to switch to generic webcams.
 However, if you got multiple USB controllers in a more mid-range or high-end gaming computer, this is the best option.
 
-> ℹ️  For more information about USB bandwidth and USB controllers, check out [USB requirements](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements).
+> ℹ️  For more information about USB bandwidth and USB controllers, check out [**USB requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements).
 
  * 🟢 **Pros**
    * Up to ``640x480@75Hz`` / ``320x240@187Hz``.
@@ -23,22 +23,22 @@ However, if you got multiple USB controllers in a more mid-range or high-end gam
  * 🔴 **Cons**
    * Very high USB bandwidth requirements. USB 3.0 5-Gbit and higher is required to run multiple cameras.
    * Hard to get because of obsolete and old hardware.
-   * No DirectInput by default and requires special drivers (Windows).
+   * No DirectShow by default and requires special drivers (Windows).
    * Raw image stream due to missing MJPG compression.
 
 # 🎥 Generic Webcam
 ![webcam](https://user-images.githubusercontent.com/22834512/228910185-58ba5431-3ce0-4216-86a3-2382da19cf5c.png)
 
-Generic webcams will also work with PSMoveServiceEx, however, [PSMoveServiceEx - Virtual Device Manager](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to get webcams to work.
+Generic webcams will also work with PSMoveServiceEx, however, [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to get webcams to work.
 Since every webcam is built differently some additional steps are needed - such as camera lens distortion calibration - to improve tracking quality.
 
-> ℹ️  For more information about USB bandwidth and USB controllers, check out [USB requirements](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements).
+> ℹ️  For more information about USB bandwidth and USB controllers, check out [**USB requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements).
 
  * 🟢 **Pros**
    * Available everywhere.
    * High-quality webcams for cheap.
    * Wide range of resolution, hertz, and FOV.
-   * Standardized API using DirectInput.
+   * Standardized API using DirectShow.
    * Very low USB bandwidth requirements due to MJPG compression.
 * 🔴 **Cons**
    * Some cameras have exposure and gain settings unavailable.
@@ -64,10 +64,81 @@ todo
 
 todo
 
-# 🎮 Playstation Motion/Move
+# 🎮 Playstation Move Motion Controller
 ![psmove](https://user-images.githubusercontent.com/22834512/228964771-b91a9c8d-1988-4b28-b27e-6a694ac73b77.png)
 
-todo
+Playstation Move Motion controllers are the recommended controllers to use and are made for 3D pose tracking using the visible light spectrum. 
+Those controllers are natively supported in PSMoveServiceEx and it's possible to read IMU data such as gyroscope, accelerometer, - Magnetometer when available - and even control the LED bulb and rumble. Playstation Move Motion controllers do not need any special drivers. Once connected, it will appear as a DirectInput legacy game controller.
+To use the Playstation Move Motion Controller on your Computer a Bluetooth connection is required so you need a Bluetooth adapter. More information about Bluetooth, check [**Bluetooth requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-bluetooth-requirements).
+
+Currently, there are 2 versions of Playstation Motion controllers, Playstation 3 and Playstation 4. The version of Playstation Motion controllers can be identified by the sticker on the back of the controller (see below). The Playstation 3 version of the controller has two generations. 
+Earlier generations have an additional [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) available while generation 2 have them disabled. Playstation 4 Motion controllers have the Magnetometer completely stripped. Magnetometer-less Playstation Motion controllers experience yaw drift due to missing yaw drift correction using the Magnetometer. PSMoveServiceEx does not yet have optical drift correction available!
+
+> ℹ️ It is recommended to get the Playstation 3 Generation 1 Motion controller with Magnetometer.
+
+> ⚠️ **Do not use the model number to identify if the controller is Generation 1 or 2! It is not a reliable way to check it that way!**
+
+> ⚠️ **PSMoveServiceEx does not yet have optical drift correction available!
+Magnetometer-less controller will experience yaw drift over time**
+
+## Playstation 3 Motion Controller (Generation 1)
+
+The Playstation 3 Motion Controller Generation 1 *(aka PS3 Move Gen1)* is the only controller that has a [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) available.
+To identify the controller look at the sticker on the back of the controller and check the model and serial number.
+
+To check if it is a Playstation 3 version, the model should be ``CECH-ZCM1#`` *(whereas # is a random letter)*.
+As for the generation, check the beginning of the long serial number. Generation 1 Motion Controllers should start with ``G``, ``0``, ``1`` or ``2``.
+
+ ℹ️ Details
+ - Frequency: ``120Hz`` *(60Hz real)*
+ - Model: ``CECH-ZCM1``
+ - Serial: ``G******``, ``0******``, ``1******``, ``2******``
+ - Bluetooth: 2.1
+ - Battery life: 10 hours
+ - USB Type: Mini-USB
+ - Sensors: ✅ Gyroscope; ✅ Accelerometer; ✅ Magnetometer
+
+## Playstation 3 Motion Controller (Generation 2)
+
+The Playstation 3 Motion Controller Generation 2 *(aka PS3 Move Gen2)* is the same as Generation 1 except it has its [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) disabled.
+
+ > ℹ️ Using this controller may cause yaw to drift over time due to missing Magnetometer yaw drift correction.
+ 
+ > ℹ️ To identify the controller look at the sticker on the back of the controller and check the model and serial number.
+
+To check if it is a Playstation 3 version, the model should be ``CECH-ZCM1#`` *(whereas # is a random letter)*.
+
+As for the generation, check the beginning of the long serial number. Generation 2 Motion controllers should start with ``3`` or higher.
+
+ ℹ️ Details
+ - Frequency: ``120Hz`` *(60Hz real)*
+ - Model: ``CECH-ZCM1``
+ - Serial: ``4******`` and higher.
+ - Bluetooth: 2.1
+ - Battery life: 10 hours
+ - USB Type: Mini-USB
+ - Sensors: ✅ Gyroscope; ✅ Accelerometer; ❌ Magnetometer
+
+
+## Playstation 4 Motion Controller
+
+The Playstation 4 Motion Controller *(aka PS4 Move)* is a new revision compared to the Playstation 3 Motion Controller.
+The controller itself is bigger than the earlier versions and instead of connecting it with Mini-USB, it requires Micro-USB just like most devices nowadays.
+
+ > ℹ️ Using this controller may cause yaw to drift over time due to missing Magnetometer yaw drift correction.
+ 
+ > ℹ️ To identify the controller look at the sticker on the back of the controller and check the model and serial number.
+
+To check if it is a Playstation 4 version, the model should be ``CECH-ZCM2#`` *(whereas # is a random letter)*.
+
+ ℹ️ Details
+ - Frequency: ``1200Hz`` *(600Hz real)*
+ - Model: ``CECH-ZCM2``
+ - Bluetooth: 4.0
+ - Battery life: +10 hours
+ - USB Type: Micro-USB
+ - Sensors: ✅ Gyroscope; ✅ Accelerometer; ❌ Magnetometer
+
 
 # 📱 Phone
 ![phone](https://user-images.githubusercontent.com/22834512/228965950-e8063970-c7ce-4f84-aa4d-2566e5178435.png)
