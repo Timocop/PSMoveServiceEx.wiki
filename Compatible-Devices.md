@@ -74,14 +74,13 @@ Playstation Move Motion controllers do not need any special drivers. Once connec
 A Bluetooth connection is required to use the Playstation Move Motion controller on your Computer. So you need a Bluetooth adapter as well. For more information about Bluetooth, check [**Bluetooth requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-bluetooth-requirements).
 
 Currently, there are two versions of Playstation Motion controllers: Playstation 3 and Playstation 4. The version of these controllers can be identified by the sticker on the back of the controller (see below). The Playstation 3 version of the controller has two Generations. 
-Generation 1 of the Playstation 3 Motion controller have an additional [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) available while Generation 2 have them disabled and the Playstation 4 Motion controllers have the Magnetometer completely stripped. Magnetometer-less controllers experience yaw drift due to missing yaw drift correction using the Magnetometer.
+Generation 1 of the Playstation 3 Motion controller has an additional [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) while Generation 2 has them disabled and the Playstation 4 Motion controllers have the Magnetometer completely removed. Magnetometer-less controllers experience yaw drift due to missing yaw drift correction using the Magnetometer.
 
 > ✅ **It is recommended to get the Playstation 3 Generation 1 Motion controller with Magnetometer.**
 
-> ⚠️ **Do not use the model number to identify if the controller is Generation 1 or 2!
-It is not a reliable way to check it that way!**
+> ⚠️ **The model number does not determine the generation of a controller!**
 
-> ⚠️ **PSMoveServiceEx does not yet have optical drift correction available!
+> ⚠️ **PSMoveServiceEx does not yet support optical drift correction!
 Magnetometer-less controller will experience yaw drift over time!**
 
 ![](https://user-images.githubusercontent.com/22834512/231182515-3d722cd4-d165-41e6-8cb8-cdb84a0f1b2c.png)
@@ -93,6 +92,8 @@ The Playstation 3 Motion Controller Generation 1 *(aka PS3 Move Gen1)* is the on
 To identify the controller, look at the sticker on the back of the controller and check the model and serial number.
 To check if the controller is a Playstation 3 version, the model should be ``CECH-ZCM1#`` *(whereas # is a random letter)*.
 Check the beginning of the long serial number to identify the Generation of the controller. Generation 1 Motion Controllers should start with ``G``, ``0``, ``1`` or ``2``.
+
+> ⚠️ **Playstation 3 Motion controllers can not be charged with USB wall chargers! They require a data connection. They have to be charged on a computer or docking station.
 
  ℹ️ Details
  - Frequency: ``120Hz`` *(60Hz real)*
@@ -107,8 +108,10 @@ Check the beginning of the long serial number to identify the Generation of the 
 
 The Playstation 3 Motion Controller Generation 2 *(aka PS3 Move Gen2)* is the same as Generation 1 except it has its [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) disabled.
 
- > ⚠️ Using this controller may cause yaw to drift over time due to missing Magnetometer yaw drift correction.
+> ⚠️ Using this controller may cause yaw to drift over time due to missing Magnetometer yaw drift correction.
  
+> ⚠️ **Playstation 3 Motion controllers can not be charged with USB wall chargers! They require a data connection. They have to be charged on a computer or docking station.
+
 To identify the controller, look at the sticker on the back of the controller and check the model and serial number.
 To check if the controller is a Playstation 3 version, the model should be ``CECH-ZCM1#`` *(whereas # is a random letter)*.
 Check the beginning of the long serial number to identify the Generation of the controller. Generation 2 Motion controllers should start with ``3`` or higher.
@@ -126,7 +129,7 @@ Check the beginning of the long serial number to identify the Generation of the 
 ## Playstation 4 Motion Controller
 
 The Playstation 4 Motion Controller *(aka PS4 Move)* is a new revision compared to the Playstation 3 Motion Controller.
-The controller itself is bigger than the earlier versions and instead of connecting it with Mini-USB, it requires Micro-USB just like most devices nowadays.
+The controller itself is more lightweight compared to its earlier versions and instead of connecting it with Mini-USB, it requires Micro-USB just like most devices nowadays. This also means it can be charged with generic USB wall chargers where as older versions can not.
 
  > ⚠️ Using this controller may cause yaw to drift over time due to missing Magnetometer yaw drift correction.
  
