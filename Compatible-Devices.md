@@ -85,7 +85,7 @@ Magnetometer-less controller will experience yaw drift over time!**
 
 ![](https://user-images.githubusercontent.com/22834512/231182515-3d722cd4-d165-41e6-8cb8-cdb84a0f1b2c.png)
 
-## Playstation 3 Motion Controller (Generation 1)
+## 🔵 Playstation 3 Motion Controller (Generation 1)
 
 The Playstation 3 Motion Controller Generation 1 *(aka PS3 Move Gen1)* is the only controller that has a [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) available.
 
@@ -104,7 +104,7 @@ Check the beginning of the long serial number to identify the Generation of the 
  - USB Type: Mini-USB
  - Sensors: ✅ Gyroscope; ✅ Accelerometer; ✅ Magnetometer
 
-## Playstation 3 Motion Controller (Generation 2)
+## 🔵 Playstation 3 Motion Controller (Generation 2)
 
 The Playstation 3 Motion Controller Generation 2 *(aka PS3 Move Gen2)* is the same as Generation 1 except it has its [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) disabled.
 
@@ -126,7 +126,7 @@ Check the beginning of the long serial number to identify the Generation of the 
  - Sensors: ✅ Gyroscope; ✅ Accelerometer; ❌ Magnetometer
 
 
-## Playstation 4 Motion Controller
+## 🔵 Playstation 4 Motion Controller
 
 The Playstation 4 Motion Controller *(aka PS4 Move)* is a new revision compared to the Playstation 3 Motion Controller.
 The controller itself is more lightweight compared to its earlier versions and instead of connecting it with Mini-USB, it requires Micro-USB just like most devices nowadays. This also means it can be charged with generic USB wall chargers where as older versions can not.
