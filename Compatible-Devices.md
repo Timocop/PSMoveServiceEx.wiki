@@ -64,14 +64,14 @@ todo
 
 todo
 
-# 🎮 Playstation Move Motion Controller
+# 🎮 Playstation Motion Controller
 ![psmove](https://user-images.githubusercontent.com/22834512/228964771-b91a9c8d-1988-4b28-b27e-6a694ac73b77.png)
 
-Playstation Move Motion controllers *(aka PSMoves)* are the recommended controllers to use and are made for 3D pose tracking using the visible light spectrum. 
+Playstation Motion controllers *(aka PSMoves)* are the recommended controllers to use and are made for 3D pose tracking using the visible light spectrum. 
 Those controllers are natively supported in PSMoveServiceEx and it's possible to read IMU data such as gyroscope, accelerometer, - magnetometer when available - and even control the LED bulb and rumble. 
 
-Playstation Move Motion controllers do not need any special drivers. Once connected, it will appear as a DirectInput legacy game controller.
-A Bluetooth connection is required to use the Playstation Move Motion controller on your Computer. So you need a Bluetooth adapter as well. For more information about Bluetooth, check [**Bluetooth requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-bluetooth-requirements).
+Playstation Motion controllers do not need any special drivers. Once connected, it will appear as a DirectInput legacy game controller.
+A Bluetooth connection is required to use the Playstation Motion controller on your Computer. So you need a Bluetooth adapter as well. For more information about Bluetooth, check [**Bluetooth requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-bluetooth-requirements).
 
 Currently, there are two versions of Playstation Motion controllers: Playstation 3 and Playstation 4. The version of these controllers can be identified by the sticker on the back of the controller (see below). The Playstation 3 version of the controller has two Generations. 
 Generation 1 of the Playstation 3 Motion controller has an additional [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) while Generation 2 has them disabled and the Playstation 4 Motion controllers have the Magnetometer completely removed. Magnetometer-less controllers experience yaw drift due to missing yaw drift correction using the Magnetometer.
