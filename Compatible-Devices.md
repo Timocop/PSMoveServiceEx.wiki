@@ -87,7 +87,7 @@ Magnetometer-less controller will experience yaw drift over time!**
 
 ## 🔵 Playstation 3 Motion Controller (Generation 1)
 
-The Playstation 3 Motion Controller Generation 1 *(aka PS3 Move Gen1)* is the only controller that has a [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) available.
+The Playstation 3 Motion Controller Generation 1 *(aka PS3 Move Gen1)* is the only controller that has a [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer).
 
 To identify the controller, look at the sticker on the back of the controller and check the model and serial number.
 To check if the controller is a Playstation 3 version, the model should be ``CECH-ZCM1#`` *(whereas # is a random letter)*.
