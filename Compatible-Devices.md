@@ -80,7 +80,7 @@ Generation 1 of the Playstation 3 Motion controller has an additional [Magnetome
 
 > ⚠️ **The model number does not determine the generation of a controller!**
 
-> ⚠️ **PSMoveServiceEx does not yet support optical drift correction!
+> ⚠️ **PSMoveServiceEx does not support optical drift correction yet!
 Magnetometer-less controller will experience yaw drift over time!**
 
 ![](https://user-images.githubusercontent.com/22834512/231182515-3d722cd4-d165-41e6-8cb8-cdb84a0f1b2c.png)
