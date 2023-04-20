@@ -134,7 +134,6 @@ The controller itself is more lightweight compared to its earlier versions and i
  > ⚠️ **Using this controller may cause yaw to drift over time due to missing Magnetometer.**
  
 To identify the controller look at the sticker on the back of the controller and check the model and serial number.
-
 To check if it is a Playstation 4 version, the model should be ``CECH-ZCM2#`` *(whereas # is a random letter)*.
 
  ℹ️ Details
