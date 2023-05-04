@@ -24,7 +24,7 @@ However, if you got multiple USB controllers in a more mid-range or high-end gam
    * Very high USB bandwidth requirements. USB 3.0 5-Gbit and higher is required to run multiple cameras.
    * Hard to get because of obsolete and old hardware.
    * No DirectShow by default and requires special drivers (Windows).
-   * Raw image stream due to missing MJPG compression.
+   * Degraded stream quality due to Bayer filter.
 
 # 🎥 Generic Webcam
 ![webcam](https://user-images.githubusercontent.com/22834512/228910185-58ba5431-3ce0-4216-86a3-2382da19cf5c.png)
