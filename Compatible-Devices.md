@@ -144,6 +144,16 @@ To check if it is a PlayStation 4 version, the model should be ``CECH-ZCM2#`` *(
  - USB Type: Micro-USB
  - Sensors: ✅ Gyroscope; ✅ Accelerometer; ❌ Magnetometer
 
+# 🎮 Xbox Controller (XInput Devices)
+![xbox_controller_small](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/87a402ac-5ac2-4058-9c6a-4acbc13da798)
+
+> ⚠️ **This device does not have any optical tracking capabilities! Adding a LED bulb is required for positional data!**
+
+> ⚠️ **This device does not have any IMU (such as gyroscope, accelerometer, - magnetometer)! Adding a remote IMU is required for orientation data!**
+
+> ⚠️ **This device is not yet supported by [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager).**
+
+todo
 
 # 👓 PlayStation VR Head-Mounted Display
 ![psvr](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/facccb0d-8463-4c51-ade0-b7c6ab9a0562)
@@ -172,7 +182,7 @@ To install all necessary drivers you need to use [**PSMoveServiceEx - Virtual De
 
 
 # 📱 Phone
-![phone](https://user-images.githubusercontent.com/22834512/228965950-e8063970-c7ce-4f84-aa4d-2566e5178435.png)
+![phone](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/ccfa84a9-81ca-4a72-af09-5055f49ce788)
 
 todo
 
