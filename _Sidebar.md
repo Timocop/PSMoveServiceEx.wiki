@@ -18,6 +18,7 @@
   * [PlayStation 4 Stereo Camera](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-4-stereo-camera)
   * [Kinect 360 & Kinect One](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-kinect-360--kinect-one)
   * [PlayStation Motion Controller](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-motion-controller)
+  * [Xbox Controller (XInput Devices)](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-xbox-controller-xinput-devices)
   * [PlayStation VR Head-Mounted Display](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-vr-head-mounted-display)
   * [Phone](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-phone)
   * [SlimeVR](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-slimevr)
