@@ -4,7 +4,7 @@
  * [Goal of PSMoveServiceEx](https://github.com/Timocop/PSMoveServiceEx/wiki#%EF%B8%8F-goal-of-psmoveserviceex)
  * [Future of PSMoveServiceEx](https://github.com/Timocop/PSMoveServiceEx/wiki#%EF%B8%8F-future-of-psmoveserviceex)
  * [Why Color Tracking](https://github.com/Timocop/PSMoveServiceEx/wiki#%EF%B8%8F-why-color-tracking)
- * [Why Playstation Move / PSVR](https://github.com/Timocop/PSMoveServiceEx/wiki#%EF%B8%8F-why-playstation-move--psvr)
+ * [Why PlayStation Move / PSVR](https://github.com/Timocop/PSMoveServiceEx/wiki#%EF%B8%8F-why-playstation-move--psvr)
 
 ### [ℹ️ Hardware Requirements](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements)
  * [CPU and GPU requirements](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-cpu-and-gpu-requirements)
@@ -13,10 +13,11 @@
 
 ### [ℹ️ Compatible Devices](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices)
 
-  * [Playstation 3 Eye Camera](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-3-eye-camera)
+  * [PlayStation 3 Eye Camera](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-3-eye-camera)
   * [Generic Webcam](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-generic-webcam)
-  * [Playstation 4 Stereo Camera](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-4-stereo-camera)
+  * [PlayStation 4 Stereo Camera](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-4-stereo-camera)
   * [Kinect 360 & Kinect One](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-kinect-360--kinect-one)
-  * [Playstation Motion Controller](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-motion-controller)
+  * [PlayStation Motion Controller](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-motion-controller)
+  * [PlayStation VR Head-Mounted Display](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-vr-head-mounted-display)
   * [Phone](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-phone)
   * [SlimeVR](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-slimevr)
