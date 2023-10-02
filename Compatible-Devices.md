@@ -149,7 +149,7 @@ To check if it is a PlayStation 4 version, the model should be ``CECH-ZCM2#`` *(
 
 > ⚠️ **This device does not have any optical tracking capabilities! Adding a LED bulb is required for positional data!**
 
-> ⚠️ **This device does not have any IMU (such as gyroscope, accelerometer, - magnetometer)! Adding a remote IMU is required for orientation data!**
+> ⚠️ **This device does not have an IMU (such as gyroscope, accelerometer, - magnetometer) for rotation! Adding a remote IMU is required for orientation data!**
 
 > ⚠️ **This device is not yet supported by [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager).**
 
