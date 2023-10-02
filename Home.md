@@ -1,5 +1,5 @@
 ## ▶️ What is PSMoveService
-PSMoveService **(PSMoveService Legacy)** is a background service that communicates with Playstation Move devices such as PSMove Controllers and PSVR Headsets *(Morpheus)*. It creates an interface for other third-party apps to use device pose and button information.
+PSMoveService **(PSMoveService Legacy)** is a background service that communicates with PlayStation Move devices such as PSMove Controllers and PSVR Headsets *(Morpheus)*. It creates an interface for other third-party apps to use device pose and button information.
 
 > ℹ️  The original repo is archived and outdated and should not be used.
 
@@ -27,7 +27,7 @@ and way more... (see history of releases)
 > ℹ️ PSMoveServiceEx will be replaced in the future. Please take a look at **Future of PSMoveServiceEx**
 
 ## ▶️ Goal of PSMoveServiceEx
-The goal of PSMoveServiceEx is to move away from Playstation Move devices and add support for more commonly used devices such as Webcams and Phones that will always be available and make PSMoveServiceEx more future-proof.
+The goal of PSMoveServiceEx is to move away from PlayStation Move devices and add support for more commonly used devices such as Webcams and Phones that will always be available and make PSMoveServiceEx more future-proof.
 PSVR is slowly showing its age and it's hard to recommend people buy used PSVR devices - mostly the PSVR Headset Morpheus with its External Processor - because even simple PhoneVR streaming apps are getting more popular, easier to use, and more user-friendly these days.
 
 ## ▶️ Future of PSMoveServiceEx
@@ -37,10 +37,10 @@ Currently PSMoveServiceEx is on life support and there wont be big feature updat
 Color tracking is one of the cheapest, primitive and reliable - if you set everything up correctly that is - tracking methods out in the wild that doesn't require special hardware to work with.
 You will only get positional information of tracking colored bulbs, however, for full 6-DoF tracking you still require additional IMUs *([Inertial Measurement Unit](https://en.wikipedia.org/wiki/Inertial_measurement_unit))* to get orientation data.
 
-## ▶️ Why Playstation Move / PSVR
-Playstation VR is the only Virtual Reality system that makes use of the visible light spectrum for 3D pose. It was and still is a very affordable Virtual Reality system for the Playstation. It is/was also one of the most sold Virtual Reality devices on the market. A perfect candidate to port and make it available for PC. Especially back in 2016 when PCVR Virtual Reality Headsets were still very expensive and sold out a lot.
+## ▶️ Why PlayStation Move / PSVR
+PlayStation VR is the only Virtual Reality system that makes use of the visible light spectrum for 3D pose. It was and still is a very affordable Virtual Reality system for the PlayStation . It is/was also one of the most sold Virtual Reality devices on the market. A perfect candidate to port and make it available for PC. Especially back in 2016 when PCVR Virtual Reality Headsets were still very expensive and sold out a lot.
 
-However, nowadays it's hard to recommend Playstation VR especially with PhoneVR getting more popular, easier to use, and more user-friendly than setting up PSVR. 
+However, nowadays it's hard to recommend PlayStation VR especially with PhoneVR getting more popular, easier to use, and more user-friendly than setting up PSVR. 
 
 Also, everyone already owns a Phone?
 
