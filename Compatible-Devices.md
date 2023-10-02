@@ -1,7 +1,7 @@
-# 🎥 Playstation 3 Eye Camera
+# 🎥 PlayStation 3 Eye Camera
 ![ps3eye](https://user-images.githubusercontent.com/22834512/228905529-e6d25bad-ba73-467e-8325-769117a4f43b.png)
 
-Playstation 3 Eyes (aka PSEyes) are the most common and recommended cameras to use with PSMoveServiceEx.
+PlayStation 3 Eyes (aka PSEyes) are the most common and recommended cameras to use with PSMoveServiceEx.
 Since they work natively with PSMoveServiceEx, most automation tools such as automatic exposure or automatic color detection will work just fine.
 They also allow higher framerates compared to generic webcams (see below) which can reduce the tracking latency greatly.
 But because of their very high bandwidth requirements, most people run into issues using more than 2 cameras with high framerates.
@@ -48,7 +48,7 @@ Since every webcam is built differently some additional steps are needed - such 
    * High latency.
    * Hue, saturation, and value sensitivity might differ from camera to camera.
 
-# 🎥 Playstation 4 Stereo Camera
+# 🎥 PlayStation 4 Stereo Camera
 ![PS4Cams](https://user-images.githubusercontent.com/22834512/228997882-6ff4c8d2-aeb4-4cde-96ab-aaf39479c672.png)
 
 > ⚠️ **This device is not yet supported by PSMoveServiceEx!**
@@ -64,19 +64,19 @@ todo
 
 todo
 
-# 🎮 Playstation Motion Controller
+# 🎮 PlayStation Motion Controller
 ![psmove](https://user-images.githubusercontent.com/22834512/228964771-b91a9c8d-1988-4b28-b27e-6a694ac73b77.png)
 
-Playstation Motion controllers *(aka PSMoves)* are the recommended controllers to use and are made for 3D pose tracking using the visible light spectrum. 
+PlayStation Motion controllers *(aka PSMoves)* are the recommended controllers to use and are made for 3D pose tracking using the visible light spectrum. 
 Those controllers are natively supported in PSMoveServiceEx and it's possible to read IMU data such as gyroscope, accelerometer, - magnetometer when available - and even control the LED bulb and rumble. 
 
-Playstation Motion controllers do not need any special drivers. Once connected, it will appear as a DirectInput legacy game controller.
-A Bluetooth connection is required to use the Playstation Motion controller on your Computer. So you need a Bluetooth adapter as well. For more information about Bluetooth, check [**Bluetooth requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-bluetooth-requirements).
+PlayStation Motion controllers do not need any special drivers. Once connected, it will appear as a DirectInput legacy game controller.
+A Bluetooth connection is required to use the PlayStation Motion controller on your Computer. So you need a Bluetooth adapter as well. For more information about Bluetooth, check [**Bluetooth requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-bluetooth-requirements).
 
-Currently, there are two versions of Playstation Motion controllers: Playstation 3 and Playstation 4. The version of these controllers can be identified by the sticker on the back of the controller (see below). The Playstation 3 version of the controller has two Generations. 
-Generation 1 of the Playstation 3 Motion controller has an additional [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) while Generation 2 has them disabled and the Playstation 4 Motion controllers have the Magnetometer completely removed. Magnetometer-less controllers experience yaw drift due to missing yaw drift correction using the Magnetometer.
+Currently, there are two versions of PlayStation Motion controllers: PlayStation 3 and PlayStation 4. The version of these controllers can be identified by the sticker on the back of the controller (see below). The PlayStation 3 version of the controller has two Generations. 
+Generation 1 of the PlayStation 3 Motion controller has an additional [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) while Generation 2 has them disabled and the PlayStation 4 Motion controllers have the Magnetometer completely removed. Magnetometer-less controllers experience yaw drift due to missing yaw drift correction using the Magnetometer.
 
-> ✅ It is recommended to get the Playstation 3 Generation 1 Motion controller with Magnetometer.
+> ✅ It is recommended to get the PlayStation 3 Generation 1 Motion controller with Magnetometer.
 
 > ⚠️ **The model number does not determine the generation of a controller!**
 
@@ -85,15 +85,15 @@ Magnetometer-less controllers will experience yaw drift over time!**
 
 ![](https://user-images.githubusercontent.com/22834512/231182515-3d722cd4-d165-41e6-8cb8-cdb84a0f1b2c.png)
 
-## 🔵 Playstation 3 Motion Controller (Generation 1)
+## 🔵 PlayStation 3 Motion Controller (Generation 1)
 
-The Playstation 3 Motion Controller Generation 1 *(aka PS3 Move Gen1)* is the only controller that has a [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer).
+The PlayStation  3 Motion Controller Generation 1 *(aka PS3 Move Gen1)* is the only controller that has a [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer).
 
 To identify the controller, look at the sticker on the back of the controller and check the model and serial number.
-To check if the controller is a Playstation 3 version, the model should be ``CECH-ZCM1#`` *(whereas # is a random letter)*.
+To check if the controller is a PlayStation 3 version, the model should be ``CECH-ZCM1#`` *(whereas # is a random letter)*.
 Check the beginning of the long serial number to identify the Generation of the controller. Generation 1 Motion Controllers should start with ``G``, ``0``, ``1`` or ``2``.
 
-> ⚠️ **Playstation 3 Motion controllers can not be charged with USB wall chargers! They require a data connection so they have to be charged on a computer or docking station.**
+> ⚠️ **PlayStation 3 Motion controllers can not be charged with USB wall chargers! They require a data connection so they have to be charged on a computer or docking station.**
 
  ℹ️ Details
  - Frequency: ``120Hz`` *(60Hz real)*
@@ -104,16 +104,16 @@ Check the beginning of the long serial number to identify the Generation of the 
  - USB Type: Mini-USB
  - Sensors: ✅ Gyroscope; ✅ Accelerometer; ✅ Magnetometer
 
-## 🔵 Playstation 3 Motion Controller (Generation 2)
+## 🔵 PlayStation 3 Motion Controller (Generation 2)
 
-The Playstation 3 Motion Controller Generation 2 *(aka PS3 Move Gen2)* is the same as Generation 1 except it has its [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) disabled.
+The PlayStation  3 Motion Controller Generation 2 *(aka PS3 Move Gen2)* is the same as Generation 1 except it has its [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) disabled.
 
 > ⚠️ **Using this controller may cause yaw to drift over time due to missing Magnetometer.**
  
-> ⚠️ **Playstation 3 Motion controllers can not be charged with USB wall chargers! They require a data connection so they have to be charged on a computer or docking station.**
+> ⚠️ **PlayStation 3 Motion controllers can not be charged with USB wall chargers! They require a data connection so they have to be charged on a computer or docking station.**
 
 To identify the controller, look at the sticker on the back of the controller and check the model and serial number.
-To check if the controller is a Playstation 3 version, the model should be ``CECH-ZCM1#`` *(whereas # is a random letter)*.
+To check if the controller is a PlayStation 3 version, the model should be ``CECH-ZCM1#`` *(whereas # is a random letter)*.
 Check the beginning of the long serial number to identify the Generation of the controller. Generation 2 Motion controllers should start with ``3`` or higher.
 
  ℹ️ Details
@@ -126,15 +126,15 @@ Check the beginning of the long serial number to identify the Generation of the 
  - Sensors: ✅ Gyroscope; ✅ Accelerometer; ❌ Magnetometer
 
 
-## 🔵 Playstation 4 Motion Controller
+## 🔵 PlayStation 4 Motion Controller
 
-The Playstation 4 Motion Controller *(aka PS4 Move)* is a new revision compared to the Playstation 3 Motion Controller.
+The PlayStation 4 Motion Controller *(aka PS4 Move)* is a new revision compared to the PlayStation 3 Motion Controller.
 The controller itself is more lightweight compared to its earlier versions and instead of connecting it with Mini-USB, it requires Micro-USB just like most devices nowadays. This also means it can be charged with generic USB wall chargers where as older versions can not.
 
  > ⚠️ **Using this controller may cause yaw to drift over time due to missing Magnetometer.**
  
 To identify the controller look at the sticker on the back of the controller and check the model and serial number.
-To check if it is a Playstation 4 version, the model should be ``CECH-ZCM2#`` *(whereas # is a random letter)*.
+To check if it is a PlayStation 4 version, the model should be ``CECH-ZCM2#`` *(whereas # is a random letter)*.
 
  ℹ️ Details
  - Frequency: ``1200Hz`` *(600Hz real)*
