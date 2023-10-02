@@ -4,7 +4,7 @@ PSMoveServiceEx is not multi-threaded nor does it do any GPU processing.
 The processing thread that takes care of math, filters, and image processing happens in a single thread.
 This means if you want responsive tracking you will need a CPU with fast single cores speeds.
 
-However, if you run other heavy applications - such as SteamVR or Virtual Reality Games - you probably want more CPU Cores otherwise those will bottleneck the PSMS-EX processing thread and worsen the tracking quality or the other way around.
+However, if you run other heavy applications - such as SteamVR or Virtual Reality Games - you probably want more CPU Cores otherwise those will bottleneck the PSMoveServiceEx processing thread and worsen the tracking quality or the other way around.
 
 **More Cameras and a higher Camera refresh rate will increase CPU usage greatly.**
 
@@ -22,7 +22,7 @@ However, if you run other heavy applications - such as SteamVR or Virtual Realit
 > ℹ️ This section only applies to PSmove controllers!
 
 PSmove controllers are mainly connected via Bluetooth. Normally there should be no problem connecting devices over Bluetooth, however, users still report that PSmove controllers - especially PS4 PSmove controllers - still have trouble connecting.
-It's recommended to connect Playstation Move hardware to only supported devices which are listed and tested below.
+It's recommended to connect PlayStation Move hardware to only supported devices which are listed and tested below.
 
 #
 
@@ -56,7 +56,7 @@ It's recommended to connect Playstation Move hardware to only supported devices 
    * 🎮 **`PSmove (PS4)`** Up to 4 controllers.
 
 ## ▶️ USB requirements
- > ℹ️ This section only applies to Cameras (Playstation Eyes and generic Webcams)!
+ > ℹ️ This section only applies to Cameras (PlayStation Eyes and generic Webcams)!
 
 Running multiple cameras at once requires huge amount of bandwidth. Make sure your PC at least has one or more USB 3.0 (5 Gbit) Controllers either On-Board or using PCI-Express USB cards.
 There is also a very big misconception that people think that more USB ports means more bandwidth!
@@ -79,18 +79,18 @@ The only way to increase USB bandwidth is to change your Mainboard or by adding 
 
 # 
 
-🔵 **Playstation Eye Bandwidth:**
+🔵 **PlayStation  Eye Bandwidth:**
 
-Unlike Webcams that use MJPG to compress their streams to reduce USB load, Playstation Eyes have uncompressed raw streams that require huge amount of USB bandwidth to run.
-There have been attempts to try to reduce the USB load for Playstation Eyes. For example, going from RGB to Bayer filter which reduced the USB load by half.
-However, even with that filter, without MJPG, you will most likely run into bandwidth issues connecting more than 3 Playstation Eyes on one USB controller.
+Unlike Webcams that use MJPG to compress their streams to reduce USB load, PlayStation Eyes have uncompressed raw streams that require huge amount of USB bandwidth to run.
+There have been attempts to try to reduce the USB load for PlayStation  Eyes. For example, going from RGB to Bayer filter which reduced the USB load by half.
+However, even with that filter, without MJPG, you will most likely run into bandwidth issues connecting more than 3 PlayStation Eyes on one USB controller.
 You can decrease the Camera Hz to reduce USB load at the cost of higher tracking latency. It is advised to not go below 30 Hz.
 
 #
 
 🔵 **USB Controller Limits:**
 
-The amount of Playstation Eyes you can run on tested USB controllers on different resolutions and framerates:
+The amount of PlayStation Eyes you can run on tested USB controllers on different resolutions and framerates:
 
  * 🖥️ USB 3.1 (10 Gbit) - **AMD / Intel**
    * ``480p`` (640x480)
@@ -125,7 +125,7 @@ The amount of Playstation Eyes you can run on tested USB controllers on differen
    * ⚠️ *Untested but should outperform any of the above.*
    *  ℹ️  *USB 3.0 Type-A cables will only handle 10 Gbit.*
 
-> ℹ️ You can see trackers that share the same USB controller in `PSMS-EX Config Tool` > `Tracker Settings`.
+> ℹ️ You can see trackers that share the same USB controller in `PSMoveServiceEx Config Tool` > `Tracker Settings`.
 ![PSMoveConfigTool_NwV9ChmO69](https://user-images.githubusercontent.com/22834512/228864408-cc76f58a-3c91-49e4-bb4f-e2e399facb2a.png)
 
 #
