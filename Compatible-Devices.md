@@ -155,6 +155,11 @@ To install all necessary drivers you need to use [**PSMoveServiceEx - Virtual De
 
 > ⚠️ **Using this Head-Mounted Display may cause yaw to drift over time due to missing Magnetometer.**
 
+ℹ️ Typical setup for Desktop and PlayStation
+
+![psvr_pc](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/b38f7b70-93cd-4e2e-b8dc-c7f9e3ecd1cc)
+![psvr_ps](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/f594f6ee-7d1a-4cd2-91cc-026f43594f1b)
+
 ℹ️ Details
  - Frequency: ``1000Hz``
  - Model: ``CUH-ZVR1`` (Generation 1) / ``CUH-ZVR2`` (Generation 2)
