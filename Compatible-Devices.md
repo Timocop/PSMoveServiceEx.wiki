@@ -145,6 +145,27 @@ To check if it is a Playstation 4 version, the model should be ``CECH-ZCM2#`` *(
  - Sensors: ✅ Gyroscope; ✅ Accelerometer; ❌ Magnetometer
 
 
+# 👓 PlayStation VR Head-Mounted Display
+![psvr](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/facccb0d-8463-4c51-ade0-b7c6ab9a0562)
+
+The official PlayStation VR head-mounted display is natively supported since ``PSMoveServiceEx v0.23``.
+To install all necessary drivers you need to use [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager).
+
+> ⚠️ **As of now, the build-in LEDs are not used for tracking due to limitations. Add a LED bulb onto the device to enable positional tracking.**
+
+> ⚠️ **Using this Head-Mounted Display may cause yaw to drift over time due to missing Magnetometer.**
+
+ℹ️ Details
+ - Frequency: ``1000Hz``
+ - Model: ``CUH-ZVR1`` (Generation 1) / ``CUH-ZVR2`` (Generation 2)
+ - Connection: USB 2.0, HDMI
+ - Sensors: ✅ Gyroscope; ✅ Accelerometer; ❌ Magnetometer
+ - Display: OLED
+ - Resolution: 1920x1080 (960x1080 per eye)
+ - FOV: ~100°
+ - Additional info: Requires Processor Unit
+
+
 # 📱 Phone
 ![phone](https://user-images.githubusercontent.com/22834512/228965950-e8063970-c7ce-4f84-aa4d-2566e5178435.png)
 
