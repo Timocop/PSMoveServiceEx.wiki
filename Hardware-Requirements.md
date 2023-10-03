@@ -45,6 +45,9 @@ It's recommended to connect PlayStation Move hardware to only supported devices 
 #
 
 🔵 **Bluetooth Bandwidth:**
+
+ > ℹ️ Assuming no other device is connected to the Bluetooth adapter.
+
  * 🟦 Bluetooth 3.0
    * 🎮 **`PSmove (PS3 Gen1 & Gen2)`** Up to 2 controllers.
    * 🎮 **`PSmove (PS4)`** *Unknown. Probably does not work.*
