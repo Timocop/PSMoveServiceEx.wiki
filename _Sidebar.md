@@ -19,6 +19,7 @@
   * [Kinect 360 & Kinect One](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-kinect-360--kinect-one)
   * [PlayStation Motion Controller](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-motion-controller)
   * [Xbox Controller (XInput Devices)](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-xbox-controller-xinput-devices)
+  * [PlayStation Move Navigation Controller](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-move-navigation-controller)
   * [PlayStation VR Head-Mounted Display](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-vr-head-mounted-display)
   * [Phone](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-phone)
   * [SlimeVR](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-slimevr)
