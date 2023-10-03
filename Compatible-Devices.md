@@ -1,5 +1,5 @@
 # 🎥 PlayStation 3 Eye Camera
-![ps3eye](https://user-images.githubusercontent.com/22834512/228905529-e6d25bad-ba73-467e-8325-769117a4f43b.png)
+![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/f700b2d5-e950-40b4-bd5f-0032cedac32b)
 
 PlayStation 3 Eyes (aka PSEyes) are the most common and recommended cameras to use with PSMoveServiceEx.
 Since they work natively with PSMoveServiceEx, most automation tools such as automatic exposure or automatic color detection will work just fine.
@@ -27,7 +27,7 @@ However, if you got multiple USB controllers in a more mid-range or high-end gam
    * Degraded stream quality due to Bayer filter.
 
 # 🎥 Generic Webcam
-![webcam](https://user-images.githubusercontent.com/22834512/228910185-58ba5431-3ce0-4216-86a3-2382da19cf5c.png)
+![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/37b272f1-afd5-4d70-8275-8b14ad48a6cf)
 
 Generic webcams will also work with PSMoveServiceEx, however, [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to get webcams to work.
 Since every webcam is built differently some additional steps are needed - such as camera lens distortion calibration - to improve tracking quality.
@@ -49,14 +49,14 @@ Since every webcam is built differently some additional steps are needed - such 
    * Hue, saturation, and value sensitivity might differ from camera to camera.
 
 # 🎥 PlayStation 4 Stereo Camera
-![PS4Cams](https://user-images.githubusercontent.com/22834512/228997882-6ff4c8d2-aeb4-4cde-96ab-aaf39479c672.png)
+![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/4fe6d82f-a66e-4f7d-9a03-e0bfb201e749)
 
 > ⚠️ **This device is not yet supported by PSMoveServiceEx!**
 
 todo
 
 # 🎥 Kinect 360 & Kinect One
-![Kinects](https://user-images.githubusercontent.com/22834512/228997932-e958a0b8-ffd8-4d2c-b8b3-ed2be209f3be.png)
+![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/7f807222-112d-4358-9c65-a3b453645092)
 
 > ℹ️ This device only works in combination with third-party software.
 
@@ -65,7 +65,7 @@ todo
 todo
 
 # 🎮 PlayStation Motion Controller
-![psmove](https://user-images.githubusercontent.com/22834512/228964771-b91a9c8d-1988-4b28-b27e-6a694ac73b77.png)
+![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/8d93223b-4101-4797-be23-a4559d3d89a3)
 
 PlayStation Motion controllers *(aka PSMoves)* are the recommended controllers to use and are made for 3D pose tracking using the visible light spectrum. 
 Those controllers are natively supported in PSMoveServiceEx and it's possible to read IMU data such as gyroscope, accelerometer, - magnetometer when available - and even control the LED bulb and rumble. 
@@ -145,7 +145,18 @@ To check if it is a PlayStation 4 version, the model should be ``CECH-ZCM2#`` *(
  - Sensors: ✅ Gyroscope; ✅ Accelerometer; ❌ Magnetometer
 
 # 🎮 Xbox Controller (XInput Devices)
-![xbox_controller_small](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/87a402ac-5ac2-4058-9c6a-4acbc13da798)
+![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/f2679b16-cbd6-4257-823d-a7446f8388c6)
+
+> ⚠️ **This device does not have any optical tracking capabilities! Adding a LED bulb is required for positional data!**
+
+> ⚠️ **This device does not have an IMU (such as gyroscope, accelerometer, - magnetometer) for rotation! Adding a remote IMU is required for orientation data!**
+
+> ⚠️ **This device is not yet supported by [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager).**
+
+todo
+
+# 🎮 PlayStation Move Navigation Controller
+![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/00f7e569-37f1-40fd-8112-3810fe073285)
 
 > ⚠️ **This device does not have any optical tracking capabilities! Adding a LED bulb is required for positional data!**
 
@@ -156,7 +167,7 @@ To check if it is a PlayStation 4 version, the model should be ``CECH-ZCM2#`` *(
 todo
 
 # 👓 PlayStation VR Head-Mounted Display
-![psvr](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/facccb0d-8463-4c51-ade0-b7c6ab9a0562)
+![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/c6e9a5e8-3d0c-40eb-9dde-c5e14a484183)
 
 The official PlayStation VR head-mounted display is natively supported since ``PSMoveServiceEx v0.23``.
 To install all necessary drivers you need to use [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager).
@@ -182,12 +193,12 @@ To install all necessary drivers you need to use [**PSMoveServiceEx - Virtual De
 
 
 # 📱 Phone
-![phone](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/ccfa84a9-81ca-4a72-af09-5055f49ce788)
+![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/1edef57b-e459-4c1f-a5fd-ae99aed66b1a)
 
 todo
 
 # 📱 SlimeVR
-![slimevr](https://user-images.githubusercontent.com/22834512/228965961-f910cad4-c681-41fd-899b-f15b9bcac714.png)
+![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/bb2b2fb1-c7fb-47d3-a689-ab30fce7f91b)
 
 todo
 
