@@ -147,9 +147,9 @@ To check if it is a PlayStation 4 version, the model should be ``CECH-ZCM2#`` *(
 # 🎮 Xbox Controller (XInput Devices)
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/f2679b16-cbd6-4257-823d-a7446f8388c6)
 
-> ⚠️ **This device does not have any optical tracking capabilities! Adding a LED bulb is required for positional tracking!**
+> ⚠️ **This device does not have any optical tracking capabilities. Adding a LED bulb is required for positional tracking.**
 
-> ⚠️ **This device does not have an IMU (Inertial measurement unit) for rotation! Adding a remote IMU is required to enable rotation!**
+> ⚠️ **This device does not have an IMU (Inertial measurement unit) for rotation. Adding a remote IMU is required to enable rotation.**
 
 > ⚠️ **This device is not yet supported by [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager).**
 
@@ -158,9 +158,9 @@ todo
 # 🎮 PlayStation Move Navigation Controller
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/00f7e569-37f1-40fd-8112-3810fe073285)
 
-> ⚠️ **This device does not have any optical tracking capabilities! Adding a LED bulb is required for positional tracking!**
+> ⚠️ **This device does not have any optical tracking capabilities. Adding a LED bulb is required for positional tracking.**
 
-> ⚠️ **This device does not have an IMU (Inertial measurement unit) for rotation! Adding a remote IMU is required to enable rotation!**
+> ⚠️ **This device does not have an IMU (Inertial measurement unit) for rotation. Adding a remote IMU is required to enable rotation.**
 
 > ⚠️ **This device is not yet supported by [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager).**
 
