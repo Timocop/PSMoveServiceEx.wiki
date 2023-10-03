@@ -6,7 +6,7 @@ This means if you want responsive tracking you will need a CPU with fast single 
 
 However, if you run other heavy applications - such as SteamVR or Virtual Reality Games - you probably want more CPU Cores otherwise those will bottleneck the PSMoveServiceEx processing thread and worsen the tracking quality or the other way around.
 
-**More Cameras and a higher Camera refresh rate will increase CPU usage greatly.**
+ > ⚠️ **More Cameras and a higher Camera refresh rate will increase CPU usage greatly.**
 
 🔵 **Tested Processors:**
  * 🟥 **AMD**
