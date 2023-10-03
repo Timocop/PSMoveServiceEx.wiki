@@ -61,13 +61,13 @@ It's recommended to connect PlayStation Move hardware to only supported devices 
 ## ▶️ USB requirements
  > ℹ️ This section only applies to Cameras (PlayStation Eyes and generic Webcams)!
 
-Running multiple cameras at once requires huge amount of bandwidth. Make sure your PC at least has one or more USB 3.0 (5 Gbit) Controllers either On-Board or using PCI-Express USB cards.
-There is also a very big misconception that people think that more USB ports means more bandwidth!
-The bandwidth is limited by the USB controller chip to which the ports are connected to. 
-**So adding more ports - like with USB Hubs - on the same USB controller does not increase the bandwidth!** 
+Running multiple cameras at once requires huge amount of bandwidth. Make sure your PC at least has one or more USB 3.0 (5 Gbit) Host Controllers either On-Board or using PCI-Express USB cards.
+There is also a very big misconception that people think that more USB ports means more bandwidth.
+The bandwidth is limited by the USB host controller to which the ports are connected to. 
+**So adding more ports - like with USB Hubs - on the same USB host controller does not increase the bandwidth!** 
 The only way to increase USB bandwidth is to change your Mainboard or by adding a PCI-Express USB card.
 
->⚠️ **If you want to expand your USB bandwidth with a PCI-Express USB card make sure you read carefully what controller chips they use!**
+>⚠️ **If you want to expand your USB bandwidth with a PCI-Express USB card make sure you read carefully what host controllers they use!**
 **Only get a PCI-Express USB card with already tested chip vendors listed below!**
 
 #
@@ -86,14 +86,14 @@ The only way to increase USB bandwidth is to change your Mainboard or by adding 
 
 Unlike Webcams that use MJPG to compress their streams to reduce USB load, PlayStation Eyes have uncompressed raw streams that require huge amount of USB bandwidth to run.
 There have been attempts to try to reduce the USB load for PlayStation  Eyes. For example, going from RGB to Bayer filter which reduced the USB load by half.
-However, even with that filter, without MJPG, you will most likely run into bandwidth issues connecting more than 3 PlayStation Eyes on one USB controller.
+However, even with that filter, without MJPG, you will most likely run into bandwidth issues connecting more than 3 PlayStation Eyes on one USB host controller.
 You can decrease the Camera Hz to reduce USB load at the cost of higher tracking latency. It is advised to not go below 30 Hz.
 
 #
 
-🔵 **USB Controller Limits:**
+🔵 **USB Host Controller Limits:**
 
-The amount of PlayStation Eyes you can run on tested USB controllers on different resolutions and framerates:
+The amount of PlayStation Eyes you can run on tested USB host controllers on different resolutions and framerates:
 
  * 🖥️ USB 3.1 (10 Gbit) - **AMD / Intel**
    * ``480p`` (640x480)
@@ -117,12 +117,15 @@ The amount of PlayStation Eyes you can run on tested USB controllers on differen
    * ``240p`` (320x240)
       * ✔️ `8x` 75Hz
  * 🖥️ USB 3.0 (5 Gbit) - **Fresco**
-   * ⚠️ *Untested but should be the same as any other USB 3.0 (5 Gbit) controller*
+   * ⚠️ *Untested but should be the same as any other USB 3.0 (5 Gbit) host controller*
  * 🖥️ USB 3.2 (20 Gbit) - **ASmedia**
    * ⚠️ *Untested but should outperform any of the above.*
    *  ℹ️  *USB 3.0 Type-A cables will only handle 10 Gbit.*
 
-> ℹ️ You can see trackers that share the same USB controller in `PSMoveServiceEx Config Tool` > `Tracker Settings`.
+🔵 **Shared Trackers:**
+
+> ℹ️ You can see trackers that share the same USB host controller in `PSMoveServiceEx Config Tool` > `Tracker Settings`.
+
 ![](https://user-images.githubusercontent.com/22834512/228864408-cc76f58a-3c91-49e4-bb4f-e2e399facb2a.png)
 
 #
