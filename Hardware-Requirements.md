@@ -98,8 +98,6 @@ The amount of PlayStation Eyes you can run on tested USB controllers on differen
  * 🖥️ USB 3.1 (10 Gbit) - **AMD / Intel**
    * ``480p`` (640x480)
       * ✔️ `3x` 30Hz
-      * ✔️ `3x` 40Hz
-      * ✔️ `2x` 50Hz
       * ✔️ `2x` 60Hz
       * ✔️ `1x` 75Hz *(Mildly corrupted stream)*
    * ``240p`` (320x240)
@@ -107,8 +105,6 @@ The amount of PlayStation Eyes you can run on tested USB controllers on differen
  * 🖥️ USB 3.0 (5 Gbit) - **VLI**
    * ``480p`` (640x480)
      * ✔️ `3x` 30Hz
-     * ✔️ `2x` 40Hz
-     * ✔️ `2x` 50Hz
      * ✔️ `1x` 60Hz
      * ❌ `0x` 75Hz
    * ``240p`` (320x240)
@@ -116,8 +112,6 @@ The amount of PlayStation Eyes you can run on tested USB controllers on differen
  * 🖥️ USB 3.0 (5 Gbit) - **Renesas / NIC**
    * ``480p`` (640x480)
       * ✔️ `3x` 30Hz
-      * ✔️ `3x` 40Hz
-      * ✔️ `2x` 50Hz
       * ✔️ `2x` 60Hz
       * ✔️ `1x` 75Hz *(Mildly corrupted stream)*
    * ``240p`` (320x240)
@@ -129,7 +123,7 @@ The amount of PlayStation Eyes you can run on tested USB controllers on differen
    *  ℹ️  *USB 3.0 Type-A cables will only handle 10 Gbit.*
 
 > ℹ️ You can see trackers that share the same USB controller in `PSMoveServiceEx Config Tool` > `Tracker Settings`.
-![PSMoveConfigTool_NwV9ChmO69](https://user-images.githubusercontent.com/22834512/228864408-cc76f58a-3c91-49e4-bb4f-e2e399facb2a.png)
+![](https://user-images.githubusercontent.com/22834512/228864408-cc76f58a-3c91-49e4-bb4f-e2e399facb2a.png)
 
 #
 
