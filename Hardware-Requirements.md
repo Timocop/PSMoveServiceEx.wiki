@@ -8,8 +8,6 @@ However, if you run other heavy applications - such as SteamVR or Virtual Realit
 
 **More Cameras and a higher Camera refresh rate will increase CPU usage greatly.**
 
-#
-
 🔵 **Tested Processors:**
  * 🟥 **AMD**
    * ✔️ Ryzen 5 3600 6-Core Processor
@@ -24,13 +22,9 @@ However, if you run other heavy applications - such as SteamVR or Virtual Realit
 PSmove controllers are mainly connected via Bluetooth. Normally there should be no problem connecting devices over Bluetooth, however, users still report that PSmove controllers - especially PS4 PSmove controllers - still have trouble connecting.
 It's recommended to connect PlayStation Move hardware to only supported devices which are listed and tested below.
 
-#
-
 🔵 **Bluetooth Minimum Requirements:**
 * 🎮 **`PSmove (PS3 Gen1 & Gen2)`** - Bluetooth 2.1
 * 🎮 **`PSmove (PS4)`** - Bluetooth 4.0
-
-#
 
 🔵 **Bluetooth Radios Tested:**
  * ✔️ **`USB`** ASUS USB-BT400 - Bluetooth 4.0
@@ -41,8 +35,6 @@ It's recommended to connect PlayStation Move hardware to only supported devices 
  * ⚠️ **`USB`** Trust 18187 - Bluetooth 4.0 - *(Untested but should work the same as ``Trust 17772``)*
  * ⚠️ **`USB`** Generic Adapter - *(Any generic adapter should work as long they do not need special drivers)*
  * ❌ **`On-Board`** Generic - ***(Not recommended)***
-
-#
 
 🔵 **Bluetooth Bandwidth:**
 
@@ -70,8 +62,6 @@ The only way to increase USB bandwidth is to change your Mainboard or by adding 
 >⚠️ **If you want to expand your USB bandwidth with a PCI-Express USB card make sure you read carefully what host controllers they use!**
 **Only get a PCI-Express USB card with already tested chip vendors listed below!**
 
-#
-
 🔵 **Tested USB Vendors:**
  * ✔️ **`On-Board`** AMD - USB 3.1 (10 Gbit)
  * ✔️ **`On-Board`** Intel - USB 3.1 (10 Gbit)
@@ -80,16 +70,12 @@ The only way to increase USB bandwidth is to change your Mainboard or by adding 
  * ✔️ **`PCI`** Fresco - USB 3.0 (5 Gbit)
  * ✔️ **`On-Board & PCI`** ASmedia - USB 3.2 (20 Gbit)
 
-# 
-
 🔵 **PlayStation  Eye Bandwidth:**
 
 Unlike Webcams that use MJPG to compress their streams to reduce USB load, PlayStation Eyes have uncompressed raw streams that require huge amount of USB bandwidth to run.
 There have been attempts to try to reduce the USB load for PlayStation  Eyes. For example, going from RGB to Bayer filter which reduced the USB load by half.
 However, even with that filter, without MJPG, you will most likely run into bandwidth issues connecting more than 3 PlayStation Eyes on one USB host controller.
 You can decrease the Camera Hz to reduce USB load at the cost of higher tracking latency. It is advised to not go below 30 Hz.
-
-#
 
 🔵 **USB Host Controller Limits:**
 
