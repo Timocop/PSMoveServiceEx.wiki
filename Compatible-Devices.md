@@ -11,7 +11,7 @@ However, if you got multiple USB controllers in a more mid-range or high-end gam
 
 > ℹ️  For more information about USB bandwidth and USB controllers, check out [**USB requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements).
 
- ℹ️ **Additional Device Information:**
+ ℹ️ **Additional Device Information**
  - Resolution: ``640x480@75Hz`` or ``320x240@187Hz``
  - FOV: ``56°`` (Red Dot) / ``75°`` (Blue Dot).
  - USB-Type: ``USB 2.0`` *(should always be connected to USB 3.0 5-Gbit when using multiple PSEyes)*
@@ -38,7 +38,7 @@ Since every webcam is built differently some additional steps are needed - such 
 
 > ℹ️  For more information about USB bandwidth and USB controllers, check out [**USB requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements).
 
- ℹ️ **Additional Device Information:**
+ ℹ️ **Additional Device Information**
  - Resolution: ``1920x1080@30Hz`` or ``640x480@30Hz`` *(usual standard)* 
  - FOV: Usually high FOV
  - USB-Type: ``USB 2.0`` *(should always be connected to USB 3.0 5-Gbit when using multiple Webcams)*
@@ -67,7 +67,7 @@ The PlayStation 4 Stereo Camera will also work with PSMoveServiceEx, however, [*
 
 > ⚠️ **The PlayStation 4 Stereo Camera requires an adapter to be connected to a Computer!**
 
- ℹ️ **Additional Device Information:**
+ ℹ️ **Additional Device Information**
  - FOV: 85°
  - Model: ``CUH-ZEY1`` and ``CUH-ZEY2``
  - Resolution: ``1280x800@60Hz``, ``640x400@120Hz``, ``320x200@240Hz`` or ``160x100@240Hz``
@@ -113,7 +113,7 @@ Check the beginning of the long serial number to identify the Generation of the 
 
 > ⚠️ **PlayStation 3 Motion controllers can not be charged with USB wall chargers! They require a data connection so they have to be charged on a computer or docking station.**
 
- ℹ️ **Additional Device Information:**
+ ℹ️ **Additional Device Information**
  - Frequency: ``120Hz`` *(60Hz real)*
  - Model: ``CECH-ZCM1``
  - Serial: ``G******``, ``0******``, ``1******``, ``2******``
@@ -134,7 +134,7 @@ To identify the controller, look at the sticker on the back of the controller an
 To check if the controller is a PlayStation 3 version, the model should be ``CECH-ZCM1#`` *(whereas # is a random letter)*.
 Check the beginning of the long serial number to identify the Generation of the controller. Generation 2 Motion controllers should start with ``3`` or higher.
 
- ℹ️ **Additional Device Information:**
+ ℹ️ **Additional Device Information**
  - Frequency: ``120Hz`` *(60Hz real)*
  - Model: ``CECH-ZCM1``
  - Serial: ``3******`` and higher.
@@ -154,7 +154,7 @@ The controller itself is more lightweight compared to its earlier versions and i
 To identify the controller look at the sticker on the back of the controller and check the model and serial number.
 To check if it is a PlayStation 4 version, the model should be ``CECH-ZCM2#`` *(whereas # is a random letter)*.
 
- ℹ️ **Additional Device Information:**
+ ℹ️ **Additional Device Information**
  - Frequency: ``1200Hz`` *(600Hz real)*
  - Model: ``CECH-ZCM2``
  - Bluetooth: 4.0
@@ -194,12 +194,12 @@ To install all necessary drivers you need to use [**PSMoveServiceEx - Virtual De
 
 > ⚠️ **Using this Head-Mounted Display may cause yaw to drift over time due to missing Magnetometer.**
 
-ℹ️ **Hardware Setup for Desktop and PlayStation:**
+ℹ️ **Hardware Setup for Desktop and PlayStation**
 
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/b38f7b70-93cd-4e2e-b8dc-c7f9e3ecd1cc)
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/f594f6ee-7d1a-4cd2-91cc-026f43594f1b)
 
-ℹ️ **Additional Device Information:**
+ℹ️ **Additional Device Information**
  - Frequency: ``1000Hz``
  - Model: ``CUH-ZVR1`` (Generation 1) / ``CUH-ZVR2`` (Generation 2)
  - Connection: USB 2.0, HDMI
