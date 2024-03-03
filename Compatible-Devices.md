@@ -33,14 +33,14 @@ However, if you got multiple USB controllers in a more mid-range or high-end gam
 # 🎥 Generic Webcam
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/37b272f1-afd5-4d70-8275-8b14ad48a6cf)
 
-Generic webcams will also work with PSMoveServiceEx, however, [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to get webcams to work.
+Generic webcams will also work with PSMoveServiceEx, however, [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required for webcams to work.
 Since every webcam is built differently some additional steps are needed - such as camera lens distortion calibration - to improve tracking quality.
 
 > ℹ️  For more information about USB bandwidth and USB controllers, check out [**USB requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements).
 
  ℹ️ **Additional Device Information:**
  - Resolution: ``1920x1080@30Hz`` or ``640x480@30Hz`` *(usual standard)* 
- - FOV: Usualy high FOV
+ - FOV: Usually high FOV
  - USB-Type: ``USB 2.0`` *(should always be connected to USB 3.0 5-Gbit when using multiple Webcams)*
 
 🟢 **Pros**
@@ -61,14 +61,14 @@ Since every webcam is built differently some additional steps are needed - such 
 # 🎥 PlayStation 4 Stereo Camera
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/4fe6d82f-a66e-4f7d-9a03-e0bfb201e749)
 
-The PlayStation 4 Stereo Camera will also work with PSMoveServiceEx, however, [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) version v13.0 or higher is required to get the camera to work.
+The PlayStation 4 Stereo Camera will also work with PSMoveServiceEx, however, [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required for the camera to work.
 
 > ℹ️  For more information about USB bandwidth and USB controllers, check out [**USB requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements).
 
 > ⚠️ **The PlayStation 4 Stereo Camera requires an adapter to be connected to a Computer!**
 
  ℹ️ **Additional Device Information:**
- - Field of View: 85°
+ - FOV: 85°
  - Model: ``CUH-ZEY1`` and ``CUH-ZEY2``
  - Resolution: ``1280x800@60Hz``, ``640x400@120Hz``, ``320x200@240Hz`` or ``160x100@240Hz``
  - USB-Type: USB 3.0 *(adapter required)*
