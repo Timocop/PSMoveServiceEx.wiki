@@ -24,7 +24,7 @@
   * [Phone](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-phone)
   * [SlimeVR](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-slimevr)
 
-### [ℹ️ Installation](https://github.com/Timocop/PSMoveServiceEx/wiki)
+### [ℹ️ Installation](https://github.com/Timocop/PSMoveServiceEx/wiki/Installation)
 
   * [Installation using Virtual Device Manager](https://github.com/Timocop/PSMoveServiceEx/wiki/Installation#-installation-using-virtual-device-manager)
   * [Manual Installation](https://github.com/Timocop/PSMoveServiceEx/wiki/Installation#-manual-installation)
