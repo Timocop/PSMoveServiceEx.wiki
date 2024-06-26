@@ -12,7 +12,6 @@
  * [USB requirements](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements)
 
 ### [ℹ️ Compatible Devices](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices)
-
   * [PlayStation 3 Eye Camera](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-3-eye-camera)
   * [Generic Webcam](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-generic-webcam)
   * [PlayStation 4 Stereo Camera](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-playstation-4-stereo-camera)
@@ -25,6 +24,5 @@
   * [SlimeVR](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices#-slimevr)
 
 ### [ℹ️ Installation](https://github.com/Timocop/PSMoveServiceEx/wiki/Installation)
-
   * [Installation using Virtual Device Manager](https://github.com/Timocop/PSMoveServiceEx/wiki/Installation#-installation-using-virtual-device-manager)
   * [Manual Installation](https://github.com/Timocop/PSMoveServiceEx/wiki/Installation#-manual-installation)
