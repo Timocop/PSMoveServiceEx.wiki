@@ -20,8 +20,6 @@ Use **PSMoveServiceEx Config Tool** to configure the PlayStation 3 Eye camera. Y
  - ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/3b1f11e0-36ee-493f-befa-1077382cd775)
  - ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/478f5ad9-393a-4ef6-923b-0938e7a98897)
 
-
-
 # 🧰 Troubleshooting
 
 ### 📍 PSMoveServiceEx Config Tool stream shows 'Tracker timed out.'
