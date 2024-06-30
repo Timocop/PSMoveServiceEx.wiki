@@ -14,11 +14,9 @@ Here is a list that has been changed since PSMoveService Legacy:
 * Added additional settings.
 * Updated User Interface.
 * Support for generic Webcams.
-* Support for 3rd party IMUs such as SlimeVR and owoTrack.
+* Support for third-party IMUs such as SlimeVR, moveTrack or owoTrack.
 * Added additional filters.
-    * `OrientationExternal` Allows usage of 3rd party IMUs for controllers.
-    * `PositionExternalAttachment` Allows parenting controllers to controllers. Creating Joint-Based trackers simulating 6-DoF with 3-DoF.
-* PSMove Emulation for Virtual Controllers (enables orientation for virtual controllers).
+* Added additional filter settings.
 * Improved pose calibration.
 * Automatic color calibration.
 
