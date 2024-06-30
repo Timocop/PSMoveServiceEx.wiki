@@ -16,9 +16,9 @@ To use the PlayStation 3 Eye camera, you will need LibUSB drivers in order for *
 
 # ⚙️ Configuration
 Use **PSMoveServiceEx Config Tool** to configure the PlayStation 3 Eye camera. You can find all camera settings when calibrating controller or head-mounted display colors in ``Config Tool > Tracker Settings > Color Calibration``
- - ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/6d18eff6-aa38-467c-bed5-14deceb7a36a)
- - ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/3b1f11e0-36ee-493f-befa-1077382cd775)
- - ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/478f5ad9-393a-4ef6-923b-0938e7a98897)
+ - > ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/6d18eff6-aa38-467c-bed5-14deceb7a36a)
+ - > ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/3b1f11e0-36ee-493f-befa-1077382cd775)
+ - > ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/478f5ad9-393a-4ef6-923b-0938e7a98897)
 
 # 🧰 Troubleshooting
 
