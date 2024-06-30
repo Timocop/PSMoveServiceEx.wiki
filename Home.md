@@ -14,7 +14,7 @@ Here is a list that has been changed since PSMoveService Legacy:
 * Added additional settings.
 * Updated User Interface.
 * Support for generic Webcams.
-* Support for third-party IMUs such as SlimeVR, moveTrack or owoTrack.
+* Support for third-party IMUs *([Inertial Measurement Unit](https://en.wikipedia.org/wiki/Inertial_measurement_unit))* such as SlimeVR, moveTrack or owoTrack.
 * Added additional filters.
 * Added additional filter settings.
 * Improved pose calibration.
