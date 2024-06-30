@@ -1,5 +1,3 @@
-# 🎥 PlayStation 3 Eye Camera Setup
-
 > ⚠️ **Before connecting or getting PlayStation 3 Eye cameras, first take a look at [Compatible Devices](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices) and [Hardware Requirements](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements)!**
 
 #
