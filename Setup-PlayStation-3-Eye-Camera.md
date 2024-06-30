@@ -10,7 +10,7 @@ Simply connect the PlayStation 3 Eye with any USB port on your Computer.
 # 💿 Installation
 To use the PlayStation 3 Eye camera, you will need LibUSB drivers in order for **PSMoveServiceEx** to receive image streams and change settings from the camera. You can use **[PSMoveServiceEx - Virtual Device Manager](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager)** to install all necessary camera drivers.
 
-> ℹ️  *Those drivers are not compatible with DirectShow and the PlayStation 3 Eye cameras not show as Webcam in Microsoft Windows.*
+> ℹ️  *Those drivers are not compatible with DirectShow and PlayStation 3 Eye cameras will not show as Webcam in Microsoft Windows.*
 
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/831ca78a-8a2a-4b0a-89c1-4355d9b2ea81)
 
