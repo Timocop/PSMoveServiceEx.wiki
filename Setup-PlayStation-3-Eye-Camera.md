@@ -4,13 +4,17 @@
 
 #
 
-# 💻 Connection
+# 🔌 Connection
 Simply connect the PlayStation 3 Eye with any USB port on your Computer.
+
+
+
+Do not exceed 5 meters of total cable length however (including the 1 meter USB cable of the PlayStation 3 Eye camera), if you are using - passive - USB extensions cables. If you need to lay out cables over longer distances, its required to get active repeater USB cables or place USB Hub between them to repeat the data signals to avoid signal loss. Powered active USB cables are not required as PlayStation 3 Eye cameras can still run at a very low USB voltage (``~3.3v``).
 
 # 💿 Installation
 To use the PlayStation 3 Eye camera, you will need LibUSB drivers in order for **PSMoveServiceEx** to receive image streams and change settings from the camera. You can use **[PSMoveServiceEx - Virtual Device Manager](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager)** to install all necessary camera drivers.
 
-> ℹ️  *Those drivers are not compatible with DirectShow and PlayStation 3 Eye cameras will not show as Webcams in Microsoft Windows. Decreasing the risk of other applications accessing them.*
+> 🛡 *Those drivers are not compatible with DirectShow and PlayStation 3 Eye cameras will not show as Webcams in Microsoft Windows. Decreasing the risk of other applications accessing them.*
 
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/831ca78a-8a2a-4b0a-89c1-4355d9b2ea81)
 
@@ -22,7 +26,7 @@ Use **PSMoveServiceEx Config Tool** to configure the PlayStation 3 Eye camera. Y
 
 # 🧰 Troubleshooting
 
-### 1. 📍 PSMoveServiceEx Config Tool stream shows 'Tracker timed out.' or has a unstable framerate.
+### 1. 📌 PSMoveServiceEx Config Tool stream shows 'Tracker timed out.' or has a unstable framerate.
 This means PSMoveServiceEx did not receive any image from the camera in a while or the image could not be received in time from the camera. 
 This can be caused by the following reasons:
  - USB cable too long (signal loss).
@@ -33,5 +37,5 @@ This can be caused by the following reasons:
 
 Please check [Compatible Devices](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices) and [Hardware Requirements](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements) to properly connect your PlayStation 3 Eye camera.
 
-### 2. 📍 PlayStation Eye 3 Cameras do now show in PSMoveServiceEx Config Tool.
-Check if all drivers are installed properly or restart PSMoveServiceEx. If they are and they still wont show up check troubleshooting part **1.**.
+### 2. 📌 PlayStation Eye 3 Cameras do not show in PSMoveServiceEx Config Tool.
+Check if all camera drivers are installed properly as seen in ``Installation`` section of this page or restart PSMoveServiceEx. If they are and they still wont show up check troubleshooting section ``1. 📌``.
