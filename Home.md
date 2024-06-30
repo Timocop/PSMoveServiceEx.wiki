@@ -49,7 +49,3 @@ However, nowadays it's hard to recommend PlayStation VR especially with PhoneVR 
 Also, everyone already owns a Phone?
 
 ![gdfgdarzhsfh](https://user-images.githubusercontent.com/22834512/182504060-1408bfe1-fb81-43fe-b9cd-304ab09fa587.jpg)
-
-#
-
-> **⚠️ This page is still work in progress!**
