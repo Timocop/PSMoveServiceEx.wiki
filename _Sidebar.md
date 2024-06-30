@@ -27,5 +27,5 @@
   * [Installation using Virtual Device Manager](https://github.com/Timocop/PSMoveServiceEx/wiki/Installation#-installation-using-virtual-device-manager)
   * [Manual Installation](https://github.com/Timocop/PSMoveServiceEx/wiki/Installation#-manual-installation)
 
-### ℹ️ Setups
+### ℹ️ Device Setup
   * [PlayStation 3 Eye Camera](https://github.com/Timocop/PSMoveServiceEx/wiki/Setting-up-the-PlayStation-3-Eye-Camera)
