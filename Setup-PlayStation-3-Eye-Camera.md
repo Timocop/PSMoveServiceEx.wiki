@@ -38,4 +38,4 @@ This can be caused by the following reasons:
 Please check [Compatible Devices](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices) and [Hardware Requirements](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements) to properly connect your PlayStation 3 Eye camera.
 
 ### 2. 📌 PlayStation Eye 3 Cameras do not show in PSMoveServiceEx Config Tool.
-Check if all camera drivers are installed properly as seen in ``💿 Installation`` section of this page or restart PSMoveServiceEx. If they are and they still wont show up check troubleshooting section ``1. 📌``.
+Check if all camera drivers are installed properly as seen in ``💿 Installation`` section of this page or restart PSMoveServiceEx. If they are and they still wont show up check troubleshooting section ``🧰 Troubleshooting > 1. 📌``.
