@@ -35,7 +35,7 @@ Currently PSMoveServiceEx is on life support and there wont be big feature updat
 Color tracking is one of the cheapest, primitive and reliable - if you set everything up correctly that is - tracking methods out in the wild that doesn't require special hardware to work with.
 You will only get positional information of tracking colored bulbs, however, for full 6-DoF tracking you still require additional IMUs *([Inertial Measurement Unit](https://en.wikipedia.org/wiki/Inertial_measurement_unit))* to get orientation data.
 
-## ▶️ Why PlayStation Move / PSVR
+## ▶️ Why PlayStation Move / PlayStation VR
 PlayStation VR is the only Virtual Reality system that makes use of the visible light spectrum for 3D pose. It was and still is a very affordable Virtual Reality system for the PlayStation . It is/was also one of the most sold Virtual Reality devices on the market. A perfect candidate to port and make it available for PC. Especially back in 2016 when PCVR Virtual Reality Headsets were still very expensive and sold out a lot.
 
 However, nowadays it's hard to recommend PlayStation VR especially with PhoneVR getting more popular, easier to use, and more user-friendly than setting up PSVR. 
