@@ -13,6 +13,7 @@ However, if you run other heavy applications - such as SteamVR or Virtual Realit
    * ✔️ Ryzen 5 3600 6-Core Processor
    * ✔️ Ryzen 7 5700X 8-Core Processor
  * 🟦 **Intel**
+   * ✔️ i7 9700 8-Core Processor
    * ✔️ i7 8700K 6-Core Processor
    * ✔️ i5 9400F 6-Core Processor
 
