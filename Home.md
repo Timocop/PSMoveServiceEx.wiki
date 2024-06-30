@@ -24,7 +24,7 @@ Here is a list that has been changed since PSMoveService Legacy:
 
 and way more... (see history of releases)
 
-> ℹ️ PSMoveServiceEx will be replaced in the future. Please take a look at **Future of PSMoveServiceEx**
+> ℹ️ PSMoveServiceEx will be replaced in the future. Please take a look at ``Future of PSMoveServiceEx``.
 
 ## ▶️ Goal of PSMoveServiceEx
 The goal of PSMoveServiceEx is to move away from PlayStation Move devices and add support for more commonly used devices such as Webcams and Phones that will always be available and make PSMoveServiceEx more future-proof.
