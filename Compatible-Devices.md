@@ -219,7 +219,3 @@ todo
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/bb2b2fb1-c7fb-47d3-a689-ab30fce7f91b)
 
 todo
-
-#
-
-> **⚠️ This page is still work in progress!**
