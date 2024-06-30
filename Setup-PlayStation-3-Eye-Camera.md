@@ -22,7 +22,7 @@ Use **PSMoveServiceEx Config Tool** to configure the PlayStation 3 Eye camera. Y
 
 # 🧰 Troubleshooting
 
-### 1. 📍 PSMoveServiceEx Config Tool stream shows 'Tracker timed out.' or has a unstable framerate.
+### 📍 PSMoveServiceEx Config Tool stream shows 'Tracker timed out.' or has a unstable framerate.
 This means PSMoveServiceEx did not receive any image from the camera in a while or the image could not be received in time from the camera. 
 This can be caused by the following reasons:
  - USB cable too long (signal loss).
