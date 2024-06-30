@@ -1,7 +1,7 @@
 # 💿 Installation using Virtual Device Manager
 
 This installation method requires **[PSMoveServiceEx - Virtual Device Manager](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager)**.
-Using the **PSMoveServiceEx - Virtual Device Manager** will help your manage **PSMoveServiceEx** better. Providing more additional features, driver installer, easier management, better diagnostics and an automatic updater to keep you up-to-date.
+Using the **PSMoveServiceEx - Virtual Device Manager** will help you manage **PSMoveServiceEx** better. Providing more additional features, driver installer, easier management, better diagnostics and an automatic updater to keep you up-to-date.
 
  - To download **PSMoveServiceEx - Virtual Device Manager**, you go to its GitHub page and navigate to the **[Releases](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager/releases)**.
    > ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/e1fcf0eb-afba-452e-87e2-88a017d1a51e)
