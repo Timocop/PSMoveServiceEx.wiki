@@ -28,4 +28,4 @@
   * [Manual Installation](https://github.com/Timocop/PSMoveServiceEx/wiki/Installation#-manual-installation)
 
 ### ℹ️ Setups
-  * [PlayStation 3 Eye Camera](https://github.com/Timocop/PSMoveServiceEx/wiki/Setup-PlayStation-3-Eye-Camera)
+  * [Setting up the PlayStation 3 Eye Camera](https://github.com/Timocop/PSMoveServiceEx/wiki/Setting-up-the-PlayStation-3-Eye-Camera)
