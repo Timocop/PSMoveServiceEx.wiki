@@ -115,6 +115,3 @@ The amount of PlayStation Eyes you can run on tested USB host controllers on dif
 
 ![](https://user-images.githubusercontent.com/22834512/228864408-cc76f58a-3c91-49e4-bb4f-e2e399facb2a.png)
 
-#
-
- > **⚠️ This page is still work in progress!**
