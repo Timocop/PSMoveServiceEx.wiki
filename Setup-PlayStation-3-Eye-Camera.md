@@ -32,4 +32,4 @@ This means PSMoveServiceEx did not receive any image from the camera in a while 
  - Improper configuration (such as too high framrate).
  - Bad or broken cable.
 
-Please check [Compatible Devices](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices) and [Hardware Requirements](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements) and connect your PlayStation 3 Eye camera properly.
+Please check [Compatible Devices](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices) and [Hardware Requirements](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements) to properly connect your PlayStation 3 Eye camera.
