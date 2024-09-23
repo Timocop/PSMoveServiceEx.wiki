@@ -217,7 +217,7 @@ To install all necessary drivers you need to use [**PSMoveServiceEx - Virtual De
 # 📱 Phone
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/1edef57b-e459-4c1f-a5fd-ae99aed66b1a)
 
-> ℹ️ The [moveTrackVR](https://github.com/Timocop/moveTrackVR) app is recommended to use instead of [owoTrackVR](https://github.com/abb128/owoTrackVRSyncMobile). Unless you are using iOS.
+> ℹ️ The [moveTrackVR](https://github.com/Timocop/moveTrackVR) app is recommended to use for best compability. Unless you are using iOS.
 
 > ⚠️ **This device does not have any optical tracking capabilities. Adding a LED bulb is required for positional tracking.**
 
