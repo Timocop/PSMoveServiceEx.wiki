@@ -217,16 +217,17 @@ To install all necessary drivers you need to use [**PSMoveServiceEx - Virtual De
 # 📱 Phone
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/1edef57b-e459-4c1f-a5fd-ae99aed66b1a)
 
-> ℹ️ The moveTrackVR app is recommended to use instead of owoTrackVR. Unless you are using iOS.
+> ℹ️ The [moveTrackVR](https://github.com/Timocop/moveTrackVR) app is recommended to use instead of [owoTrackVR](https://github.com/abb128/owoTrackVRSyncMobile). Unless you are using iOS.
 
 > ⚠️ **This device does not have any optical tracking capabilities. Adding a LED bulb is required for positional tracking.**
 
 > ⚠️ **This device is not natively supported by PSMoveServiceEx. [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to use this device.**
 
-> ⚠️ **Installing the moveTrackVR/owoTrackVR app onto the device is required to read IMU sensor data.**
+> ⚠️ **Installing the [moveTrackVR](https://github.com/Timocop/moveTrackVR)/[owoTrackVR](https://github.com/abb128/owoTrackVRSyncMobile) app onto the device is required to read IMU sensor data.**
 
 By adding bulbs onto android or iOS phones you can create simple and compact optical trackers. Due to missing input methods, this method is exclusively used to create full body or head-mounted display trackers (such as for PhoneVR). 
-Use the moveTrackVR/owoTrackVR app to connect to [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager).
+
+Use the [moveTrackVR](https://github.com/Timocop/moveTrackVR)/[owoTrackVR](https://github.com/abb128/owoTrackVRSyncMobile) app to connect to [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager).
 
 todo
 
@@ -236,5 +237,13 @@ todo
 > ⚠️ **This device does not have any optical tracking capabilities. Adding a LED bulb is required for positional tracking.**
 
 > ⚠️ **This device is not natively supported by PSMoveServiceEx. [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to use this device.**
+
+> ⚠️ **Magnetometer is disabled by default and needs to be enabled manually. This device will have yaw drift over time with magnetometer disabled.**
+ 
+> ⚠️ **Future SlimeVR ESP firmware updates may be incompatible. Use the [PSMoveServiceEx-SlimeVR-Tracker-ESP](https://github.com/Timocop/PSMoveServiceEx-SlimeVR-Tracker-ESP) firmware instead.**
+ 
+By adding bulbs onto SlimeVR trackers you can create simple and compact optical trackers. Due to missing input methods, this method is exclusively used to create full body or head-mounted display trackers (such as for PhoneVR).
+
+It is recommended to use the custom [PSMoveServiceEx-SlimeVR-Tracker-ESP](https://github.com/Timocop/PSMoveServiceEx-SlimeVR-Tracker-ESP) firmware instead to ensure optimal compatibility and performance. Use the official SlimeVR documentation to know how to flash the firmware to your device.
 
 todo
