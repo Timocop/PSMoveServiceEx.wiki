@@ -223,7 +223,7 @@ To install all necessary drivers you need to use [**PSMoveServiceEx - Virtual De
 
 > ⚠️ **This device is not natively supported by PSMoveServiceEx. [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to use this device.**
 
-> ⚠️ **Installing the moveTrackVR/owoTrackVR app onto the device is required to read IMU sensor data using [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager).**
+> ⚠️ **Installing the moveTrackVR/owoTrackVR app onto the device is required to read IMU sensor data.**
 
 By adding bulbs onto android or iOS phones you can create simple and compact optical trackers. Due to missing input methods, this method is exclusively used to create full body or head-mounted display trackers (such as for PhoneVR). 
 Use the moveTrackVR/owoTrackVR app to connect to [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager).
