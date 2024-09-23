@@ -38,6 +38,8 @@ Since every webcam is built differently some additional steps are needed - such 
 
 > ℹ️  For more information about USB bandwidth and USB controllers, check out [**USB requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements).
 
+> ⚠️ **This device is not natively supported by PSMoveServiceEx. [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to use this device.**
+
  ℹ️ **Additional Device Information**
  - Resolution: ``1920x1080@30Hz`` or ``640x480@30Hz`` *(usual standard)* 
  - FOV: Usually high FOV
@@ -65,7 +67,9 @@ The PlayStation 4 Stereo Camera will also work with PSMoveServiceEx, however, [*
 
 > ℹ️  For more information about USB bandwidth and USB controllers, check out [**USB requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements).
 
-> ⚠️ **The PlayStation 4 Stereo Camera requires an adapter to be connected to a Computer!**
+> ⚠️ **The PlayStation 4 Stereo Camera requires an adapter to be connected to a Computer.**
+
+> ⚠️ **This device is not natively supported by PSMoveServiceEx. [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to use this device.**
 
  ℹ️ **Additional Device Information**
  - FOV: 85°
@@ -78,7 +82,7 @@ The PlayStation 4 Stereo Camera will also work with PSMoveServiceEx, however, [*
 
 > ℹ️ This device only works in combination with third-party software.
 
-> ⚠️ **This device is not yet supported by PSMoveServiceEx!**
+> ⚠️ **This device is not yet supported by PSMoveServiceEx.**
 
 todo
 
@@ -96,10 +100,10 @@ Generation 1 of the PlayStation 3 Motion controller has an additional [Magnetome
 
 > ✅ It is recommended to get the PlayStation 3 Generation 1 Motion controller with Magnetometer.
 
-> ⚠️ **The model number does not determine the generation of a controller!**
+> ⚠️ **The model number does not determine the generation of a controller.**
 
-> ⚠️ **PSMoveServiceEx does not support optical drift correction yet!
-Magnetometer-less controllers will experience yaw drift over time!**
+> ⚠️ **PSMoveServiceEx does not support optical drift correction yet.
+Magnetometer-less controllers will experience yaw drift over time.**
 
 ![](https://user-images.githubusercontent.com/22834512/231182515-3d722cd4-d165-41e6-8cb8-cdb84a0f1b2c.png)
 
@@ -213,9 +217,24 @@ To install all necessary drivers you need to use [**PSMoveServiceEx - Virtual De
 # 📱 Phone
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/1edef57b-e459-4c1f-a5fd-ae99aed66b1a)
 
+> ℹ️ The moveTrackVR app is recommended to use instead of owoTrackVR. Unless you are using iOS.
+
+> ⚠️ **This device does not have any optical tracking capabilities. Adding a LED bulb is required for positional tracking.**
+
+> ⚠️ **This device is not natively supported by PSMoveServiceEx. [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to use this device.**
+
+> ⚠️ **Installing the moveTrackVR/owoTrackVR app onto the device is required to read IMU sensor data using [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager).**
+
+By adding bulbs onto android or iOS phones you can create simple and compact optical trackers. Due to missing input methods, this method is exclusively used to create full body or head-mounted display trackers (such as for PhoneVR). 
+Use the moveTrackVR/owoTrackVR app to connect to [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager).
+
 todo
 
 # 📱 SlimeVR
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/bb2b2fb1-c7fb-47d3-a689-ab30fce7f91b)
+
+> ⚠️ **This device does not have any optical tracking capabilities. Adding a LED bulb is required for positional tracking.**
+
+> ⚠️ **This device is not natively supported by PSMoveServiceEx. [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to use this device.**
 
 todo
