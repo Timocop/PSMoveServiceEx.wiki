@@ -231,7 +231,7 @@ Use the [moveTrackVR](https://github.com/Timocop/moveTrackVR)/[owoTrackVR](https
  ℹ️ **Additional Device Information**
  - Frequency: ``100Hz``
  - Connection: WiFi 2.4 Ghz and 5 Ghz
- - Battery life: Typical phone lifetime
+ - Battery life: Roughly estimated 6 hours (depending on the phones hardware and software)
  - Sensors: ✅ Gyroscope; ✅ Accelerometer; ❓ Magnetometer
 
 # 📱 SlimeVR
