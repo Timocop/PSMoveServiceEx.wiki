@@ -14,7 +14,7 @@ However, if you got multiple USB controllers in a more mid-range or high-end gam
  ℹ️ **Additional Device Information**
  - Resolution: ``640x480@75Hz`` or ``320x240@187Hz``
  - FOV: ``56°`` (Red Dot) / ``75°`` (Blue Dot).
- - USB-Type: ``USB 2.0`` *(should always be connected to USB 3.0 5-Gbit when using multiple PSEyes)*
+ - Connection: ``USB 2.0`` *(should always be connected to USB 3.0 5-Gbit or higher when using multiple devices)*
 
 🟢 **Pros**
  - Build-in four-capsule microphone array for ``stereo 48Hz audio``.
@@ -43,7 +43,7 @@ Since every webcam is built differently some additional steps are needed - such 
  ℹ️ **Additional Device Information**
  - Resolution: ``1920x1080@30Hz`` or ``640x480@30Hz`` *(usual standard)* 
  - FOV: Usually high FOV
- - USB-Type: ``USB 2.0`` *(should always be connected to USB 3.0 5-Gbit when using multiple Webcams)*
+ - Connection: ``USB 2.0`` *(should always be connected to USB 3.0 5-Gbit or higher when using multiple devices)*
 
 🟢 **Pros**
  - Available everywhere.
@@ -75,7 +75,7 @@ The PlayStation 4 Stereo Camera will also work with PSMoveServiceEx, however, [*
  - FOV: 85°
  - Model: ``CUH-ZEY1`` and ``CUH-ZEY2``
  - Resolution: ``1280x800@60Hz``, ``640x400@120Hz``, ``320x200@240Hz`` or ``160x100@240Hz``
- - USB-Type: USB 3.0 *(adapter required)*
+ - Connection: USB 3.0 *(adapter required)*
 
 # 🎥 Kinect 360 & Kinect One
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/7f807222-112d-4358-9c65-a3b453645092)
@@ -121,9 +121,8 @@ Check the beginning of the long serial number to identify the Generation of the 
  - Frequency: ``120Hz`` *(60Hz real)*
  - Model: ``CECH-ZCM1``
  - Serial: ``G******``, ``0******``, ``1******``, ``2******``
- - Bluetooth: 2.1
- - Battery life: 10 hours
- - USB Type: Mini-USB
+ - Connection: Bluetooth 2.1 or Mini-USB
+ - Battery life: ~10 hours
  - Sensors: ✅ Gyroscope; ✅ Accelerometer; ✅ Magnetometer
 
 ## 🔵 PlayStation 3 Motion Controller (Generation 2)
@@ -142,9 +141,8 @@ Check the beginning of the long serial number to identify the Generation of the 
  - Frequency: ``120Hz`` *(60Hz real)*
  - Model: ``CECH-ZCM1``
  - Serial: ``3******`` and higher.
- - Bluetooth: 2.1
- - Battery life: 10 hours
- - USB Type: Mini-USB
+ - Connection: Bluetooth 2.1 or Mini-USB
+ - Battery life: ~10 hours
  - Sensors: ✅ Gyroscope; ✅ Accelerometer; ❌ Magnetometer
 
 
@@ -161,9 +159,8 @@ To check if it is a PlayStation 4 version, the model should be ``CECH-ZCM2#`` *(
  ℹ️ **Additional Device Information**
  - Frequency: ``1200Hz`` *(600Hz real)*
  - Model: ``CECH-ZCM2``
- - Bluetooth: 4.0
- - Battery life: +10 hours
- - USB Type: Micro-USB
+ - Connection: Bluetooth 4.0 or Micro-USB
+ - Battery life: ~10 hours
  - Sensors: ✅ Gyroscope; ✅ Accelerometer; ❌ Magnetometer
 
 # 🎮 Xbox Controller (XInput Devices)
@@ -225,11 +222,17 @@ To install all necessary drivers you need to use [**PSMoveServiceEx - Virtual De
 
 > ⚠️ **Installing the [moveTrackVR](https://github.com/Timocop/moveTrackVR)/[owoTrackVR](https://github.com/abb128/owoTrackVRSyncMobile) app onto the device is required to read IMU sensor data.**
 
+> ⚠️ **Phone standby can cause issues. You may need to disable screen timeout and standby while use.**
+
 By adding bulbs onto android or iOS phones you can create simple and compact optical trackers. Due to missing input methods, this method is exclusively used to create full body or head-mounted display trackers (such as for PhoneVR). 
 
 Use the [moveTrackVR](https://github.com/Timocop/moveTrackVR)/[owoTrackVR](https://github.com/abb128/owoTrackVRSyncMobile) app to connect to [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager).
 
-todo
+ ℹ️ **Additional Device Information**
+ - Frequency: ``100Hz``
+ - Connection: WiFi 2.4 Ghz and 5 Ghz
+ - Battery life: Typical phone lifetime
+ - Sensors: ✅ Gyroscope; ✅ Accelerometer; ❓ Magnetometer
 
 # 📱 SlimeVR
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/bb2b2fb1-c7fb-47d3-a689-ab30fce7f91b)
@@ -246,4 +249,8 @@ By adding bulbs onto SlimeVR trackers you can create simple and compact optical 
 
 It is recommended to use the custom [PSMoveServiceEx-SlimeVR-Tracker-ESP](https://github.com/Timocop/PSMoveServiceEx-SlimeVR-Tracker-ESP) firmware instead to ensure optimal compatibility and performance. Use the official SlimeVR documentation to know how to flash the firmware to your device.
 
-todo
+ ℹ️ **Additional Device Information**
+ - Frequency: ``100Hz``
+ - Connection: WiFi 2.4 Ghz
+ - Battery life: ~15 hours just IMU / ~8 hours with LED (reference is a 1000mAh battery)
+ - Sensors: ✅ Gyroscope; ✅ Accelerometer; ❓ Magnetometer
