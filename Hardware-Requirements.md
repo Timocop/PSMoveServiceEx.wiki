@@ -53,6 +53,8 @@ It's recommended to connect PlayStation Move hardware to only supported devices 
 
 ## ▶️ USB requirements
  > ℹ️ This section only applies to Cameras (PlayStation Eyes and generic Webcams)!
+ 
+> ⚠️ ***The USB naming scheme on this section has been simplified.***
 
 Running multiple cameras at once requires huge amount of bandwidth. Make sure your PC at least has one or more USB 3.0 (5 Gbit) Host Controllers either On-Board or using PCI-Express USB cards.
 There is also a very big misconception that people think that more USB ports means more bandwidth.
@@ -65,11 +67,17 @@ The only way to increase USB bandwidth is to change your Mainboard or by adding 
 
 🔵 **Tested USB Vendors:**
  * ✔️ **`On-Board`** AMD - USB 3.1 (10 Gbit)
- * ✔️ **`On-Board`** Intel - USB 3.1 (10 Gbit)
+   > ℹ️ *On systems with AMD CPUs. Compatible but may be unstable in some cases for example when the CPU has been overclocked.*
+ * ✔️ **`On-Board`** Intel - USB 3.1 (10 Gbit) & USB 3.2 (20 Gbit)
+   > ℹ️ *On systems with Intel CPUs. Very compatible and stable. For some reason USB bandwidth on Intel systems are substantially higher than any of the other tested USB vendors even if they have the same rated bandwidth.*
  * ✔️ **`PCI`** VLI - USB 3.0 (5 Gbit)
- * ✔️ **`PCI`** Renesas / NIC - USB 3.0 (5 Gbit)
+   > ℹ️ *Limited hardware information. Can cause a lot of conflicts, issues and is one of the worst. VLI chipsets are usually used for hub controllers not for main host controllers.*
+ * ✔️ **`PCI`** Renesas / NEC - USB 3.0 (5 Gbit)
+   > ℹ️ *Reliable, compatible, fast and most popular.*
  * ✔️ **`PCI`** Fresco - USB 3.0 (5 Gbit)
+   > ℹ️ *Fast but unstable.*
  * ✔️ **`On-Board & PCI`** ASmedia - USB 3.2 (20 Gbit)
+   > ℹ️ *Fast and lower power consumption but unstable.*
 
 🔵 **PlayStation  Eye Bandwidth:**
 
@@ -82,32 +90,39 @@ You can decrease the Camera Hz to reduce USB load at the cost of higher tracking
 
 The amount of PlayStation Eyes you can run on tested USB host controllers on different resolutions and framerates:
 
- * 🖥️ USB 3.1 (10 Gbit) - **AMD / Intel**
+ * 🖥️ USB 3.1 (10 Gbit) - **AMD**
    * ``480p`` (640x480)
       * ✔️ `3x` 30Hz
       * ✔️ `2x` 60Hz
-      * ✔️ `1x` 75Hz *(Mildly corrupted stream)*
    * ``240p`` (320x240)
-      * ✔️ `8x` 75Hz
+      * ✔️ `8x` 60Hz
+ * 🖥️ USB 3.1 (10 Gbit) - **Intel**
+   * ``480p`` (640x480)
+      * ❓ `7x` 30Hz *(untested)*
+      * ✔️ `7x` 60Hz *(limited testing)*
+   * ``240p`` (320x240)
+      * ✔️ `8x` 60Hz
  * 🖥️ USB 3.0 (5 Gbit) - **VLI**
    * ``480p`` (640x480)
      * ✔️ `3x` 30Hz
      * ✔️ `1x` 60Hz
-     * ❌ `0x` 75Hz
    * ``240p`` (320x240)
-     * ✔️ `8x` 75Hz
+     * ✔️ `8x` 60Hz
  * 🖥️ USB 3.0 (5 Gbit) - **Renesas / NIC**
    * ``480p`` (640x480)
       * ✔️ `3x` 30Hz
       * ✔️ `2x` 60Hz
-      * ✔️ `1x` 75Hz *(Mildly corrupted stream)*
    * ``240p`` (320x240)
-      * ✔️ `8x` 75Hz
+      * ✔️ `8x` 60Hz
  * 🖥️ USB 3.0 (5 Gbit) - **Fresco**
-   * ⚠️ *Untested but should be the same as any other USB 3.0 (5 Gbit) host controller*
+   * ``480p`` (640x480)
+      * ❓ `6x` 30Hz *(untested)*
+      * ✔️ `6x` 60Hz *(limited testing)*
+   * ``240p`` (320x240)
+      * ✔️ `8x` 60Hz
  * 🖥️ USB 3.2 (20 Gbit) - **ASmedia**
    * ⚠️ *Untested but should outperform any of the above.*
-   *  ℹ️  *USB 3.0 Type-A cables will only handle 10 Gbit.*
+   *  ℹ️  *USB 3.0 Type-A cables will limited the bandwidth to 10 Gbit.*
 
 🔵 **Shared Trackers:**
 
