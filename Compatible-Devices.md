@@ -164,6 +164,15 @@ To check if it is a PlayStation 4 version, the model should be ``CECH-ZCM2#`` *(
  - Battery life: ~10 hours
  - Sensors: ✅ Gyroscope; ✅ Accelerometer; ❌ Magnetometer
 
+# 🎮 DualShock 4 Controller
+![](https://github.com/user-attachments/assets/39767bbf-60b1-47a5-a756-265d9624fb07)
+
+ > ⚠️ **Using this controller may cause yaw to drift over time due to missing Magnetometer.**
+ 
+> ⚠️ **This device is not yet supported by [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager).**
+
+todo
+
 # 🎮 Xbox Controller (XInput Devices)
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/f2679b16-cbd6-4257-823d-a7446f8388c6)
 
@@ -198,7 +207,7 @@ To install all necessary drivers you need to use [**PSMoveServiceEx - Virtual De
 
 ℹ️ **Hardware Setup for Desktop and PlayStation**
 
-![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/b38f7b70-93cd-4e2e-b8dc-c7f9e3ecd1cc)
+![](https://github.com/user-attachments/assets/17972408-2820-4188-8ecd-020fa6ee25e5)
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/f594f6ee-7d1a-4cd2-91cc-026f43594f1b)
 
 ℹ️ **Additional Device Information**
