@@ -214,8 +214,6 @@ To install all necessary drivers you need to use [**PSMoveServiceEx - Virtual De
 # 📱 Phone
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/1edef57b-e459-4c1f-a5fd-ae99aed66b1a)
 
-> ℹ️ The [moveTrackVR](https://github.com/Timocop/moveTrackVR) app is recommended to use for best compability. Unless you are using iOS.
-
 > ⚠️ **This device does not have any optical tracking capabilities. Adding a LED bulb is required for positional tracking.**
 
 > ⚠️ **This device is not natively supported by PSMoveServiceEx. [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to use this device.**
@@ -227,6 +225,8 @@ To install all necessary drivers you need to use [**PSMoveServiceEx - Virtual De
 By adding bulbs onto android or iOS phones you can create simple and compact optical trackers. Due to missing input methods, this method is exclusively used to create full body or head-mounted display trackers (such as for PhoneVR). 
 
 Use the [moveTrackVR](https://github.com/Timocop/moveTrackVR)/[owoTrackVR](https://github.com/abb128/owoTrackVRSyncMobile) app to connect to [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager).
+
+> ℹ️ The [moveTrackVR](https://github.com/Timocop/moveTrackVR) app is recommended to use for best compability. Unless you are using iOS.
 
  ℹ️ **Additional Device Information**
  - Frequency: ``100Hz``
