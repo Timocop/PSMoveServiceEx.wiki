@@ -33,12 +33,13 @@ However, if you got multiple USB controllers in a more mid-range or high-end gam
 # 🎥 Generic Webcam
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/37b272f1-afd5-4d70-8275-8b14ad48a6cf)
 
+> ⚠️ **This device is not natively supported by PSMoveServiceEx. [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to use this device.**
+
 Generic webcams will also work with PSMoveServiceEx, however, [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required for webcams to work.
 Since every webcam is built differently some additional steps are needed - such as camera lens distortion calibration - to improve tracking quality.
+Webcam choice is trail and error since there are so many manufactures build webcams differently.
 
 > ℹ️  For more information about USB bandwidth and USB controllers, check out [**USB requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements).
-
-> ⚠️ **This device is not natively supported by PSMoveServiceEx. [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to use this device.**
 
  ℹ️ **Additional Device Information**
  - Resolution: ``1920x1080@30Hz`` or ``640x480@30Hz`` *(usual standard)* 
@@ -50,7 +51,7 @@ Since every webcam is built differently some additional steps are needed - such 
  - High-quality webcams for cheap.
  - Wide range of resolution, hertz, and FOV.
  - Standardized API using DirectShow.
- - Very low USB bandwidth requirements due to MJPG compression.
+ - Very low USB bandwidth requirements due to MJPG compression or YUY2.
 
 🔴 **Cons**
  - Some cameras have exposure and gain settings unavailable.
@@ -63,13 +64,13 @@ Since every webcam is built differently some additional steps are needed - such 
 # 🎥 PlayStation 4 Stereo Camera
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/4fe6d82f-a66e-4f7d-9a03-e0bfb201e749)
 
-The PlayStation 4 Stereo Camera will also work with PSMoveServiceEx, however, [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required for the camera to work.
-
 > ℹ️  For more information about USB bandwidth and USB controllers, check out [**USB requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements).
 
 > ⚠️ **The PlayStation 4 Stereo Camera requires an adapter to be connected to a Computer.**
 
 > ⚠️ **This device is not natively supported by PSMoveServiceEx. [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to use this device.**
+
+The PlayStation 4 Stereo Camera will also work with PSMoveServiceEx, however, [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required for the camera to work.
 
  ℹ️ **Additional Device Information**
  - FOV: 85°
@@ -89,6 +90,11 @@ todo
 # 🎮 PlayStation Motion Controller
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/8d93223b-4101-4797-be23-a4559d3d89a3)
 
+> ⚠️ **The model number does not determine the generation of a controller.**
+
+> ⚠️ **PSMoveServiceEx does not support optical drift correction yet.
+Magnetometer-less controllers will experience yaw drift over time.**
+
 PlayStation Motion controllers *(aka PSMoves)* are the recommended controllers to use and are made for 3D pose tracking using the visible light spectrum. 
 Those controllers are natively supported in PSMoveServiceEx and it's possible to read IMU data such as gyroscope, accelerometer, - magnetometer when available - and even control the LED bulb and rumble. 
 
@@ -100,22 +106,17 @@ Generation 1 of the PlayStation 3 Motion controller has an additional [Magnetome
 
 > ✅ It is recommended to get the PlayStation 3 Generation 1 Motion controller with Magnetometer.
 
-> ⚠️ **The model number does not determine the generation of a controller.**
-
-> ⚠️ **PSMoveServiceEx does not support optical drift correction yet.
-Magnetometer-less controllers will experience yaw drift over time.**
-
 ![](https://user-images.githubusercontent.com/22834512/231182515-3d722cd4-d165-41e6-8cb8-cdb84a0f1b2c.png)
 
 ## 🔵 PlayStation 3 Motion Controller (Generation 1)
+
+> ⚠️ **PlayStation 3 Motion controllers can not be charged with USB wall chargers! They require a data connection so they have to be charged on a computer or docking station.**
 
 The PlayStation  3 Motion Controller Generation 1 *(aka PS3 Move Gen1)* is the only controller that has a [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer).
 
 To identify the controller, look at the sticker on the back of the controller and check the model and serial number.
 To check if the controller is a PlayStation 3 version, the model should be ``CECH-ZCM1#`` *(whereas # is a random letter)*.
 Check the beginning of the long serial number to identify the Generation of the controller. Generation 1 Motion Controllers should start with ``G``, ``0``, ``1`` or ``2``.
-
-> ⚠️ **PlayStation 3 Motion controllers can not be charged with USB wall chargers! They require a data connection so they have to be charged on a computer or docking station.**
 
  ℹ️ **Additional Device Information**
  - Frequency: ``120Hz`` *(60Hz real)*
@@ -127,11 +128,11 @@ Check the beginning of the long serial number to identify the Generation of the 
 
 ## 🔵 PlayStation 3 Motion Controller (Generation 2)
 
-The PlayStation  3 Motion Controller Generation 2 *(aka PS3 Move Gen2)* is the same as Generation 1 except it has its [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) disabled.
-
 > ⚠️ **Using this controller may cause yaw to drift over time due to missing Magnetometer.**
  
 > ⚠️ **PlayStation 3 Motion controllers can not be charged with USB wall chargers! They require a data connection so they have to be charged on a computer or docking station.**
+
+The PlayStation  3 Motion Controller Generation 2 *(aka PS3 Move Gen2)* is the same as Generation 1 except it has its [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) disabled.
 
 To identify the controller, look at the sticker on the back of the controller and check the model and serial number.
 To check if the controller is a PlayStation 3 version, the model should be ``CECH-ZCM1#`` *(whereas # is a random letter)*.
@@ -148,11 +149,11 @@ Check the beginning of the long serial number to identify the Generation of the 
 
 ## 🔵 PlayStation 4 Motion Controller
 
+ > ⚠️ **Using this controller may cause yaw to drift over time due to missing Magnetometer.**
+ 
 The PlayStation 4 Motion Controller *(aka PS4 Move)* is a new revision compared to the PlayStation 3 Motion Controller.
 The controller itself is more lightweight compared to its earlier versions and instead of connecting it with Mini-USB, it requires Micro-USB just like most devices nowadays. This also means it can be charged with generic USB wall chargers where as older versions can not.
 
- > ⚠️ **Using this controller may cause yaw to drift over time due to missing Magnetometer.**
- 
 To identify the controller look at the sticker on the back of the controller and check the model and serial number.
 To check if it is a PlayStation 4 version, the model should be ``CECH-ZCM2#`` *(whereas # is a random letter)*.
 
@@ -188,12 +189,12 @@ todo
 # 👓 PlayStation VR Head-Mounted Display
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/c6e9a5e8-3d0c-40eb-9dde-c5e14a484183)
 
-The official PlayStation VR head-mounted display is natively supported since ``PSMoveServiceEx v0.23``.
-To install all necessary drivers you need to use [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager).
-
 > ⚠️ **As of now, the build-in LEDs are not used for tracking due to limitations. Add a LED bulb onto the device to enable positional tracking.**
 
 > ⚠️ **Using this Head-Mounted Display may cause yaw to drift over time due to missing Magnetometer.**
+
+The official PlayStation VR head-mounted display is natively supported since ``PSMoveServiceEx v0.23``.
+To install all necessary drivers you need to use [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager).
 
 ℹ️ **Hardware Setup for Desktop and PlayStation**
 
