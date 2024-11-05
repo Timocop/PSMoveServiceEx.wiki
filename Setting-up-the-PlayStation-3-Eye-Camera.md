@@ -1,13 +1,15 @@
 > ⚠️ **Before connecting or getting PlayStation 3 Eye cameras, first take a look at [Compatible Devices](https://github.com/Timocop/PSMoveServiceEx/wiki/Compatible-Devices) and [Hardware Requirements](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements)!**
 
-#
+# 📷 PlayStation 3 Eye
+![ps3eye](https://github.com/user-attachments/assets/ec9a8cef-30d4-4b9e-9ec8-48bf7d70a98e)
+
 
 # 🔌 Connection
 Simply connect the PlayStation 3 Eye with any USB port on your Computer.
 
 
 
-Do not exceed 5 meters of total cable length however (including the 1 meter USB cable of the PlayStation 3 Eye camera), if you are using - passive - USB extensions cables. If you need to lay out cables over longer distances, its required to get active repeater USB cables or place USB Hub between them to repeat the data signals to avoid signal loss. Externally powered active USB repeater cables are not required as PlayStation 3 Eye cameras can still run at a very low USB voltage (``~3.3v``).
+Do not exceed 5 meters of total cable length (including the 1 meter USB cable of the PlayStation 3 Eye camera), if you are using passive USB extensions cables. If you need to lay out cables over longer distances, its required to get active repeater USB cables or place USB Hub between them to repeat the data signals to avoid signal loss. Externally powered active USB repeater cables are not required as PlayStation 3 Eye cameras can still run at a very low USB voltage (``~3.3v``).
 
 # 💿 Installation
 To use the PlayStation 3 Eye camera, you will need LibUSB drivers in order for **PSMoveServiceEx** to receive image streams and change settings from the camera. You can use **[PSMoveServiceEx - Virtual Device Manager](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager)** to install all necessary camera drivers.
