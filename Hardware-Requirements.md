@@ -68,7 +68,7 @@ The only way to increase USB bandwidth is to change your Mainboard or by adding 
 🔵 **Tested USB Vendors:**
  * ✔️ **`On-Board`** AMD - USB 3.1 (10 Gbit)
    > ℹ️ *On systems with AMD CPUs. Compatible but may be unstable in some cases for example when the CPU has been overclocked.*
- * ✔️ **`On-Board`** Intel - USB 3.1 (10 Gbit) & USB 3.2 (20 Gbit)
+ * ✔️ **`On-Board`** Intel - USB 3.1 (10 Gbit) & USB 3.2 (20 Gbit) & Thunderbolt (40 Gbit)
    > ℹ️ *On systems with Intel CPUs. Very compatible and stable. For some reason USB bandwidth on Intel systems are substantially higher than any of the other tested USB vendors even if they have the same rated bandwidth.*
  * ✔️ **`PCI`** VLI - USB 3.0 (5 Gbit)
    > ℹ️ *Limited hardware information. Can cause a lot of conflicts, issues and is one of the worst. VLI chipsets are usually used for hub controllers not for main host controllers.*
@@ -121,6 +121,9 @@ The amount of PlayStation Eyes you can run on tested USB host controllers on dif
    * ``240p`` (320x240)
       * ✔️ `8x` 60Hz
  * 🖥️ USB 3.2 (20 Gbit) - **ASmedia**
+   * ⚠️ *Untested but should outperform any of the above.*
+   *  ℹ️  *USB 3.0 Type-A cables will limited the bandwidth to 10 Gbit.*
+ * 🖥️ USB 3.2 / USB 4 (40 Gbit) - **Thunderbolt**
    * ⚠️ *Untested but should outperform any of the above.*
    *  ℹ️  *USB 3.0 Type-A cables will limited the bandwidth to 10 Gbit.*
 
