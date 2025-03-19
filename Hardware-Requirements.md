@@ -76,7 +76,7 @@ The only way to increase USB bandwidth is to change your Mainboard or by adding 
    > ℹ️ *Reliable, compatible, fast and most popular.*
  * ✔️ **`PCI`** Fresco - USB 3.0 (5 Gbit)
    > ℹ️ *Fast but unstable.*
- * ✔️ **`On-Board & PCI`** ASmedia - USB 3.2 (20 Gbit)
+ * ✔️ **`On-Board & PCI`** ASmedia - USB 3.0 (5 Gbit) & USB 3.1 (10 Gbit) & USB 3.2 (20 Gbit) & USB 4.0 (40 Gbit)
    > ℹ️ *Fast and lower power consumption but unstable.*
 
 🔵 **PlayStation  Eye Bandwidth:**
