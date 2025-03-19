@@ -96,10 +96,10 @@ The amount of PlayStation Eyes you can run on tested USB host controllers on dif
       * ✔️ `2x` 60Hz
    * ``240p`` (320x240)
       * ✔️ `8x` 60Hz
- * 🖥️ USB 3.1 (10 Gbit) - **Intel**
+ * 🖥️ USB / Thunderbolt (40 Gbit) - **Intel**
    * ``480p`` (640x480)
-      * ❓ `7x` 30Hz *(untested)*
-      * ✔️ `7x` 60Hz *(limited testing)*
+      * ✔️ `8x` 30Hz
+      * ✔️ `8x` 60Hz
    * ``240p`` (320x240)
       * ✔️ `8x` 60Hz
  * 🖥️ USB 3.0 (5 Gbit) - **VLI**
@@ -120,7 +120,16 @@ The amount of PlayStation Eyes you can run on tested USB host controllers on dif
       * ✔️ `6x` 60Hz *(limited testing)*
    * ``240p`` (320x240)
       * ✔️ `8x` 60Hz
- * 🖥️ USB 3.2 (20 Gbit) - **ASmedia**
+ * 🖥️ USB 3.1 (10 Gbit) - **ASmedia ([ASM3142](https://www.asmedia.com.tw/product/55AYQ83xg4uy6Uj0/0C8YQ4asx4yt2JR4))**
+   * ``480p`` (640x480)
+      * ✔️ `4x` 30Hz
+      * ✔️ `2x` 60Hz
+   * ``240p`` (320x240)
+      * ✔️ `8x` 60Hz
+ * 🖥️ USB 3.2 (20 Gbit) - **ASmedia ([ASM3242](https://www.asmedia.com.tw/product/E0CYQ4fSpaQxdjzA/f32YQ14SmApn1wNA) / [ASM3241](https://www.asmedia.com.tw/product/393yQ5esP7qw6NID/f32YQ14SmApn1wNA))**
+   * ⚠️ *Untested but should outperform any of the above.*
+   *  ℹ️  *USB 3.0 Type-A cables will limited the bandwidth to 10 Gbit.*
+ * 🖥️ USB 4.0 (40 Gbit) - **ASmedia ([ASM4242](https://www.asmedia.com.tw/product/e20zx49yU0SZBUH5/363Zx80yu6sY3XH2))**
    * ⚠️ *Untested but should outperform any of the above.*
    *  ℹ️  *USB 3.0 Type-A cables will limited the bandwidth to 10 Gbit.*
  * 🖥️ USB 3.2 / USB 4 (40 Gbit) - **Thunderbolt**
