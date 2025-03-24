@@ -6,7 +6,7 @@ This means if you want responsive tracking you will need a CPU with fast single 
 
 However, if you run other heavy applications - such as SteamVR or Virtual Reality Games - you probably want more CPU Cores otherwise those will bottleneck the PSMoveServiceEx processing thread and worsen the tracking quality or the other way around.
 
- > ⚠️ **More Cameras and a higher Camera refresh rate will increase CPU usage greatly.**
+ > ⚠️ **More cameras and a higher camera refresh rates will increase CPU usage greatly.**
 
 🔵 **Tested Processors:**
  * 🟥 **AMD**
@@ -54,7 +54,7 @@ It's recommended to connect PlayStation Move hardware to only supported devices 
 ## ▶️ USB requirements
  > ℹ️ This section only applies to Cameras (PlayStation Eyes and generic Webcams)!
  
-> ⚠️ ***The USB naming scheme on this section has been simplified.***
+> ⚠️ **The USB naming scheme on this section has been simplified.**
 
 Running multiple cameras at once requires huge amount of bandwidth. Make sure your PC at least has one or more USB 3.0 (5 Gbit) Host Controllers either On-Board or using PCI-Express USB cards.
 There is also a very big misconception that people think that more USB ports means more bandwidth.
