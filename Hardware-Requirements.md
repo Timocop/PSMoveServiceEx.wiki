@@ -121,7 +121,7 @@ The amount of PlayStation Eyes you can run on tested USB host controllers on dif
  * 🖥️ USB 3.0 (5 Gbit) - **Fresco**
    * ``480p`` (640x480)
       * ❓ `6x` 30Hz *(untested)*
-      * ✔️ `6x` 60Hz *(limited testing)*
+      * ❓ `6x` 60Hz *(limited testing)*
    * ``240p`` (320x240)
       * ✔️ `8x` 60Hz
 
