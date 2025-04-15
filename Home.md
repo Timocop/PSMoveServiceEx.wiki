@@ -1,4 +1,5 @@
-> ### ⚠️ This Wiki is currently under construction.
+> [!WARNING] 
+> This Wiki is currently under construction.
 > This means a lot of entries are either missing or are unfinished. Use with caution.
 > If you cant find what you are searching for please use the GitHub discussions or join our Discord.
 
@@ -7,7 +8,8 @@
 ## ▶️ What is PSMoveService
 PSMoveService **(PSMoveService Legacy)** is a background service that communicates with PlayStation Move devices such as PSMove Controllers and PSVR Headsets *(Morpheus)*. It creates an interface for other third-party apps to use device pose and button information.
 
-> ℹ️  The original repo is archived, unmaintained, outdated and should not be used.
+> [!NOTE]
+> The original repo is archived, unmaintained, outdated and should not be used.
 
 ## ▶️ What is PSMoveServiceEx
 PSMoveServiceEx **(PSMoveService Extended)** is a fork to expand PSMoveService's lifespan with new updates such as new features and bug fixes.
@@ -28,7 +30,8 @@ Here is a list that has been changed since PSMoveService Legacy:
 
 and way more... (see history of releases)
 
-> ℹ️ PSMoveServiceEx will be replaced in the future. Please take a look at ``▶️ Future of PSMoveServiceEx``.
+> [!NOTE]
+> PSMoveServiceEx will be replaced in the future. Please take a look at ``▶️ Future of PSMoveServiceEx``.
 
 ## ▶️ Goal of PSMoveServiceEx
 The goal of PSMoveServiceEx is to move away from PlayStation Move devices and add support for more commonly used devices such as Webcams and Phones that will always be available and make PSMoveServiceEx more future-proof.
