@@ -6,55 +6,69 @@ This means if you want responsive tracking you will need a CPU with fast single 
 
 However, if you run other heavy applications - such as SteamVR or Virtual Reality Games - you probably want more CPU Cores otherwise those will bottleneck the PSMoveServiceEx processing thread and worsen the tracking quality or the other way around.
 
- > ⚠️ **More cameras and a higher camera refresh rates will increase CPU usage greatly.**
+> [!WARNING]
+> More cameras and a higher camera refresh rates will increase CPU usage greatly.
 
-🔵 **Tested Processors:**
- * 🟥 **AMD**
-   * ✔️ Ryzen 5 3600 6-Core Processor
-   * ✔️ Ryzen 7 5700X 8-Core Processor
- * 🟦 **Intel**
-   * ✔️ i7 9700 8-Core Processor
-   * ✔️ i7 8700K 6-Core Processor
-   * ✔️ i5 9400F 6-Core Processor
+### 🔵 Tested Processors
+| Vendor | Processor |
+| ---- | ---- |
+| 🟥 AMD | Ryzen 5 3600 6-Core Processor
+| 🟥 AMD | Ryzen 7 5700X 8-Core Processor
+| 🟦 Intel | i7 9700 8-Core Processor
+| 🟦 Intel | i7 8700K 6-Core Processor
+| 🟦 Intel | i5 9400F 6-Core Processor
 
 ## ▶️ Bluetooth requirements
-> ℹ️ This section only applies to PSmove controllers!
+> [!NOTE]
+> This section only applies to PlayStation Move controllers.
 
-PSmove controllers are mainly connected via Bluetooth. Normally there should be no problem connecting devices over Bluetooth, however, users still report that PSmove controllers - especially PS4 PSmove controllers - still have trouble connecting.
+PlayStation Move controllers are mainly connected via Bluetooth. Normally there should be no problem connecting devices over Bluetooth, however, users still report that PlayStation Move controllers - especially PS4 PlayStation Move controllers - still have trouble connecting.
 It's recommended to connect PlayStation Move hardware to only supported devices which are listed and tested below.
 
-🔵 **Bluetooth Minimum Requirements:**
-* 🎮 **`PSmove (PS3 Gen1 & Gen2)`** - Bluetooth 2.1
-* 🎮 **`PSmove (PS4)`** - Bluetooth 4.0
+### 🔵 Bluetooth Minimum Requirements
+| Type| Bluetooth Version |
+| ---- | ---- |
+| 🎮 PlayStation Move controller (PS3 Gen1 & Gen2) | Bluetooth 2.1 |
+| 🎮 PlayStation Move controller (PS4) | Bluetooth 4.0 |
 
-🔵 **Bluetooth Radios Tested:**
- * ✔️ **`USB`** ASUS USB-BT400 - Bluetooth 4.0
- * ✔️ **`USB`** ASUS USB-BT500 - Bluetooth 5.0
- * ✔️ **`USB`** Mpow BH456A - Bluetooth 5.0
- * ✔️ **`USB`** Trust 17772 - Bluetooth 3.0
- * ✔️ **`USB`** Rocketek BT5B - Bluetooth 5.0
- * ⚠️ **`USB`** Trust 18187 - Bluetooth 4.0 - *(Untested but should work the same as ``Trust 17772``)*
- * ⚠️ **`USB`** Generic Adapter - *(Any generic adapter should work as long they do not need special drivers)*
- * ❌ **`On-Board`** Generic - ***(Not recommended)***
+### 🔵 Bluetooth Radios Tested
+| Vendor | Details |
+| :---- | :---- |
+| ✔️ **`USB`** ASUS USB-BT400 | Bluetooth 4.0 |
+| ✔️ **`USB`** ASUS USB-BT500 | Bluetooth 5.0 |
+| ✔️ **`USB`** Mpow BH456A | Bluetooth 5.0 |
+| ✔️ **`USB`** Rocketek BT5B | Bluetooth 5.0 |
+| ✔️ **`USB`** Trust 17772 | Bluetooth 3.0 |
+| ⚠️ **`USB`** Trust 18187 | Bluetooth 4.0 *(Untested but should work the same as ``Trust 17772``)* |
+| ⚠️ **`USB`** Generic Adapter | *Any generic adapter should work as long they do not need special drivers* |
+| ❌ **`On-Board`** Generic | ***Not recommended*** |
 
-🔵 **Bluetooth Bandwidth:**
+### 🔵 Bluetooth Bandwidth
 
- > ℹ️ Assuming no other device is connected to the Bluetooth adapter.
+> [!NOTE]
+> Assuming no other device is connected to the Bluetooth radio.
 
- * 🟦 Bluetooth 3.0
-   * 🎮 **`PSmove (PS3 Gen1 & Gen2)`** Up to 2 controllers.
-   * 🎮 **`PSmove (PS4)`** *Unknown. Probably does not work.*
- * 🟦 Bluetooth 4.0
-   * 🎮 **`PSmove (PS3 Gen1 & Gen2)`** Up to 3 controllers.
-   * 🎮 **`PSmove (PS4)`** Up to 2 controllers.
- * 🟦 Bluetooth 5.0
-   * 🎮 **`PSmove (PS3 Gen1 & Gen2)`** Up to 6 controllers.
-   * 🎮 **`PSmove (PS4)`** Up to 4 controllers.
+| 🟦 Bluetooth 3.0 Radio Devices | Maximum controller count |
+| ---- | ---- |
+| 🎮 PlayStation Move controller (PS3 Gen1 & Gen2) | 2 |
+| 🎮 PlayStation Move controller (PS4) | Unknown. Probably does not work. |
+
+| 🟦 Bluetooth 4.0 Radio Devices | Maximum controller count |
+| ---- | ---- |
+| 🎮 PlayStation Move controller (PS3 Gen1 & Gen2) | 3 |
+| 🎮 PlayStation Move controller (PS4) | 2 |
+
+| 🟦 Bluetooth 5.0 Radio Devices | Maximum controller count |
+| ---- | ---- |
+| 🎮 PlayStation Move controller (PS3 Gen1 & Gen2) | 6 |
+| 🎮 PlayStation Move controller (PS4) | 4 |
 
 ## ▶️ USB requirements
- > ℹ️ This section only applies to Cameras (PlayStation Eyes and generic Webcams)!
- 
-> ⚠️ **The USB naming scheme on this section has been simplified.**
+> [!NOTE]
+> This section only applies to Cameras (PlayStation Eyes and generic Webcams).
+
+> [!WARNING]
+> The USB naming scheme on this section has been simplified.
 
 Running multiple cameras at once requires huge amount of bandwidth. Make sure your PC at least has one or more USB 3.0 (5 Gbit) Host Controllers either On-Board or using PCI-Express USB cards.
 There is also a very big misconception that people think that more USB ports means more bandwidth.
@@ -62,91 +76,73 @@ The bandwidth is limited by the USB host controller to which the ports are conne
 **So adding more ports - like with USB Hubs - on the same USB host controller does not increase the bandwidth!** 
 The only way to increase USB bandwidth is to change your Mainboard or by adding a PCI-Express USB card.
 
->⚠️ **If you want to expand your USB bandwidth with a PCI-Express USB card make sure you read carefully what host controllers they use!**
-**Only get a PCI-Express USB card with already tested chip vendors listed below!**
+> [!WARNING]
+>If you want to expand your USB bandwidth with a PCI-Express USB card make sure you read carefully what host controllers they use!
+Only get a PCI-Express USB card with already tested chip vendors listed below!
 
-🔵 **Tested USB Vendors:**
- * ✔️ **`On-Board`** AMD
-   > ℹ️ *On systems with AMD CPUs. Compatible but may be unstable in some cases for example when the CPU has been overclocked.*
- * ✔️ **`On-Board`** Intel
-   > ℹ️ *On systems with Intel CPUs. Very compatible and stable. For some reason USB bandwidth on Intel systems are substantially higher than any of the other tested USB vendors even if they have the same rated bandwidth. So there might be a chance of Thunderbolt being used.*
- * ✔️ **`PCI`** VLI
-   > ℹ️ *Limited hardware information. Can cause a lot of conflicts, issues and is one of the worst. VLI chipsets are usually used for hub controllers not for main host controllers.*
- * ✔️ **`PCI`** Renesas / NEC
-   > ℹ️ *Reliable, compatible, fast and most popular.*
- * ✔️ **`PCI`** Fresco Logic
-   > ℹ️ *Fast but unstable.*
- * ✔️ **`On-Board & PCI`** ASmedia
-   > ℹ️ *Popular, fast and lower power consumption but unstable with some devices.*
+### 🔵 Tested USB Vendors
+| USB Vendors | Notes |
+| ---- | ---- |
+| ✔️ **`On-Board`** AMD | On systems with AMD CPUs. Compatible but may be unstable in some cases for example when the CPU has been overclocked. |
+| **`On-Board`** Intel | On systems with Intel CPUs. Very compatible and stable. For some reason USB bandwidth on Intel systems are substantially higher than any of the other tested USB vendors even if they have the same rated bandwidth. So there might be a chance of Thunderbolt being used. |
+| ✔️ **`PCI`** VLI | Limited hardware information. Can cause a lot of conflicts, issues and is one of the worst. VLI chipsets are usually used for hub controllers not for main host controllers. |
+| ✔️ **`PCI`** Renesas / NEC | Reliable, compatible, fast and most popular |
+| ✔️ **`PCI`** Fresco Logic | Fast but unstable. |
+| ✔️ **`On-Board & PCI`** ASmedia | Popular, fast and lower power consumption but unstable with some devices. |
 
-🔵 **PlayStation  Eye Bandwidth:**
+### 🔵 PlayStation  Eye Bandwidth
 
 Unlike Webcams that use MJPG to compress their streams to reduce USB load, PlayStation Eyes have uncompressed raw streams that require huge amount of USB bandwidth to run.
 There have been attempts to try to reduce the USB load for PlayStation  Eyes. For example, going from RGB to Bayer filter which reduced the USB load by half.
 However, even with that filter, without MJPG, you will most likely run into bandwidth issues connecting more than 3 PlayStation Eyes on one USB host controller.
 You can decrease the Camera Hz to reduce USB load at the cost of higher tracking latency. It is advised to not go below 30 Hz.
 
-🔵 **USB Host Controller Limits:**
+### 🔵 USB Host Controller Limits
 
-The amount of PlayStation Eyes you can run on tested USB host controllers on different resolutions and framerates:
+The amount of PlayStation Eyes you can run on tested USB host controllers on different resolutions and framerates.
+| Resolution & Framerate | Maximum Device Count |
+| ---- | ---- |
+| **🖥️ USB 3.1 (10 Gbit) - AMD** | - |
+| ``480p@30Hz`` (640x480) | 3 |
+| ``480p@60Hz`` (640x480) | 2 |
+| ``240p@60Hz`` (320x240) | 8 |
+| 🖥️ USB / Thunderbolt (40 Gbit) - **Intel** | - |
+| ``480p@30Hz`` (640x480) | 8 |
+| ``480p@60Hz`` (640x480) | 8 |
+| ``240p@60Hz`` (320x240) | 8 |
+| 🖥️ USB 3.0 (5 Gbit) - **VLI** | - |
+| ``480p@30Hz`` (640x480) | 3 |
+| ``480p@60Hz`` (640x480) | 1 |
+| ``240p@60Hz`` (320x240) | 8 |
+| 🖥️ USB 3.0 (5 Gbit) - **Renesas / NIC** | - |
+| ``480p@30Hz`` (640x480) | 3 |
+| ``480p@60Hz`` (640x480) | 2 |
+| ``240p@60Hz`` (320x240) | 8 |
+| 🖥️ USB 3.0 (5 Gbit) - **Fresco** | - |
+| ``480p@30Hz`` (640x480) | *6 (Untested)* |
+| ``480p@60Hz`` (640x480) | *6 (Untested)* |
+| ``240p@60Hz`` (320x240) | 8 |
+| 🖥️ USB 3.1 (10 Gbit) - **ASmedia ([ASM3142](https://www.asmedia.com.tw/product/55AYQ83xg4uy6Uj0/0C8YQ4asx4yt2JR4))** | - |
+| ``480p@30Hz`` (640x480) | 4 |
+| ``480p@60Hz`` (640x480) | 2 |
+| ``240p@60Hz`` (320x240) | 8 |
+| 🖥️ USB 3.2 (20 Gbit) - **ASmedia ([ASM3242](https://www.asmedia.com.tw/product/E0CYQ4fSpaQxdjzA/f32YQ14SmApn1wNA) / [ASM3241](https://www.asmedia.com.tw/product/393yQ5esP7qw6NID/f32YQ14SmApn1wNA))** | - |
+| ``480p@30Hz`` (640x480) | *Untested but should outperform any of the above.* |
+| ``480p@60Hz`` (640x480) | *Untested but should outperform any of the above.* |
+| ``240p@60Hz`` (320x240) | *Untested but should outperform any of the above.* |
+| 🖥️ USB 4.0 (40 Gbit) - **ASmedia ([ASM4242](https://www.asmedia.com.tw/product/e20zx49yU0SZBUH5/363Zx80yu6sY3XH2))** | - |
+| ``480p@30Hz`` (640x480) | *Untested but should outperform any of the above.* |
+| ``480p@60Hz`` (640x480) | *Untested but should outperform any of the above.* |
+| ``240p@60Hz`` (320x240) | *Untested but should outperform any of the above.* |
+| 🖥️ USB 3.2 / USB 4 (40 Gbit) - **Thunderbolt** | - |
+| ``480p@30Hz`` (640x480) | *Untested but should outperform any of the above.* |
+| ``480p@60Hz`` (640x480) | *Untested but should outperform any of the above.* |
+| ``240p@60Hz`` (320x240) | *Untested but should outperform any of the above.* |
 
- * 🖥️ USB 3.1 (10 Gbit) - **AMD**
-   * ``480p`` (640x480)
-      * ✔️ `3x` 30Hz
-      * ✔️ `2x` 60Hz
-   * ``240p`` (320x240)
-      * ✔️ `8x` 60Hz
+### 🔵 Shared Trackers
 
- * 🖥️ USB / Thunderbolt (40 Gbit) - **Intel**
-   * ``480p`` (640x480)
-      * ✔️ `8x` 30Hz
-      * ✔️ `8x` 60Hz
-   * ``240p`` (320x240)
-      * ✔️ `8x` 60Hz
-
- * 🖥️ USB 3.0 (5 Gbit) - **VLI**
-   * ``480p`` (640x480)
-     * ✔️ `3x` 30Hz
-     * ✔️ `1x` 60Hz
-   * ``240p`` (320x240)
-     * ✔️ `8x` 60Hz
-
- * 🖥️ USB 3.0 (5 Gbit) - **Renesas / NIC**
-   * ``480p`` (640x480)
-      * ✔️ `3x` 30Hz
-      * ✔️ `2x` 60Hz
-   * ``240p`` (320x240)
-      * ✔️ `8x` 60Hz
-
- * 🖥️ USB 3.0 (5 Gbit) - **Fresco**
-   * ``480p`` (640x480)
-      * ❓ `6x` 30Hz *(untested)*
-      * ❓ `6x` 60Hz *(limited testing)*
-   * ``240p`` (320x240)
-      * ✔️ `8x` 60Hz
-
- * 🖥️ USB 3.1 (10 Gbit) - **ASmedia ([ASM3142](https://www.asmedia.com.tw/product/55AYQ83xg4uy6Uj0/0C8YQ4asx4yt2JR4))**
-   * ``480p`` (640x480)
-      * ✔️ `4x` 30Hz
-      * ✔️ `2x` 60Hz
-   * ``240p`` (320x240)
-      * ✔️ `8x` 60Hz
-
- * 🖥️ USB 3.2 (20 Gbit) - **ASmedia ([ASM3242](https://www.asmedia.com.tw/product/E0CYQ4fSpaQxdjzA/f32YQ14SmApn1wNA) / [ASM3241](https://www.asmedia.com.tw/product/393yQ5esP7qw6NID/f32YQ14SmApn1wNA))**
-   * ⚠️ *Untested but should outperform any of the above.*
-   *  ℹ️  *USB 3.0 Type-A cables will limited the bandwidth to 10 Gbit.*
-
- * 🖥️ USB 4.0 (40 Gbit) - **ASmedia ([ASM4242](https://www.asmedia.com.tw/product/e20zx49yU0SZBUH5/363Zx80yu6sY3XH2))**
-   * ⚠️ *Untested but should outperform any of the above.*
-   *  ℹ️  *USB 3.0 Type-A cables will limited the bandwidth to 10 Gbit.*
-
- * 🖥️ USB 3.2 / USB 4 (40 Gbit) - **Thunderbolt**
-   * ⚠️ *Untested but should outperform any of the above.*
-   *  ℹ️  *USB 3.0 Type-A cables will limited the bandwidth to 10 Gbit.*
-
-🔵 **Shared Trackers:**
-
-> ℹ️ You can see trackers that share the same USB host controller in `PSMoveServiceEx Config Tool` > `Tracker Settings`.
+> [!NOTE]
+> You can see trackers that share the same USB host controller in `PSMoveServiceEx Config Tool` > `Tracker Settings`.
 
 ![](https://user-images.githubusercontent.com/22834512/228864408-cc76f58a-3c91-49e4-bb4f-e2e399facb2a.png)
 
