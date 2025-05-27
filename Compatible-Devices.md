@@ -218,14 +218,10 @@ To check if it is a PlayStation 4 version, the model should be ``CECH-ZCM2#`` *(
 The official PlayStation VR head-mounted display is natively supported since ``PSMoveServiceEx v0.23``.
 To install all necessary drivers you need to use [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager).
 
-ℹ️ **Hardware Setup for Desktop**
-
-![](https://github.com/user-attachments/assets/17972408-2820-4188-8ecd-020fa6ee25e5)
-
-
-ℹ️ **Hardware Setup for PlayStation**
-
-![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/f594f6ee-7d1a-4cd2-91cc-026f43594f1b)
+| ℹ️ Hardware Setup | Layout |
+| --- | --- |
+| Desktop | ![](https://github.com/user-attachments/assets/17972408-2820-4188-8ecd-020fa6ee25e5) |
+| PlayStation | ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/f594f6ee-7d1a-4cd2-91cc-026f43594f1b) |
 
 | ℹ️ Additional Device Information | |
 | --- | --- |
@@ -236,7 +232,7 @@ To install all necessary drivers you need to use [**PSMoveServiceEx - Virtual De
 | Display | OLED |
 | Resolution | 1920x1080 (960x1080 per eye) |
 | FOV | ~100° |
-| Additional info | Requires Processor Unit |
+| Additional hardware | Processor Unit |
 
 
 # 📱 Phone
