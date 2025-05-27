@@ -19,7 +19,6 @@ If you enabled Direct-Mode via SteamVR prior and it does not work anymore (for e
 
 _See: https://help.steampowered.com/en/wizard/HelpWithGameIssue/?appid=250820&issueid=374&nodeid=39&return_nodeid=71_
 
-
 ![](https://github.com/user-attachments/assets/7f243bdb-e354-4b36-85b1-1db904e884ee)
 ![](https://github.com/user-attachments/assets/a07983be-f0e0-42a2-a794-472f60d46908)
 
