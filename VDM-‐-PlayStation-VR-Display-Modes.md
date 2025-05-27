@@ -1,6 +1,7 @@
 ## ℹ️ Virtual-Mode and Direct-Mode
 You can choose between Virtual-Mode and Direct-Mode display configuration in the `PlayStation VR Management` section.
 Make sure your PlayStation VR is properly connected and all drivers installed otherwise the display mode selection will fail.
+
 ![](https://github.com/user-attachments/assets/d1baf791-fc9a-4f7b-82ad-7269a4fc5723)
 
 > [!WARNING] 
