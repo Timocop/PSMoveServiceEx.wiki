@@ -1,7 +1,7 @@
 ## ℹ️ Information
 **Virtual Motion Trackers (VMT)** provide a convenient way to emulate touchpad actions on your controller without physically moving them. 
 Instead of moving the controller, you can use regular buttons to perform touchpad actions like swiping or navigating in games.
-For example, if you want to move forward and backward in a game, you can assign the **■ SQUARE** button for moving forward and the **X CROSS** button for moving backward.****
+For example, if you want to move forward and backward in a game, you can assign the **■ SQUARE** button for moving forward and the **X CROSS** button for moving backward.
 
 By using VMT's touchpad emulation, you can simplify navigation in games and enjoy a more comfortable gaming experience without constantly moving your controller.
 
