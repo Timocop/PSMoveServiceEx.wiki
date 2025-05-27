@@ -7,6 +7,8 @@ Make sure your PlayStation VR is properly connected and all drivers installed ot
 > [!WARNING] 
 > Direct Mode is currently only supported on AMD and Intel graphics cards, and requires SteamVR to function.
 
+> [!TIP]
+> It is recommended to use the **Virtual-Mode** display configuration as it is the most compatible mode.
 
 ## ℹ️ Enable and Disable Direct-Mode in SteamVR
 
