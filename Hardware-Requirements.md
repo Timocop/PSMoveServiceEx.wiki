@@ -32,7 +32,7 @@ It's recommended to connect PlayStation Move hardware to only supported devices 
 | 🎮 PlayStation Move controller (PS4) | Bluetooth 4.0 |
 
 ### 🔵 Bluetooth Radios Tested
-| Vendor | Details |
+| Vendor | Notes |
 | :---- | :---- |
 | ✔️ **`USB`** ASUS USB-BT400 | Bluetooth 4.0 |
 | ✔️ **`USB`** ASUS USB-BT500 | Bluetooth 5.0 |
@@ -48,18 +48,15 @@ It's recommended to connect PlayStation Move hardware to only supported devices 
 > [!NOTE]
 > Assuming no other device is connected to the Bluetooth radio.
 
-| 🟦 Bluetooth 3.0 Radio Devices | Maximum controller count |
+| Controller Model | Maximum controller count |
 | ---- | ---- |
+| **🟦 Bluetooth 3.0** |  |
 | 🎮 PlayStation Move controller (PS3 Gen1 & Gen2) | 2 |
-| 🎮 PlayStation Move controller (PS4) | Unknown. Probably does not work. |
-
-| 🟦 Bluetooth 4.0 Radio Devices | Maximum controller count |
-| ---- | ---- |
+| 🎮 PlayStation Move controller (PS4) | _Unknown. Probably does not work._ |
+| **🟦 Bluetooth 4.0** |  |
 | 🎮 PlayStation Move controller (PS3 Gen1 & Gen2) | 3 |
 | 🎮 PlayStation Move controller (PS4) | 2 |
-
-| 🟦 Bluetooth 5.0 Radio Devices | Maximum controller count |
-| ---- | ---- |
+| **🟦 Bluetooth 5.0** |  |
 | 🎮 PlayStation Move controller (PS3 Gen1 & Gen2) | 6 |
 | 🎮 PlayStation Move controller (PS4) | 4 |
 
@@ -81,14 +78,14 @@ The only way to increase USB bandwidth is to change your Mainboard or by adding 
 Only get a PCI-Express USB card with already tested chip vendors listed below!
 
 ### 🔵 Tested USB Vendors
-| USB Vendors | Notes |
+| USB Chipset Vendors | Notes |
 | ---- | ---- |
-| ✔️ **`On-Board`** AMD | On systems with AMD CPUs. Compatible but may be unstable in some cases for example when the CPU has been overclocked. |
-| **`On-Board`** Intel | On systems with Intel CPUs. Very compatible and stable. For some reason USB bandwidth on Intel systems are substantially higher than any of the other tested USB vendors even if they have the same rated bandwidth. So there might be a chance of Thunderbolt being used. |
-| ✔️ **`PCI`** VLI | Limited hardware information. Can cause a lot of conflicts, issues and is one of the worst. VLI chipsets are usually used for hub controllers not for main host controllers. |
-| ✔️ **`PCI`** Renesas / NEC | Reliable, compatible, fast and most popular |
-| ✔️ **`PCI`** Fresco Logic | Fast but unstable. |
-| ✔️ **`On-Board & PCI`** ASmedia | Popular, fast and lower power consumption but unstable with some devices. |
+| 🔌 AMD | On systems with AMD CPUs. Compatible but may be unstable in some cases for example when the CPU has been overclocked. |
+| 🔌 Intel | On systems with Intel CPUs. Very compatible and stable. For some reason USB bandwidth on Intel systems are substantially higher than any of the other tested USB vendors even if they have the same rated bandwidth. So there might be a chance of Thunderbolt being used. |
+| 🔌 VLI | Limited hardware information. Can cause a lot of conflicts, issues and is one of the worst. VLI chipsets are usually used for hub controllers not for main host controllers. |
+| 🔌 Renesas & NEC | Reliable, compatible, fast and most popular |
+| 🔌 Fresco Logic | Fast but unstable. |
+| 🔌 ASmedia | Popular, fast and lower power consumption but unstable with some devices. |
 
 ### 🔵 PlayStation  Eye Bandwidth
 
@@ -102,42 +99,42 @@ You can decrease the Camera Hz to reduce USB load at the cost of higher tracking
 The amount of PlayStation Eyes you can run on tested USB host controllers on different resolutions and framerates.
 | Resolution & Framerate | Maximum Device Count |
 | ---- | ---- |
-| **🖥️ USB 3.1 (10 Gbit) - AMD** | - |
-| ``480p@30Hz`` (640x480) | 3 |
-| ``480p@60Hz`` (640x480) | 2 |
-| ``240p@60Hz`` (320x240) | 8 |
-| 🖥️ USB / Thunderbolt (40 Gbit) - **Intel** | - |
-| ``480p@30Hz`` (640x480) | 8 |
-| ``480p@60Hz`` (640x480) | 8 |
-| ``240p@60Hz`` (320x240) | 8 |
-| 🖥️ USB 3.0 (5 Gbit) - **VLI** | - |
-| ``480p@30Hz`` (640x480) | 3 |
-| ``480p@60Hz`` (640x480) | 1 |
-| ``240p@60Hz`` (320x240) | 8 |
-| 🖥️ USB 3.0 (5 Gbit) - **Renesas / NIC** | - |
-| ``480p@30Hz`` (640x480) | 3 |
-| ``480p@60Hz`` (640x480) | 2 |
-| ``240p@60Hz`` (320x240) | 8 |
-| 🖥️ USB 3.0 (5 Gbit) - **Fresco** | - |
-| ``480p@30Hz`` (640x480) | *6 (Untested)* |
-| ``480p@60Hz`` (640x480) | *6 (Untested)* |
-| ``240p@60Hz`` (320x240) | 8 |
-| 🖥️ USB 3.1 (10 Gbit) - **ASmedia ([ASM3142](https://www.asmedia.com.tw/product/55AYQ83xg4uy6Uj0/0C8YQ4asx4yt2JR4))** | - |
-| ``480p@30Hz`` (640x480) | 4 |
-| ``480p@60Hz`` (640x480) | 2 |
-| ``240p@60Hz`` (320x240) | 8 |
-| 🖥️ USB 3.2 (20 Gbit) - **ASmedia ([ASM3242](https://www.asmedia.com.tw/product/E0CYQ4fSpaQxdjzA/f32YQ14SmApn1wNA) / [ASM3241](https://www.asmedia.com.tw/product/393yQ5esP7qw6NID/f32YQ14SmApn1wNA))** | - |
-| ``480p@30Hz`` (640x480) | *Untested but should outperform any of the above.* |
-| ``480p@60Hz`` (640x480) | *Untested but should outperform any of the above.* |
-| ``240p@60Hz`` (320x240) | *Untested but should outperform any of the above.* |
-| 🖥️ USB 4.0 (40 Gbit) - **ASmedia ([ASM4242](https://www.asmedia.com.tw/product/e20zx49yU0SZBUH5/363Zx80yu6sY3XH2))** | - |
-| ``480p@30Hz`` (640x480) | *Untested but should outperform any of the above.* |
-| ``480p@60Hz`` (640x480) | *Untested but should outperform any of the above.* |
-| ``240p@60Hz`` (320x240) | *Untested but should outperform any of the above.* |
-| 🖥️ USB 3.2 / USB 4 (40 Gbit) - **Thunderbolt** | - |
-| ``480p@30Hz`` (640x480) | *Untested but should outperform any of the above.* |
-| ``480p@60Hz`` (640x480) | *Untested but should outperform any of the above.* |
-| ``240p@60Hz`` (320x240) | *Untested but should outperform any of the above.* |
+| **🖥️ USB 3.1 (10 Gbit) - AMD** |  |
+| 640x480 @ 30Hz | 3 |
+| 640x480 @ 60Hz | 2 |
+| 320x240 @ 60Hz | 8 |
+| **🖥️ USB / Thunderbolt (40 Gbit) - Intel** |  |
+| 640x480 @ 30Hz | 8 |
+| 640x480 @ 60Hz | 8 |
+| 320x240 @ 60Hz | 8 |
+| **🖥️ USB 3.0 (5 Gbit) - VLI** |  |
+| 640x480 @ 30Hz | 3 |
+| 640x480 @ 60Hz | 1 |
+| 320x240 @ 60Hz | 8 |
+| **🖥️ USB 3.0 (5 Gbit) - Renesas / NIC** |  |
+| 640x480 @ 30Hz | 3 |
+| 640x480 @ 60Hz | 2 |
+| 320x240 @ 60Hz | 8 |
+| **🖥️ USB 3.0 (5 Gbit) - Fresco** |  |
+| 640x480 @ 30Hz | *6 (Untested)* |
+| 640x480 @ 60Hz | *6 (Untested)* |
+| 320x240 @ 60Hz | 8 |
+| **🖥️ USB 3.1 (10 Gbit) - ASmedia ([ASM3142](https://www.asmedia.com.tw/product/55AYQ83xg4uy6Uj0/0C8YQ4asx4yt2JR4))** |  |
+| 640x480 @ 30Hz | 4 |
+| 640x480 @ 60Hz | 2 |
+| 320x240 @ 60Hz | 8 |
+| **🖥️ USB 3.2 (20 Gbit) - ASmedia ([ASM3242](https://www.asmedia.com.tw/product/E0CYQ4fSpaQxdjzA/f32YQ14SmApn1wNA) / [ASM3241](https://www.asmedia.com.tw/product/393yQ5esP7qw6NID/f32YQ14SmApn1wNA))** |  |
+| 640x480 @ 30Hz | *Untested but should outperform any of the above.* |
+| 640x480 @ 60Hz | *Untested but should outperform any of the above.* |
+| 320x240 @ 60Hz | *Untested but should outperform any of the above.* |
+| **🖥️ USB 4.0 (40 Gbit) - ASmedia ([ASM4242](https://www.asmedia.com.tw/product/e20zx49yU0SZBUH5/363Zx80yu6sY3XH2))** |  |
+| 640x480 @ 30Hz | *Untested but should outperform any of the above.* |
+| 640x480 @ 60Hz | *Untested but should outperform any of the above.* |
+| 320x240 @ 60Hz | *Untested but should outperform any of the above.* |
+| **🖥️ USB 3.2 / USB 4 (40 Gbit) - Thunderbolt** |  |
+| 640x480 @ 30Hz | *Untested but should outperform any of the above.* |
+| 640x480 @ 60Hz | *Untested but should outperform any of the above.* |
+| 320x240 @ 60Hz | *Untested but should outperform any of the above.* |
 
 ### 🔵 Shared Trackers
 
