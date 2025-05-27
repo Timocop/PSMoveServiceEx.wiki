@@ -9,31 +9,29 @@ But because of their very high bandwidth requirements, most people run into issu
 If you have a low-end computer with limited USB ports or controllers, you might want to switch to generic webcams.
 However, if you got multiple USB controllers in a more mid-range or high-end gaming computer, this is the best option.
 
-> ℹ️  For more information about USB bandwidth and USB controllers, check out [**USB requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements).
+> [!NOTE]
+> For more information about USB bandwidth and USB controllers, check out [**USB requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements).
 
- ℹ️ **Additional Device Information**
- - Resolution: ``640x480@75Hz`` or ``320x240@187Hz``
- - FOV: ``56°`` (Red Dot) / ``75°`` (Blue Dot).
- - Connection: ``USB 2.0`` *(should always be connected to USB 3.0 5-Gbit or higher when using multiple devices)*
+| ℹ️ Additional Device Information | |
+| --- | --- |
+| Resolution | ``640x480@75Hz`` or ``320x240@187Hz`` |
+| FOV | ``56°`` (Red Dot) / ``75°`` (Blue Dot) |
+| Connection | ``USB 2.0`` *(should always be connected to USB 3.0 5-Gbit or higher when using multiple devices)* |
 
-🟢 **Pros**
- - Build-in four-capsule microphone array for ``stereo 48Hz audio``.
- - Sells for very cheap (~5$) on ebay.
- - Exposure and gain settings are always available.
- - Reaches very high framerates.
- - Adjustable FOV.
- - Precomputed lens distortion since all PSEye cameras are built the same.
-
-🔴 **Cons**
- - Very high USB bandwidth requirements. USB 3.0 5-Gbit and higher is required to run multiple cameras.
- -  Hard to get because of obsolete and old hardware.
- - No DirectShow by default and requires special drivers (Windows).
- - Degraded stream quality due to Bayer filter.
+| Positives | Negatives |
+| --- | --- |
+| 🟢 Build-in four-capsule microphone array for ``stereo 48Hz audio`` | 🔴 Very high USB bandwidth requirements. USB 3.0 5-Gbit and higher is required to run multiple cameras |
+| 🟢 Sells for very cheap (~5$) on ebay | 🔴 Hard to get because of obsolete and old hardware |
+| 🟢 Exposure and gain settings are always available | 🔴 No DirectShow by default and requires special drivers (Windows) |
+| 🟢 Reaches very high framerates | 🔴 Degraded stream quality due to Bayer filter |
+| 🟢 Adjustable FOV | |
+| 🟢 Precomputed lens distortion since all PSEye cameras are built the same | |
 
 # 🎥 Generic Webcam
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/37b272f1-afd5-4d70-8275-8b14ad48a6cf)
 
-> ⚠️ **This device is not natively supported by PSMoveServiceEx. [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to use this device.**
+> [!WARNING]
+> This device is not natively supported by PSMoveServiceEx. [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to use this device.
 
 Generic webcams will also work with PSMoveServiceEx, however, [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required for webcams to work.
 Since every webcam is built differently some additional steps are needed - such as camera lens distortion calibration - to improve tracking quality.
@@ -41,34 +39,33 @@ Webcam choice is trail and error since there are so many manufactures build webc
 
 > ℹ️  For more information about USB bandwidth and USB controllers, check out [**USB requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements).
 
- ℹ️ **Additional Device Information**
- - Resolution: ``1920x1080@30Hz`` or ``640x480@30Hz`` *(usual standard)* 
- - FOV: Usually high FOV
- - Connection: ``USB 2.0`` *(should always be connected to USB 3.0 5-Gbit or higher when using multiple devices)*
 
-🟢 **Pros**
- - Available everywhere.
- - High-quality webcams for cheap.
- - Wide range of resolution, hertz, and FOV.
- - Standardized API using DirectShow.
- - Very low USB bandwidth requirements due to MJPG compression or YUY2.
+| ℹ️ Additional Device Information | |
+| --- | --- |
+| Resolution | ``1920x1080@30Hz`` or ``640x480@30Hz`` *(usual standard)*  |
+| FOV | Usually high FOV |
+| Connection| ``USB 2.0`` *(should always be connected to USB 3.0 5-Gbit or higher when using multiple devices)* |
 
-🔴 **Cons**
- - Some cameras have exposure and gain settings unavailable.
- - Most cameras are limited to 30Hz.
- - Most cameras have automatic adjustments that can not be turned off which makes color tracking near impossible.
- - Requires additional lens distortion calibration because the camera lens differs from camera to camera.
- - High latency.
- - Hue, saturation, and value sensitivity might differ from camera to camera.
+| Positives | Negatives |
+| --- | --- |
+| 🟢 Available everywhere. | 🔴 Some cameras have exposure and gain settings unavailable |
+| 🟢 High-quality webcams for cheap | 🔴 Most cameras are limited to 30Hz |
+| 🟢 Wide range of resolution, hertz, and FOV | 🔴 Most cameras have automatic adjustments that can not be turned off which makes color tracking near impossible |
+| 🟢 Standardized API using DirectShow | 🔴 Requires additional lens distortion calibration to remove the lens fish-eye effect |
+| 🟢 Very low USB bandwidth requirements due to MJPG compression or YUY2 | 🔴 High latency |
+|| 🔴 Hue, saturation, and value sensitivity might differ from camera to camera |
 
 # 🎥 PlayStation 4 Stereo Camera
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/4fe6d82f-a66e-4f7d-9a03-e0bfb201e749)
 
-> ℹ️  For more information about USB bandwidth and USB controllers, check out [**USB requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements).
+> [!NOTE]
+> For more information about USB bandwidth and USB controllers, check out [**USB requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements).
 
-> ⚠️ **The PlayStation 4 Stereo Camera requires an adapter to be connected to a Computer.**
+> [!WARNING]
+> The PlayStation 4 Stereo Camera requires an adapter to be connected to a Computer.
 
-> ⚠️ **This device is not natively supported by PSMoveServiceEx. [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to use this device.**
+> [!WARNING]
+> This device is not natively supported by PSMoveServiceEx. [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to use this device.
 
 The PlayStation 4 Stereo Camera will also work with PSMoveServiceEx, however, [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required for the camera to work.
 
