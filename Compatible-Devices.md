@@ -103,7 +103,8 @@ A Bluetooth connection is required to use the PlayStation Motion controller on y
 Currently, there are two versions of PlayStation Motion controllers: PlayStation 3 and PlayStation 4. The version of these controllers can be identified by the sticker on the back of the controller (see below). The PlayStation 3 version of the controller has two Generations. 
 Generation 1 of the PlayStation 3 Motion controller has an additional [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) while Generation 2 has them disabled and the PlayStation 4 Motion controllers have the Magnetometer completely removed. Magnetometer-less controllers experience yaw drift due to missing yaw drift correction using the Magnetometer.
 
-> ✅ It is recommended to get the PlayStation 3 Generation 1 Motion controller with Magnetometer.
+> [!TIP]
+> It is recommended to get the PlayStation 3 Generation 1 Motion controller with Magnetometer.
 
 ![](https://user-images.githubusercontent.com/22834512/231182515-3d722cd4-d165-41e6-8cb8-cdb84a0f1b2c.png)
 
