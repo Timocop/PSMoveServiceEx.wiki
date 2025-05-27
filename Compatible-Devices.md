@@ -36,7 +36,7 @@ However, if you got multiple USB controllers in a more mid-range or high-end gam
 
 Generic webcams will also work with PSMoveServiceEx, however, [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required for webcams to work.
 Since every webcam is built differently some additional steps are needed - such as camera lens distortion calibration - to improve tracking quality.
-Webcam choice is trail and error since there are so many manufactures build webcams differently.
+Choosing a webcam is a trial and error process, as there are so many manufacturers that build webcams differently.
 
 > [!NOTE]
 > For more information about USB bandwidth and USB controllers, check out [**USB requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements).
