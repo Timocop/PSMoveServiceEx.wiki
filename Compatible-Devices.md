@@ -21,11 +21,12 @@ However, if you got multiple USB controllers in a more mid-range or high-end gam
 | Positives | Negatives |
 | --- | --- |
 | 🟢 Build-in four-capsule microphone array for ``stereo 48Hz audio`` | 🔴 Very high USB bandwidth requirements. USB 3.0 5-Gbit and higher is required to run multiple cameras |
-| 🟢 Sells for very cheap (~5$) on ebay | 🔴 Hard to get because of obsolete and old hardware |
+| 🟢 Used hardware very cheap on ebay | 🔴 Hard to get because of obsolete and old hardware |
 | 🟢 Exposure and gain settings are always available | 🔴 No DirectShow by default and requires special drivers (Windows) |
 | 🟢 Reaches very high framerates | 🔴 Degraded stream quality due to Bayer filter |
 | 🟢 Adjustable FOV | |
-| 🟢 Precomputed lens distortion since all PSEye cameras are built the same | |
+| 🟢 Precomputed lens distortion | |
+| 🟢 Easy installation and setup | |
 
 # 🎥 Generic Webcam
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/37b272f1-afd5-4d70-8275-8b14ad48a6cf)
@@ -49,12 +50,12 @@ Webcam choice is trail and error since there are so many manufactures build webc
 
 | Positives | Negatives |
 | --- | --- |
-| 🟢 Available everywhere. | 🔴 Some cameras have exposure and gain settings unavailable |
+| 🟢 Camera is sold everywhere | 🔴 Some cameras have exposure and gain settings unavailable |
 | 🟢 High-quality webcams for cheap | 🔴 Most cameras are limited to 30Hz |
-| 🟢 Wide range of resolution, hertz, and FOV | 🔴 Most cameras have automatic adjustments that can not be turned off which makes color tracking near impossible |
+| 🟢 Wide range of resolution, frequency, and FOV | 🔴 Most cameras have automatic adjustments that can not be turned off which makes color tracking near impossible |
 | 🟢 Standardized API using DirectShow | 🔴 Requires additional lens distortion calibration to remove the lens fish-eye effect |
 | 🟢 Very low USB bandwidth requirements due to MJPG compression or YUY2 | 🔴 High latency |
-|| 🔴 Hue, saturation, and value sensitivity might differ from camera to camera |
+| | 🔴 Hue, saturation, and value sensitivity might differ from camera to camera |
 
 # 🎥 PlayStation 4 Stereo Camera
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/4fe6d82f-a66e-4f7d-9a03-e0bfb201e749)
@@ -68,6 +69,16 @@ Webcam choice is trail and error since there are so many manufactures build webc
 > This device is not natively supported by PSMoveServiceEx. [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to use this device.
 
 The PlayStation 4 Stereo Camera will also work with PSMoveServiceEx, however, [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required for the camera to work.
+
+| Positives | Negatives |
+| --- | --- |
+| 🟢 Uses stereoscopic image | 🔴 Limited triangulation and tracking quality |
+| 🟢 High framerate and resolution possible | 🔴 Only works on AMD and Intel USB host controllers |
+| 🟢 Camera sold in most places | 🔴 High USB bandwidth |
+| 🟢 Exposure and gain settings are always available | 🔴 USB adapter required |
+| 🟢 Precomputed lens distortion | |
+| 🟢 Easy installation and setup | |
+| 🟢 High quality image stream | |
 
 | ℹ️ Additional Device Information | |
 | --- | --- |
