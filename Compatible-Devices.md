@@ -263,7 +263,7 @@ By adding bulbs onto android or iOS phones you can create simple and compact opt
 
 Use the [moveTrackVR](https://github.com/Timocop/moveTrackVR)/[owoTrackVR](https://github.com/abb128/owoTrackVRSyncMobile) app to connect to [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager).
 
-> [!NOTE]
+> [!TIP]
 > The [moveTrackVR](https://github.com/Timocop/moveTrackVR) app is recommended to use for best compability. Unless you are using iOS.
 
 | ℹ️ Additional Device Information | |
@@ -287,7 +287,8 @@ Use the [moveTrackVR](https://github.com/Timocop/moveTrackVR)/[owoTrackVR](https
  
 By adding bulbs onto SlimeVR trackers you can create simple and compact optical trackers. Due to missing input methods, this method is exclusively used to create full body or head-mounted display trackers (such as for PhoneVR).
 
-It is recommended to use the custom [PSMoveServiceEx-SlimeVR-Tracker-ESP](https://github.com/Timocop/PSMoveServiceEx-SlimeVR-Tracker-ESP) firmware instead to ensure optimal compatibility and performance. Use the official SlimeVR documentation to know how to flash the firmware to your device.
+> [!TIP]
+> It is recommended to use the custom [PSMoveServiceEx-SlimeVR-Tracker-ESP](https://github.com/Timocop/PSMoveServiceEx-SlimeVR-Tracker-ESP) firmware instead to ensure optimal compatibility and performance. Use the official SlimeVR documentation to know how to flash the firmware to your device.
 
 | ℹ️ Additional Device Information | |
 | --- | --- |
