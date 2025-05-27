@@ -68,7 +68,7 @@ Choosing a webcam is a trial and error process, as there are so many manufacture
 >
 > This device is not natively supported by PSMoveServiceEx. [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required to use this device.
 
-The PlayStation 4 Stereo Camera will also work with PSMoveServiceEx, however, [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required for the camera to work.
+The PlayStation 4 Stereo Camera will also work with PSMoveServiceEx but [**PSMoveServiceEx - Virtual Device Manager**](https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager) is required for the camera to work.
 
 | Positives | Negatives |
 | --- | --- |
