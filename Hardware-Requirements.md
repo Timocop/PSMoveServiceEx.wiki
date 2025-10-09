@@ -32,16 +32,16 @@ It's recommended to connect PlayStation Move hardware to only supported devices 
 | 🎮 PlayStation Move controller (PS4) | Bluetooth 4.0 |
 
 ### 🔵 Bluetooth Radios Tested
-| Vendor | Notes |
-| :---- | :---- |
+| Vendor | Version |  Notes |
+| :---- | :---- | :---- |
 | ✔️ **`USB`** ASUS USB-BT400 | Bluetooth 4.0 |
 | ✔️ **`USB`** ASUS USB-BT500 | Bluetooth 5.0 |
 | ✔️ **`USB`** Mpow BH456A | Bluetooth 5.0 |
 | ✔️ **`USB`** Rocketek BT5B | Bluetooth 5.0 |
 | ✔️ **`USB`** Trust 17772 | Bluetooth 3.0 |
-| ⚠️ **`USB`** Trust 18187 | Bluetooth 4.0 *(Untested but should work the same as ``Trust 17772``)* |
-| ⚠️ **`USB`** Generic Adapter | *Any generic adapter should work as long they do not need special drivers* |
-| ❌ **`On-Board`** Generic | ***Not recommended*** |
+| ⚠️ **`USB`** Trust 18187 | Bluetooth 4.0 | *Untested but should work the same as ``Trust 17772``* |
+| ❌ **`USB`** CSR 4.0 | Bluetooth 4.0 | ***Pairing issues*** |
+| ❌ **`On-Board`** Any | | ***Pairing issues and signal interferences due to computer case*** |
 
 ### 🔵 Bluetooth Bandwidth
 
