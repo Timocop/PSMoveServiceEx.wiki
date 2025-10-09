@@ -40,6 +40,7 @@ It's recommended to connect PlayStation Move hardware to only supported devices 
 | ✔️ **`USB`** Mpow BH456A | Bluetooth 5.0 | |
 | ✔️ **`USB`** Rocketek BT5B | Bluetooth 5.0 | 
 | ✔️ **`USB`** Trust 17772 | Bluetooth 3.0 | |
+| ✔️ **`PCI-Express`** TP-Link Archer TX3000E | Bluetooth 5.0 | Bluetooth and WiFi combo |
 | ⚠️ **`USB`** Trust 18187 | Bluetooth 4.0 | Untested but should work the same as ``Trust 17772`` |
 | ⚠️ **`USB`** TP-Link UB400 Nano | Bluetooth 4.0 | Untested but should work the same as ``TP-Link UB500 Nano (V1)`` |
 | ⚠️ **`USB`** TP-Link UB500 Plus | Bluetooth 5.0 | Untested but should work the same as ``TP-Link UB500 Nano (V1)`` |
