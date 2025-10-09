@@ -36,13 +36,14 @@ It's recommended to connect PlayStation Move hardware to only supported devices 
 | :---- | :---- | :---- |
 | ✔️ **`USB`** ASUS USB-BT500 | Bluetooth 5.0 | 
 | ✔️ **`USB`** ASUS USB-BT400 | Bluetooth 4.0 | |
-| ✔️ **`USB`** TP-Link UB500 Nano | Bluetooth 5.0 | [Install these drivers](https://www.tp-link.com/en/support/download/ub500/v3/) when encountering pairing issues |
+| ✔️ **`USB`** TP-Link UB500 Nano (V1) | Bluetooth 5.0 | [Install these drivers](https://www.tp-link.com/en/support/download/ub500/v3/) when encountering pairing issues |
 | ✔️ **`USB`** Mpow BH456A | Bluetooth 5.0 | |
 | ✔️ **`USB`** Rocketek BT5B | Bluetooth 5.0 | 
 | ✔️ **`USB`** Trust 17772 | Bluetooth 3.0 | |
 | ⚠️ **`USB`** Trust 18187 | Bluetooth 4.0 | Untested but should work the same as ``Trust 17772`` |
-| ⚠️ **`USB`** TP-Link UB400 Nano | Bluetooth 4.0 | Untested but should work the same as ``TP-Link UB500 Nano`` |
-| ⚠️ **`USB`** TP-Link UB500 Plus | Bluetooth 5.0 | Untested but should work the same as ``TP-Link UB500 Nano`` |
+| ⚠️ **`USB`** TP-Link UB400 Nano | Bluetooth 4.0 | Untested but should work the same as ``TP-Link UB500 Nano (V1)`` |
+| ⚠️ **`USB`** TP-Link UB500 Plus | Bluetooth 5.0 | Untested but should work the same as ``TP-Link UB500 Nano (V1)`` |
+| ⚠️ **`USB`** TP-Link UB500 Nano (V3) | Bluetooth 5.3 | Untested but should work the same as ``TP-Link UB500 Nano (V1)`` |
 | ❌ **`USB`** CSR 4.0 | Bluetooth 4.0 | ***Pairing issues*** |
 | ❌ **`On-Board`** Any | | ***Pairing issues and signal interferences due to computer case*** |
 
