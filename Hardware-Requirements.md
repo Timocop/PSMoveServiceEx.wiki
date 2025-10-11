@@ -36,7 +36,7 @@ It's recommended to connect PlayStation Move hardware to only supported devices 
 | :---- | :---- | :---- |
 | ⭐ **`USB`** ASUS USB-BT500 | Bluetooth 5.0 | Recommended. [Install these drivers](https://www.asus.com/networking-iot-servers/adapters/all-series/usb-bt500/helpdesk_download?model2Name=USB-BT500) when encountering pairing issues. |
 | ⭐ **`USB`** ASUS USB-BT400 | Bluetooth 4.0 | Recommended. [Install these drivers](https://www.asus.com/networking-iot-servers/adapters/all-series/usbbt400/helpdesk_download?model2Name=USBBT400) when encountering pairing issues. |
-| ⭐ **`USB`** TP-Link UB500 Plus | Bluetooth 5.3 | Recommended. [Install these drivers](https://www.tp-link.com/en/support/download/ub500-plus/) when encountering pairing issues. |
+| ⭐ **`USB`** TP-Link UB500 Plus | Bluetooth 5.3 | Recommended. [Install these drivers](https://www.tp-link.com/en/support/download/ub500-plus/) when encountering pairing issues. Bigger antenna. |
 | ⭐ **`USB`** TP-Link UB500 Nano | Bluetooth 5.0/5.3 | Recommended. [Install these drivers](https://www.tp-link.com/en/support/download/ub500/) when encountering pairing issues. |
 | ⭐ **`USB`** TP-Link UB400 Nano | Bluetooth 4.0 | Recommended. [Install these drivers](https://www.tp-link.com/en/support/download/ub400/) when encountering pairing issues. |
 | ✔️ **`USB`** Mpow BH456A | Bluetooth 5.0 | |
