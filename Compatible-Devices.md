@@ -12,11 +12,37 @@ However, if you got multiple USB controllers in a more mid-range or high-end gam
 > [!NOTE]
 > For more information about USB bandwidth and USB controllers, check out [**USB requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-usb-requirements).
 
+There are currently two generations of the PlayStation 3 Eye camera, mainly affecting the lens and internal chip sets.
+Both generations however work the same way and have no difference in image quality.
+If you want to track infrared emitting devices, the PlayStation 3 Eye Generation 2 is a bad choice, as the IR (Infrared) filter is permanently attached.
+
+## 🔵 PlayStation 3 Eye (Generation 1)
+
+You can identify the PlayStation 3 Eye Generation 1 *(aka PSEye Gen1)* camera by either looking at the lens or the labeling.
+The lens should be convex, not flat and the model name should be printed upper case such as "PLAYSTATION Eye".
+
 | ℹ️ Additional Device Information | |
 | --- | --- |
+| IR (Infrared) Filter | Modular (Removable) |
 | Resolution | ``640x480@75Hz`` or ``320x240@187Hz`` |
 | FOV | ``56°`` (Red Dot) / ``75°`` (Blue Dot) |
 | Connection | ``USB 2.0`` *(should always be connected to USB 3.0 5-Gbit or higher when using multiple devices)* |
+
+> [!WARNING]
+> Removing the IR (Infrared) filter may result in more color noise due to infrared emitting lights or sun light. Its recommended to keep the filter attached.
+
+## 🔵 PlayStation 3 Eye (Generation 2)
+
+You can identify the PlayStation 3 Eye Generation 2 *(aka PSEye Gen2)* camera by either looking at the lens or the labeling.
+The lens should be flat and the model name should be printed camel-case such as "PlayStation Eye".
+
+| ℹ️ Additional Device Information | |
+| --- | --- |
+| IR (Infrared) Filter | Permanent (Unremovable) ⚠️ |
+| Resolution | ``640x480@75Hz`` or ``320x240@187Hz`` |
+| FOV | ``56°`` (Red Dot) / ``75°`` (Blue Dot) |
+| Connection | ``USB 2.0`` *(should always be connected to USB 3.0 5-Gbit or higher when using multiple devices)* |
+
 
 | Positives | Negatives |
 | --- | --- |
