@@ -35,7 +35,7 @@ The lens should be convex, not flat and the model name should be printed upper c
 | --- | --- |
 | IR (Infrared) Filter | Modular (Removable) |
 | Chipset | Separate image Processing and USB communication |
-| Resolution | Up to ``640x480@75Hz`` or up to ``320x240@187Hz`` |
+| Resolution | Up to ``640x480@75Hz`` or ``320x240@187Hz`` |
 | FOV | ``56°`` (Red Dot) / ``75°`` (Blue Dot) |
 | Connection | ``USB 2.0`` *(should always be connected to USB 3.0 5-Gbit or higher when using multiple devices)* |
 
@@ -51,7 +51,7 @@ The lens should be flat and the model name should be printed camel-case such as 
 | --- | --- |
 | IR (Infrared) Filter | Permanent (Unremovable) ⚠️ |
 | Chipset | Combined image processing and USB communication |
-| Resolution | Up to ``640x480@75Hz`` or up to ``320x240@187Hz`` |
+| Resolution | Up to ``640x480@75Hz`` or ``320x240@187Hz`` |
 | FOV | ``56°`` (Red Dot) / ``75°`` (Blue Dot) |
 | Connection | ``USB 2.0`` *(should always be connected to USB 3.0 5-Gbit or higher when using multiple devices)* |
 
