@@ -86,19 +86,17 @@ Only get a PCI-Express USB card with already tested chip vendors listed below!
 | ---- | ---- | ---- | ---- |
 | 🔌 AMD | ⭐⭐⭐⭐⚪ | 5-10 Gbits | On systems with AMD CPUs. Compatible but may be unstable in some cases for example when the CPU has been overclocked. |
 | 🔌 Intel | ⭐⭐⭐⭐⭐ | 5-40 Gbits | On systems with Intel CPUs. Very compatible and stable. On most systems Thunderbolt chipsets are being used resulting in very high speeds |
-| 🔌 VLI | ⭐⚪⚪⚪⚪ | 5 Gbits | Limited hardware information. Can cause a lot of conflicts, issues and is one of the worst. VLI chipsets are usually used for hub controllers not for main host controllers. |
-| 🔌 Renesas & NEC | ⭐⭐⭐⭐⭐ | 5 Gbits | Reliable, compatible, fast and most popular |
+| 🔌 VLI | ⭐⚪⚪⚪⚪ | 5 Gbits | Can cause a lot of conflicts, issues and is one of the worst. VLI chipsets are usually used for hub controllers not for main host controllers. |
+| 🔌 Renesas/NEC | ⭐⭐⭐⭐⚪ | 5 Gbits | Reliable, compatible, fast and most popular |
 | 🔌 Fresco Logic | ⭐⭐⭐⚪⚪ | 5 Gbits | Fast but unstable. |
-| 🔌 ASmedia | ⭐⭐⭐⭐⚪ | 5-20 Gbits | Popular, fast and lower power consumption but unstable with some devices. |
+| 🔌 ASmedia | ⭐⭐⭐⭐⚪ | 5-40 Gbits | Popular, fast and lower power consumption but unstable with some devices. |
 
-### 🔵 PlayStation  Eye Bandwidth
+### 🔵 PlayStation 3 Eye Bandwidth
 
 Unlike Webcams that use MJPG to compress their streams to reduce USB load, PlayStation Eyes have uncompressed raw streams that require huge amount of USB bandwidth to run.
 There have been attempts to try to reduce the USB load for PlayStation  Eyes. For example, going from RGB to Bayer filter which reduced the USB load by half.
 However, even with that filter, without MJPG, you will most likely run into bandwidth issues connecting more than 3 PlayStation Eyes on one USB host controller.
 You can decrease the Camera Hz to reduce USB load at the cost of higher tracking latency. It is advised to not go below 30 Hz.
-
-### 🔵 USB Host Controller Limits
 
 The amount of PlayStation Eyes you can run on tested USB host controllers on different resolutions and framerates.
 | Resolution & Framerate | Maximum Device Count |
