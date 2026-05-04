@@ -16,6 +16,16 @@ There are currently two generations of the PlayStation 3 Eye camera, mainly affe
 Both generations however work the same way and have no difference in image quality.
 If you want to track infrared emitting devices, the PlayStation 3 Eye Generation 2 is a bad choice, as the IR (Infrared) filter is permanently attached.
 
+| Positives | Negatives |
+| --- | --- |
+| 🟢 Build-in four-capsule microphone array for ``stereo 48Hz audio`` | 🔴 Very high USB bandwidth requirements. USB 3.0 5-Gbit and higher is required to run multiple cameras |
+| 🟢 Used hardware very cheap on ebay | 🔴 Hard to get because of obsolete and old hardware |
+| 🟢 Exposure and gain settings are always available | 🔴 No DirectShow by default and requires special drivers (Windows) |
+| 🟢 Reaches very high framerates | 🔴 Degraded stream quality due to Bayer filter |
+| 🟢 Adjustable FOV | |
+| 🟢 Precomputed lens distortion | |
+| 🟢 Easy installation and setup | |
+
 ## 🔵 PlayStation 3 Eye (Generation 1)
 
 You can identify the PlayStation 3 Eye Generation 1 *(aka PSEye Gen1)* camera by either looking at the lens or the labeling.
@@ -43,16 +53,6 @@ The lens should be flat and the model name should be printed camel-case such as 
 | FOV | ``56°`` (Red Dot) / ``75°`` (Blue Dot) |
 | Connection | ``USB 2.0`` *(should always be connected to USB 3.0 5-Gbit or higher when using multiple devices)* |
 
-
-| Positives | Negatives |
-| --- | --- |
-| 🟢 Build-in four-capsule microphone array for ``stereo 48Hz audio`` | 🔴 Very high USB bandwidth requirements. USB 3.0 5-Gbit and higher is required to run multiple cameras |
-| 🟢 Used hardware very cheap on ebay | 🔴 Hard to get because of obsolete and old hardware |
-| 🟢 Exposure and gain settings are always available | 🔴 No DirectShow by default and requires special drivers (Windows) |
-| 🟢 Reaches very high framerates | 🔴 Degraded stream quality due to Bayer filter |
-| 🟢 Adjustable FOV | |
-| 🟢 Precomputed lens distortion | |
-| 🟢 Easy installation and setup | |
 
 # 🎥 Generic Webcam
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/37b272f1-afd5-4d70-8275-8b14ad48a6cf)
