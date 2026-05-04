@@ -31,7 +31,7 @@ It's recommended to connect PlayStation Move hardware to only supported devices 
 | 🎮 PlayStation Move controller (PS3 Gen1 & Gen2) | Bluetooth 2.1 |
 | 🎮 PlayStation Move controller (PS4) | Bluetooth 4.0 |
 
-### 🔵 Bluetooth Radios Tested
+### 🔵 Tested Bluetooth Radios
 | Vendor | Version |  Notes |
 | :---- | :---- | :---- |
 | ⭐ **`USB`** ASUS USB-BT500 | Bluetooth 5.0 | Recommended. [Install these drivers](https://www.asus.com/networking-iot-servers/adapters/all-series/usb-bt500/helpdesk_download?model2Name=USB-BT500) when encountering pairing issues. |
@@ -42,10 +42,11 @@ It's recommended to connect PlayStation Move hardware to only supported devices 
 | ✔️ **`USB`** Mpow BH456A | Bluetooth 5.0 | |
 | ✔️ **`USB`** Rocketek BT5B | Bluetooth 5.0 | 
 | ✔️ **`USB`** Trust 17772 | Bluetooth 3.0 | |
-| ✔️ **`PCI-E`** TP-Link Archer TX3000E | Bluetooth 5.0 | Bluetooth and WiFi combo with antenna |
-| ⚠️ **`USB`** Trust 18187 | Bluetooth 4.0 | Untested but should work the same as ``Trust 17772`` |
-| ❌ **`USB`** CSR 4.0 | Bluetooth 4.0 | ***Pairing issues*** |
-| ❌ **`On-Board`** Any | | ***Pairing issues and signal interferences due to computer case*** |
+| ✔️ **`PCI-E`** TP-Link Archer TX3000E | Bluetooth 5.0 | Bluetooth and WiFi combo with antenna. |
+| ⚠️ **`USB`** Trust 18187 | Bluetooth 4.0 | Untested but should work the same as ``Trust 17772``. |
+| ❌ **`USB`** CSR 4.0 | Bluetooth 4.0 | **Pairing issues!** |
+| ❌ **`PCI-E`** Intel | Varying | Bluetooth and WiFi combo. **Pairing issues and signal interference due to computer case!** |
+| ❌ **`On-Board`** Any | | **Pairing issues and signal interference due to computer case!** |
 
 ### 🔵 Bluetooth Bandwidth
 
