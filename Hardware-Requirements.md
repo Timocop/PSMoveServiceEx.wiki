@@ -82,14 +82,14 @@ The only way to increase USB bandwidth is to change your Mainboard or by adding 
 Only get a PCI-Express USB card with already tested chip vendors listed below!
 
 ### 🔵 Tested USB Vendors
-| USB Chipset Vendors | Rating | Notes |
-| ---- | ---- | ---- |
-| 🔌 AMD | ⭐⭐⭐⭐⚪ | On systems with AMD CPUs. Compatible but may be unstable in some cases for example when the CPU has been overclocked. |
-| 🔌 Intel | ⭐⭐⭐⭐⭐ | On systems with Intel CPUs. Very compatible and stable. For some reason USB bandwidth on Intel systems are substantially higher than any of the other tested USB vendors even if they have the same rated bandwidth. So there might be a chance of Thunderbolt being used. |
-| 🔌 VLI | ⭐⚪⚪⚪⚪ | Limited hardware information. Can cause a lot of conflicts, issues and is one of the worst. VLI chipsets are usually used for hub controllers not for main host controllers. |
-| 🔌 Renesas & NEC | ⭐⭐⭐⭐⭐ | Reliable, compatible, fast and most popular |
-| 🔌 Fresco Logic | ⭐⭐⭐⚪⚪ | Fast but unstable. |
-| 🔌 ASmedia | ⭐⭐⭐⭐⚪ | Popular, fast and lower power consumption but unstable with some devices. |
+| USB Chipset Vendors | Rating | Speeds | Notes |
+| ---- | ---- | ---- | ---- |
+| 🔌 AMD | ⭐⭐⭐⭐⚪ | 5-10 Gbits | On systems with AMD CPUs. Compatible but may be unstable in some cases for example when the CPU has been overclocked. |
+| 🔌 Intel | ⭐⭐⭐⭐⭐ | 5-40 Gbits | On systems with Intel CPUs. Very compatible and stable. On most systems Thunderbolt chipsets are being used resulting in very high speeds |
+| 🔌 VLI | ⭐⚪⚪⚪⚪ | 5 Gbits | Limited hardware information. Can cause a lot of conflicts, issues and is one of the worst. VLI chipsets are usually used for hub controllers not for main host controllers. |
+| 🔌 Renesas & NEC | ⭐⭐⭐⭐⭐ | 5 Gbits | Reliable, compatible, fast and most popular |
+| 🔌 Fresco Logic | ⭐⭐⭐⚪⚪ | 5 Gbits | Fast but unstable. |
+| 🔌 ASmedia | ⭐⭐⭐⭐⚪ | 5-20 Gbits | Popular, fast and lower power consumption but unstable with some devices. |
 
 ### 🔵 PlayStation  Eye Bandwidth
 
