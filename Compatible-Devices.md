@@ -29,7 +29,7 @@ If you want to track infrared emitting devices, the PlayStation 3 Eye Generation
 ## 🔵 PlayStation 3 Eye (Generation 1)
 
 You can identify the PlayStation 3 Eye Generation 1 *(aka PSEye Gen1)* camera by either looking at the lens or the labeling.
-The lens should be convex, not flat and the model name should be printed upper case such as "PLAYSTATION Eye".
+The lens should be convex, not flat and the label should be printed upper case such as ``PLAYSTATION Eye``.
 
 | ℹ️ Additional Device Information | |
 | --- | --- |
@@ -37,7 +37,8 @@ The lens should be convex, not flat and the model name should be printed upper c
 | Chipset | Separate image Processing and USB communication |
 | Resolution | Up to ``640x480@75Hz`` or ``320x240@187Hz`` |
 | FOV | ``56°`` (Red Dot) / ``75°`` (Blue Dot) |
-| Connection | ``USB 2.0`` *(should always be connected to USB 3.0 5-Gbit or higher when using multiple devices)* |
+| Connection | ``USB 2.0`` |
+| Label | PLAYSTATION Eye |
 
 > [!WARNING]
 > Removing the IR (Infrared) filter may result in more color noise due to infrared emitting lights or sun light. Its recommended to keep the filter attached.
@@ -45,7 +46,7 @@ The lens should be convex, not flat and the model name should be printed upper c
 ## 🔵 PlayStation 3 Eye (Generation 2)
 
 You can identify the PlayStation 3 Eye Generation 2 *(aka PSEye Gen2)* camera by either looking at the lens or the labeling.
-The lens should be flat and the model name should be printed camel-case such as "PlayStation Eye".
+The lens should be flat and the label should be printed camel-case such as ``PlayStation Eye``.
 
 | ℹ️ Additional Device Information | |
 | --- | --- |
@@ -53,7 +54,8 @@ The lens should be flat and the model name should be printed camel-case such as 
 | Chipset | Combined image processing and USB communication |
 | Resolution | Up to ``640x480@75Hz`` or ``320x240@187Hz`` |
 | FOV | ``56°`` (Red Dot) / ``75°`` (Blue Dot) |
-| Connection | ``USB 2.0`` *(should always be connected to USB 3.0 5-Gbit or higher when using multiple devices)* |
+| Connection | ``USB 2.0`` |
+| Label | PlayStation Eye |
 
 
 # 🎥 Generic Webcam
@@ -73,7 +75,7 @@ Choosing a webcam is a trial and error process, as there are so many manufacture
 | --- | --- |
 | Resolution | ``1920x1080@30Hz`` or ``640x480@30Hz`` *(usual standard)*  |
 | FOV | Usually high FOV |
-| Connection| ``USB 2.0`` *(should always be connected to USB 3.0 5-Gbit or higher when using multiple devices)* |
+| Connection| ``USB 2.0`` |
 
 
 | Positives | Negatives |
