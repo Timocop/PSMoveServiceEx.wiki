@@ -163,7 +163,7 @@ Check the beginning of the long serial number to identify the Generation of the 
 | --- | --- |
 | Frequency | ``120Hz`` *(60Hz real)* |
 | Model | ``CECH-ZCM1`` |
-| Serial | ``G******``, ``0******``, ``1******``, ``2******`` |
+| Serial | Starting with ``G******``, ``0******``, ``1******``, ``2******`` |
 | Connection | Bluetooth 2.1 or Mini-USB |
 | Battery | ~10 hours |
 | Sensors | ✅ Gyroscope; ✅ Accelerometer; ✅ Magnetometer |
@@ -186,7 +186,7 @@ Check the beginning of the long serial number to identify the Generation of the 
 | --- | --- |
 | Frequency | ``120Hz`` *(60Hz real)* |
 | Model | ``CECH-ZCM1`` |
-| Serial | ``3******`` and higher. |
+| Serial | Starting with ``3******`` or higher. |
 | Connection | Bluetooth 2.1 or Mini-USB |
 | Battery | ~10 hours |
 | Sensors | ✅ Gyroscope; ✅ Accelerometer; ❌ Magnetometer |
