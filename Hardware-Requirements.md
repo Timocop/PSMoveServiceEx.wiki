@@ -92,7 +92,7 @@ Only get a PCI-Express USB card with already tested chip vendors listed below!
 | 🔌 Fresco Logic | ⭐⭐⭐⚪⚪ | 5 Gbits | PCI-E 2.0 1x | Reliable, compatible, fast but unstable and outdated/legacy. |
 | 🔌 VLI | ⭐⚪⚪⚪⚪ | 5 Gbits | PCI-E 2.0 1x | Cheap but high risk of performance issues and failures. |
 
-| The PCI-Express USB Card |
+| PCI-Express USB Extension Card |
 | ---- |
 | <img src="https://github.com/user-attachments/assets/c22a4aa6-3de7-4210-a8d9-545d35184bd1" /> |
 | 1. External Power |
