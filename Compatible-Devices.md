@@ -142,23 +142,23 @@ PlayStation Move Motion controllers do not need any special drivers. Once connec
 A Bluetooth connection is required to use the PlayStation Move Motion controller on your Computer. So you need a Bluetooth adapter as well. For more information about Bluetooth, check [**Bluetooth requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-bluetooth-requirements).
 
 Currently, there are two versions of PlayStation Move Motion controllers: PlayStation 3 and PlayStation 4. The version of these controllers can be identified by the sticker on the back of the controller (see below). The PlayStation 3 version of the controller has two Generations. 
-Generation 1 of the PlayStation 3 Motion controller has an additional [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) while Generation 2 has them disabled and the PlayStation 4 Motion controllers have the Magnetometer completely removed. Magnetometer-less controllers experience yaw drift due to missing yaw drift correction using the Magnetometer.
+Generation 1 of the PlayStation 3 Move Motion controller has an additional [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) while Generation 2 has them disabled and the PlayStation 4 Move Motion controllers have the Magnetometer completely removed. Magnetometer-less controllers experience yaw drift due to missing yaw drift correction using the Magnetometer.
 
 > [!TIP]
-> It is recommended to get the PlayStation 3 Generation 1 Motion controller with Magnetometer.
+> It is recommended to get the PlayStation 3 Generation 1 Move Motion controller with Magnetometer.
 
 ![](https://user-images.githubusercontent.com/22834512/231182515-3d722cd4-d165-41e6-8cb8-cdb84a0f1b2c.png)
 
-## 🔵 PlayStation 3 Motion Controller (Generation 1)
+## 🔵 PlayStation 3 Move Motion Controller (Generation 1)
 
 > [!WARNING]
-> PlayStation 3 Motion controllers can not be charged with USB wall chargers! They require a data connection so they have to be charged on a computer or docking station.
+> PlayStation 3 Move Motion controllers can not be charged with USB wall chargers! They require a data connection so they have to be charged on a computer or docking station.
 
-The PlayStation  3 Motion Controller Generation 1 *(aka PS3 Move Gen1)* is the only controller that has a [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer).
+The PlayStation  3 Move Motion Controller Generation 1 *(aka PS3 Move Gen1)* is the only controller that has a [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer).
 
 To identify the controller, look at the sticker on the back of the controller and check the model and serial number.
 To check if the controller is a PlayStation 3 version, the model should be ``CECH-ZCM1#`` *(whereas # is a random letter)*.
-Check the beginning of the long serial number to identify the Generation of the controller. Generation 1 Motion Controllers should start with ``G``, ``0``, ``1`` or ``2``.
+Check the beginning of the long serial number to identify the Generation of the controller. Generation 1 Move Motion Controllers should start with ``G``, ``0``, ``1`` or ``2``.
 
 
 | ℹ️ Additional Device Information | |
@@ -171,18 +171,18 @@ Check the beginning of the long serial number to identify the Generation of the 
 | Sensors | ✅ Gyroscope; ✅ Accelerometer; ✅ Magnetometer |
 
 
-## 🔵 PlayStation 3 Motion Controller (Generation 2)
+## 🔵 PlayStation 3 Move Motion Controller (Generation 2)
 
 > [!WARNING]
 > Using this controller may cause yaw to drift over time due to missing Magnetometer.
 >
-> PlayStation 3 Motion controllers can not be charged with USB wall chargers! They require a data connection so they have to be charged on a computer or docking station.
+> PlayStation 3 Move Motion controllers can not be charged with USB wall chargers! They require a data connection so they have to be charged on a computer or docking station.
 
-The PlayStation  3 Motion Controller Generation 2 *(aka PS3 Move Gen2)* is the same as Generation 1 except it has its [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) disabled.
+The PlayStation  3 Move Motion Controller Generation 2 *(aka PS3 Move Gen2)* is the same as Generation 1 except it has its [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) disabled.
 
 To identify the controller, look at the sticker on the back of the controller and check the model and serial number.
 To check if the controller is a PlayStation 3 version, the model should be ``CECH-ZCM1#`` *(whereas # is a random letter)*.
-Check the beginning of the long serial number to identify the Generation of the controller. Generation 2 Motion controllers should start with ``3`` or higher.
+Check the beginning of the long serial number to identify the Generation of the controller. Generation 2 Move Motion controllers should start with ``3`` or higher.
 
 | ℹ️ Additional Device Information | |
 | --- | --- |
@@ -194,12 +194,12 @@ Check the beginning of the long serial number to identify the Generation of the 
 | Sensors | ✅ Gyroscope; ✅ Accelerometer; ❌ Magnetometer |
 
 
-## 🔵 PlayStation 4 Motion Controller
+## 🔵 PlayStation 4 Move Motion Controller
 
  > [!WARNING]
 > Using this controller may cause yaw to drift over time due to missing Magnetometer.
  
-The PlayStation 4 Motion Controller *(aka PS4 Move)* is a new revision compared to the PlayStation 3 Motion Controller.
+The PlayStation 4 Move Motion Controller *(aka PS4 Move)* is a new revision compared to the PlayStation 3 Move Motion Controller.
 The controller itself is more lightweight compared to its earlier versions and instead of connecting it with Mini-USB, it requires Micro-USB just like most devices nowadays. This also means it can be charged with generic USB wall chargers where as older versions can not.
 
 To identify the controller look at the sticker on the back of the controller and check the model and serial number.
