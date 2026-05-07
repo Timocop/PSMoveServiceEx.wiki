@@ -251,7 +251,7 @@ To check if it is a PlayStation 4 version, the model should be ``CECH-ZCM2#`` *(
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/c6e9a5e8-3d0c-40eb-9dde-c5e14a484183)
 
 > [!WARNING]
-> As of now, the build-in LEDs are not used for tracking due to limitations. Add a LED bulb onto the device to enable positional tracking.
+> As of now, not all of the build-in LEDs are not used for tracking due to limitations. Either enable the center LED or add a LED bulb onto the device to enable positional tracking.
 >
 > Using this Head-Mounted Display may cause yaw to drift over time due to missing Magnetometer.
 
