@@ -127,7 +127,7 @@ The PlayStation 4 Stereo Camera will also work with PSMoveServiceEx but [**PSMov
 > [!CAUTION]
 > Limited support or unsupported.
 
-# 🎮 PlayStation Motion Controller
+# 🎮 PlayStation Move Motion Controller
 ![](https://github.com/Timocop/PSMoveServiceEx/assets/22834512/8d93223b-4101-4797-be23-a4559d3d89a3)
 
 > [!WARNING]
@@ -135,13 +135,13 @@ The PlayStation 4 Stereo Camera will also work with PSMoveServiceEx but [**PSMov
 >
 > PSMoveServiceEx does not support optical drift correction yet. Magnetometer-less controllers will experience yaw drift over time.
 
-PlayStation Motion controllers *(aka PSMoves)* are the recommended controllers to use and are made for 3D pose tracking using the visible light spectrum. 
+PlayStation Move Motion controllers *(aka PSMoves)* are the recommended controllers to use and are made for 3D pose tracking using the visible light spectrum. 
 Those controllers are natively supported in PSMoveServiceEx and it's possible to read IMU data such as gyroscope, accelerometer, - magnetometer when available - and even control the LED bulb and rumble. 
 
-PlayStation Motion controllers do not need any special drivers. Once connected, it will appear as a DirectInput legacy game controller.
-A Bluetooth connection is required to use the PlayStation Motion controller on your Computer. So you need a Bluetooth adapter as well. For more information about Bluetooth, check [**Bluetooth requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-bluetooth-requirements).
+PlayStation Move Motion controllers do not need any special drivers. Once connected, it will appear as a DirectInput legacy game controller.
+A Bluetooth connection is required to use the PlayStation Move Motion controller on your Computer. So you need a Bluetooth adapter as well. For more information about Bluetooth, check [**Bluetooth requirements**](https://github.com/Timocop/PSMoveServiceEx/wiki/Hardware-Requirements#%EF%B8%8F-bluetooth-requirements).
 
-Currently, there are two versions of PlayStation Motion controllers: PlayStation 3 and PlayStation 4. The version of these controllers can be identified by the sticker on the back of the controller (see below). The PlayStation 3 version of the controller has two Generations. 
+Currently, there are two versions of PlayStation Move Motion controllers: PlayStation 3 and PlayStation 4. The version of these controllers can be identified by the sticker on the back of the controller (see below). The PlayStation 3 version of the controller has two Generations. 
 Generation 1 of the PlayStation 3 Motion controller has an additional [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer) while Generation 2 has them disabled and the PlayStation 4 Motion controllers have the Magnetometer completely removed. Magnetometer-less controllers experience yaw drift due to missing yaw drift correction using the Magnetometer.
 
 > [!TIP]
