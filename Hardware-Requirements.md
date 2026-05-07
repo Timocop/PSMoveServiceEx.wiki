@@ -83,14 +83,14 @@ The only way to increase USB bandwidth is to change your Mainboard or by adding 
 Only get a PCI-Express USB card with already tested chip vendors listed below!
 
 ### 🔵 Tested USB Vendors
-| USB Chipset Vendors | Rating | Speeds | Notes |
-| ---- | ---- | ---- | ---- |
-| 🔌 AMD | ⭐⭐⭐⭐⚪ | 5-10 Gbits | On systems with AMD CPUs. Compatible but may be unstable in some cases for example when the CPU has been overclocked. |
-| 🔌 Intel | ⭐⭐⭐⭐⭐ | 5-40 Gbits | On systems with Intel CPUs. Very compatible and stable. On most systems Thunderbolt chipsets are being used resulting in very high speeds |
-| 🔌 VLI | ⭐⚪⚪⚪⚪ | 5 Gbits | Can cause a lot of conflicts, issues and is one of the worst. VLI chipsets are usually used for hub controllers not for main host controllers. |
-| 🔌 Renesas/NEC | ⭐⭐⭐⭐⚪ | 5 Gbits | Reliable, compatible, fast and most popular |
-| 🔌 Fresco Logic | ⭐⭐⭐⚪⚪ | 5 Gbits | Fast but unstable. |
-| 🔌 ASmedia | ⭐⭐⭐⭐⚪ | 5-40 Gbits | Popular, fast and lower power consumption but unstable with some devices. |
+| USB Chipset Vendors | Rating | Speeds | PCI-E Lanes | Notes |
+| ---- | ---- | ---- | ---- | ---- |
+| 🖥️ Intel | ⭐⭐⭐⭐⭐ | 5-40 Gbits | - | **On systems with Intel CPUs.** Very compatible and stable. On most systems Thunderbolt chipsets are being used resulting in very high speeds. |
+| 🖥️ AMD | ⭐⭐⭐⭐⚪ | 5-10 Gbits | - | **On systems with AMD CPUs.** Compatible but may be unstable in some cases for example when the CPU has been overclocked. |
+| 🔌 ASmedia | ⭐⭐⭐⭐⭐ | 5-40 Gbits | PCI-E 2.0/3.0 1x-4x | Very popular, fast and lower power consumption but can be incompatible with some devices. |
+| 🔌 Renesas/NEC | ⭐⭐⭐⭐⚪ | 5 Gbits | PCI-E 2.0 1x | Reliable, compatible, fast and popular. |
+| 🔌 Fresco Logic | ⭐⭐⭐⚪⚪ | 5 Gbits | PCI-E 2.0 1x | Reliable, compatible, fast but unstable and outdated/legacy. |
+| 🔌 VLI | ⭐⚪⚪⚪⚪ | 5 Gbits | PCI-E 2.0 1x | Cheap but high risk of performance issues and failures. |
 
 ### 🔵 PlayStation 3 Eye Bandwidth
 
