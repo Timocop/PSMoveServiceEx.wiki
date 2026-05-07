@@ -150,7 +150,7 @@ The amount of PlayStation Eyes you can run on tested USB host controllers on dif
 ### 🔵 Shared Trackers
 
 > [!NOTE]
-> You can see trackers that share the same USB host controller in `PSMoveServiceEx Config Tool > Tracker Settings`.
+> You can see trackers that share the same USB host controller in `PSMSX Config Tool - Tracker Settings`.
 
 ![](https://user-images.githubusercontent.com/22834512/228864408-cc76f58a-3c91-49e4-bb4f-e2e399facb2a.png)
 
