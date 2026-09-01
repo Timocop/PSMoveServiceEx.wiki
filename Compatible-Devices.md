@@ -114,7 +114,7 @@ The PlayStation 4 Stereo Camera will also work with PSMoveServiceEx but [**PSMov
 | --- | --- |
 | FOV | 85° |
 | Model | ``CUH-ZEY1`` and ``CUH-ZEY2`` |
-| Resolution | ``1280x800@60Hz``, ``640x400@120Hz``, ``320x200@240Hz`` or ``160x100@240Hz`` |
+| Resolution (per lens) | ``1280x800@60Hz``, ``640x400@120Hz``, ``320x200@240Hz`` or ``160x100@240Hz`` |
 | Connection | USB 3.0 *(adapter required)* |
 
 
